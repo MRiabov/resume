@@ -1,0 +1,171 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\input{glyphtounicode}
+\usepackage{svg}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+      \small\textbf{#1} & \small #2 \\
+    \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt, label={}]} 
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.0em]} 
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Maksym Riabov} \\ \vspace{2pt}
+    \textbf{\large Python \& LLM Engineer} \\ \vspace{3pt} % This is your new subheadline
+    \small 089-948-5670 $|$ \href{mailto:maksymriabov2004@gmail.com}{\underline{maksymriabov2004@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/maksym-riabov}{\underline{linkedin.com/in/maksym-riabov}} $|$
+    \href{https://github.com/MRiabov}{\underline{github.com/MRiabov}} $|$
+    
+\end{center}
+
+\section{Summary}
+
+\small{Python and LLM engineer with startup experience building agentic AI systems, distributed data pipelines, and production AI applications. Experienced with LangChain, LangGraph, and modern LLM infrastructure for multi-agent workflows, evaluation pipelines, and prompt optimization. Previously worked as a founding engineer developing AI products and developer tooling, including large-scale API change datasets and automation systems powered by LLMs. Interested in roles focused on applied AI, intelligent automation, and building reliable LLM-powered systems.}
+
+\section{Skills}
+ \begin{itemize}[leftmargin=0pt, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Rust, SQL, TypeScript (React/Angular), Java } \\
+     \textbf{DevOps:} (GCP, Kubernetes, Docker, Distributed computing, CI/CD) \\
+    \textbf{LLMs:} (LangChain, LangGraph, LangFuse, etc.), PyTorch, Pandas}\\
+    \textbf{ML}{: LLM (primarily), Computer Vision, Reinforcement Learning} \\
+    \textbf{Other: Visa:} Stamp 4, \textbf{Availability:} 30 hours/week (study commitments), immediately available.
+    }}
+ \end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {Founding Engineer \& Project Lead $|$ \textit{Problemologist AI}}{June 2024 -- Present}
+      \resumeItemListStart
+        \resumeItem{Building an agent that can solve mechanical engineering problems, in particular dynamics and manufacturing.}
+        \resumeItem{Built LangChain and LangGraph agents; Used LangFuse (MLOps) for observability and evaluation.}
+        \resumeItem{Iterated on prompts against an evaluation dataset reducing the failure rate by 3x.}
+        \resumeItem{Led a student team as a project lead.}
+      \resumeItemListEnd % Added missing end tag
+
+    \resumeProjectHeading
+      {Founding Engineer $|$ \textit{CodeContext} $|$ Rust, Python}{September 2025 -- November 2025}
+      \resumeItemListStart
+        \resumeItem{Extracted a large dataset of API changes from libraries in 20 programming languages .}
+        \resumeItem{Applied Python and Rust to create a distributed ETL pipeline.}
+        \resumeItem{Created a dataset that can be used for LLM training or RAG retrieval of API changes.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {Software Engineer $|$ \textit{Pantheon Tech}}{November 2022 -- February 2023}
+      \resumeItemListStart
+        \resumeItem{Co-developed a scalable solution for managing of on-premise datacenters more reliably and efficiently.}
+        \resumeItem{Developed a high-throughput pipeline that allowed companies to make on-premises servers more reliable with Java,  PostgreSQL and microservice architecture.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+%-----------PROJECTS / RESEARCH-----------
+\section{Research \& Projects}
+  \resumeSubHeadingListStart
+
+        \resumeProjectHeading
+          {HereCRM $|$ Python, LLMs}{January 2025 -- Present}
+          \resumeItemListStart
+            \resumeItem{Engineered a CRM software that can be used entirely from WhatsApp and SMS messages.}
+            \resumeItem{Used LLMs to solve a real business problem (data extraction from text messages).} 
+            \resumeItem{Built a significant application alone ~(\~45 screens).}
+          \resumeItemListEnd        
+        \resumeProjectHeading
+          {High-resolution Wire Segmentation Network $|$ CV, Transformers \href{https://github.com/MRiabov/wire-seg-hr-impl}{\faGithub} \href{https://huggingface.co/MRiabov/WireSegHR}{\raisebox{-0.25ex}{\includesvg[height=1em]{hf-logo-pirate.svg}}}}{September 2025}
+          \resumeItemListStart
+            \resumeItem{Built a computer vision network to segment and later remove wires from high-resolution (3000*4000 pixels) images, 3-10x faster and memory-efficient than previous methods. }
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {Applying Agents in Robotic Manufacturing (Research) $|$ Robotics, CV \href{https://github.com/MRiabov/RepairsComponents-v0}{\faGithub}}{May 2025 -- Aug 2025}
+          \resumeItemListStart
+            \resumeItem{Built an agentic environment for machinery assembly and repair in Python.}
+            \resumeItem{The environment enables data collection and reinforcement learning of agents in a video and physics domain.}
+          \resumeItemListEnd
+        % \resumeProjectHeading
+%           {Startups
+% }{November 2022 -- April 2025}
+%           \resumeItemListStart
+%             \resumeItem{Attempted to create a machine learning solution to automate mechanical engineering design; created a reinforcement learning environment for it.}
+%             \resumeItem{Invented and patented an automated cooking robot, which could cook much of day-to-day food.}
+%             \resumeItem{Created a SaaS for fast and easy onboarding of software engineers into companies.}
+          \resumeItemListEnd
+
+%-----------TECHNICAL SKILLS-----------
+
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {National College of Ireland $|$ \textit{M.Sc. Artificial Intelligence} $|$ Dublin, Ireland}{Jan 2026 -- Jan 2027}
+    \resumeProjectHeading
+      {Matej Bel University $|$ \textit{B.Sc. Economics} $|$ Banská Bystrica, Slovakia}{Sep 2021 -- May 2024}
+  \resumeSubHeadingListEnd
+
+%-----------SELECTED STUDY-----------
+% \section{Additional Self-study}
+% \begin{itemize}[leftmargin=0pt, label={}]\small{
+    % \item        \textit{LLM Engineer Handbook} --- a 500-page textbook covering NLP, in particular data selection, filtering, MLOps, and fine-tuning. \\
+    %     \textit{Generative Deep Learning} --- VAEs, GANs, Diffusion, Transformers; reproduced 30+ generative models in PyTorch with variations. \\
+    %     \textit{Understanding Deep Learning} --- calculus behind ML and statistics.
+        
+%     }
+% }\end{itemize}
+
+\end{document}
