@@ -52,9 +52,9 @@
       \small\textbf{#1} & \small #2 \\
     \end{tabular*}\vspace{-6pt}
 }
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt, label={}]} 
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.0em]} 
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.0em]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
 %-------------------------------------------
@@ -66,10 +66,10 @@
 \begin{center}
     \textbf{\Huge \scshape Maksym Riabov} \\ \vspace{2pt}
     \textbf{\large Python \& LLM Engineer} \\ \vspace{3pt} % This is your new subheadline
-    \small 089-948-5670 $|$ \href{mailto:maksymriabov2004@gmail.com}{\underline{maksymriabov2004@gmail.com}} $|$ 
+    \small 089-948-5670 $|$ \href{mailto:maksymriabov2004@gmail.com}{\underline{maksymriabov2004@gmail.com}} $|$
     \href{https://linkedin.com/in/maksym-riabov}{\underline{linkedin.com/in/maksym-riabov}} $|$
-    \href{https://github.com/MRiabov}{\underline{github.com/MRiabov}} $|$
-    
+    \href{https://github.com/MRiabov}{\underline{github.com/MRiabov}} $|$ \textbf{Visa:} Stamp 4
+
 \end{center}
 
 \section{Summary}
@@ -79,33 +79,33 @@
 \section{Skills}
  \begin{itemize}[leftmargin=0pt, label={}]
     \small{\item{
-     \textbf{Languages}{: Python, Rust, SQL, TypeScript (React/Angular), Java } \\
-     \textbf{DevOps:} (GCP, Kubernetes, Docker, Distributed computing, CI/CD) \\
-    \textbf{LLMs:} (LangChain, LangGraph, LangFuse, etc.), PyTorch, Pandas}\\
-    \textbf{ML}{: LLM (primarily), Computer Vision, Reinforcement Learning} \\
-    \textbf{Other: Visa:} Stamp 4, \textbf{Availability:} 30 hours/week (study commitments), immediately available.
-    }}
+     \textbf{Languages}{: Python, SQL, TypeScript (React/Angular) } \\
+     \textbf{LLMs:} LangChain, Tool calling, Autonomous Research, Agent Skills, Agent Sandboxes, Observability (LangFuse), }\\
+     \textbf{ML}{: LLM \& Agentic workflows, Classical Machine Learning (Financial data), Computer Vision, Deep Learning, Prompt Optimization, PyTorch, scikit-learn} \\
+     \textbf{Big data}{: ClickHouse, Pandas} \\
+     \textbf{DevOps:} (Docker, Kubernetes, Distributed computing, CI/CD) \\
+    }
  \end{itemize}
 
 %-----------EXPERIENCE-----------
 \section{Experience}
   \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {ML \& AI Engineer $|$ \textit{Nyle AI}}{April 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Built and deployed ML systems to predict better advertising placements for Amazon business owners, saving >240k\$ in wasted ad spend.}
+        \resumeItem{Deployed analytics agents helping business owners find actionable steps to drive profit and prune wasted spend on ad, pricing and inventory optimizations.}
+        \resumeItem{Worked in big data environments, building efficient software working with hundreds of gigabytes of data.}
+      \resumeItemListEnd
+
 
     \resumeProjectHeading
       {Founding Engineer \& Project Lead $|$ \textit{Problemologist AI}}{June 2024 -- Present}
       \resumeItemListStart
-        \resumeItem{Building an agent that can solve mechanical engineering problems, in particular dynamics and manufacturing.}
-        \resumeItem{Built LangChain and LangGraph agents; Used LangFuse (MLOps) for observability and evaluation.}
+        \resumeItem{Deployed a number of agents that can solve mechanical engineering problems, in particular machinery design and manufacturing optimization.}
+        \resumeItem{Built a number of datasets for SFT and RL fine-tuning of LLM models.}
+        \resumeItem{Fine-tuned LLM models to perform better on domain-specific tasks.}
         \resumeItem{Iterated on prompts against an evaluation dataset reducing the failure rate by 3x.}
-        \resumeItem{Led a student team as a project lead.}
-      \resumeItemListEnd % Added missing end tag
-
-    \resumeProjectHeading
-      {Founding Engineer $|$ \textit{CodeContext} $|$ Rust, Python}{September 2025 -- November 2025}
-      \resumeItemListStart
-        \resumeItem{Extracted a large dataset of API changes from libraries in 20 programming languages .}
-        \resumeItem{Applied Python and Rust to create a distributed ETL pipeline.}
-        \resumeItem{Created a dataset that can be used for LLM training or RAG retrieval of API changes.}
       \resumeItemListEnd
 
     \resumeProjectHeading
@@ -119,53 +119,37 @@
 %-----------PROJECTS / RESEARCH-----------
 \section{Research \& Projects}
   \resumeSubHeadingListStart
+  \resumeProjectHeading
+      {RunAudit}{January 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Helped a funded startup improve legal document auditing through agentic AI.}
+      \resumeItemListEnd
 
-        \resumeProjectHeading
-          {HereCRM $|$ Python, LLMs}{January 2025 -- Present}
-          \resumeItemListStart
-            \resumeItem{Engineered a CRM software that can be used entirely from WhatsApp and SMS messages.}
-            \resumeItem{Used LLMs to solve a real business problem (data extraction from text messages).} 
-            \resumeItem{Built a significant application alone ~(\~45 screens).}
-          \resumeItemListEnd        
-        \resumeProjectHeading
-          {High-resolution Wire Segmentation Network $|$ CV, Transformers \href{https://github.com/MRiabov/wire-seg-hr-impl}{\faGithub} \href{https://huggingface.co/MRiabov/WireSegHR}{\raisebox{-0.25ex}{\includesvg[height=1em]{hf-logo-pirate.svg}}}}{September 2025}
-          \resumeItemListStart
-            \resumeItem{Built a computer vision network to segment and later remove wires from high-resolution (3000*4000 pixels) images, 3-10x faster and memory-efficient than previous methods. }
-          \resumeItemListEnd
-      \resumeProjectHeading
-          {Applying Agents in Robotic Manufacturing (Research) $|$ Robotics, CV \href{https://github.com/MRiabov/RepairsComponents-v0}{\faGithub}}{May 2025 -- Aug 2025}
-          \resumeItemListStart
-            \resumeItem{Built an agentic environment for machinery assembly and repair in Python.}
-            \resumeItem{The environment enables data collection and reinforcement learning of agents in a video and physics domain.}
-          \resumeItemListEnd
-        % \resumeProjectHeading
-%           {Startups
-% }{November 2022 -- April 2025}
-%           \resumeItemListStart
-%             \resumeItem{Attempted to create a machine learning solution to automate mechanical engineering design; created a reinforcement learning environment for it.}
-%             \resumeItem{Invented and patented an automated cooking robot, which could cook much of day-to-day food.}
-%             \resumeItem{Created a SaaS for fast and easy onboarding of software engineers into companies.}
-          \resumeItemListEnd
+    \resumeProjectHeading
+      {CAD-QA}{January 2025 -- Present}
+      \resumeItemListStart
+        \resumeItem{Created and published a dataset on solving a domain-specific problem in LLM training for physical AI.}
+      \resumeItemListEnd
 
-%-----------TECHNICAL SKILLS-----------
+    \resumeProjectHeading
+      {HereCRM}{January 2025 -- Present}
+      \resumeItemListStart
+        \resumeItem{Applied LLMs to assist business owners in day-to-day CRM operations.}
+        \resumeItem{Engineered a significant CRM application alone (45 UI screens).}
+      \resumeItemListEnd
 
+    \resumeProjectHeading
+      {Computer Vision and Robotics Projects $|$ CV}{Ongoing}
+      \resumeItemListStart
+        \resumeItem{Trained computer vision, OCR models for faster and cashier-less checkouts in grocery shops.}
+      \resumeItemListEnd
 
 \section{Education}
   \resumeSubHeadingListStart
     \resumeProjectHeading
       {National College of Ireland $|$ \textit{M.Sc. Artificial Intelligence} $|$ Dublin, Ireland}{Jan 2026 -- Jan 2027}
     \resumeProjectHeading
-      {Matej Bel University $|$ \textit{B.Sc. Economics} $|$ Banská Bystrica, Slovakia}{Sep 2021 -- May 2024}
+      {Matej Bel University $|$ \textit{B.Sc. Economics \& Statistics} $|$ Banská Bystrica, Slovakia}{Sep 2021 -- May 2024}
   \resumeSubHeadingListEnd
-
-%-----------SELECTED STUDY-----------
-% \section{Additional Self-study}
-% \begin{itemize}[leftmargin=0pt, label={}]\small{
-    % \item        \textit{LLM Engineer Handbook} --- a 500-page textbook covering NLP, in particular data selection, filtering, MLOps, and fine-tuning. \\
-    %     \textit{Generative Deep Learning} --- VAEs, GANs, Diffusion, Transformers; reproduced 30+ generative models in PyTorch with variations. \\
-    %     \textit{Understanding Deep Learning} --- calculus behind ML and statistics.
-        
-%     }
-% }\end{itemize}
 
 \end{document}
