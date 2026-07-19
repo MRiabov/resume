@@ -9,7 +9,6 @@
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \usepackage{graphicx}
-\usepackage[absolute,overlay]{textpos}
 \input{glyphtounicode}
 
 \pagestyle{fancy}
@@ -55,7 +54,8 @@
   \endgroup
 }
 \newcommand{\portfolioCaption}[1]{%
-  {\fontsize{8.3}{10.2}\selectfont\color{black!82}#1}%
+  \par\raggedright
+  {\fontsize{8.3}{10.2}\selectfont\color{black!82}#1\par}%
 }
 
 \begin{document}
@@ -158,43 +158,39 @@ learning, and analytics pipelines processing hundreds of gigabytes of data.
 
 \newpage
 \thispagestyle{empty}
-\mbox{}
+{\Huge\scshape\textbf{Mini Portfolio}\par}
+\vspace{-3pt}
+{\color{black!70}\rule{\textwidth}{0.5pt}\par}
+\vspace{0.20in}
 
-\begin{textblock*}{7.58in}(0.46in,0.34in)
-  {\fontsize{23}{25}\selectfont\scshape\textbf{Mini Portfolio}}\\[-2pt]
-  {\color{black!70}\rule{7.58in}{0.5pt}}
-\end{textblock*}
-
-\begin{textblock*}{3.18in}(0.50in,1.03in)
+\noindent
+\begin{minipage}[t]{0.42\textwidth}
+  \vspace{0pt}
   \centering
-  \portfolioImage{2.72in}{images/Insights.png}
-\end{textblock*}
-\begin{textblock*}{3.18in}(0.50in,4.90in)
+  \portfolioImage{0.78\linewidth}{images/Insights.png}
+  \vspace{0.10in}
   \portfolioCaption{An analytics tool that helps business owners gain insight into underperforming/lossy areas of their business and helps them take action that will lead them to profit.}
-\end{textblock*}
 
-\begin{textblock*}{4.00in}(4.00in,1.03in)
+  \vspace{0.34in}
   \centering
-  \portfolioImage{3.94in}{images/missing targets.png}
-\end{textblock*}
-\begin{textblock*}{4.00in}(4.00in,3.42in)
-  \portfolioCaption{\textbf{Missing targets.} I've built a system to find advertising opportunities on Amazon and Google. The image shows the keywords and competitor products (asin="...") to advertise on as well as expected sales from the advertising placement (missing target). There are hundreds of high-quality missing targets, in this case for a top-ranked cushion seller.}
-\end{textblock*}
+  \portfolioImage{0.82\linewidth}{images/RunAudit window.png}
+  \vspace{0.10in}
+  \portfolioCaption{\textbf{RunAudit:} A workspace showing my analysis engine detecting gaps in a document. In RunAudit, the security auditor uploads a document into our product, select which frameworks (CSF, ISO 27001, GDPR, DORA, etc.) to audit it against; the AI-assisted audit will highlight where the company is non-compliant to the framework it is audited against which helps auditor speed up their workflow by 3x and detect issues they missed before.}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.53\textwidth}
+  \vspace{0pt}
+  \centering
+  \portfolioImage{0.97\linewidth}{images/missing targets.png}
+  \vspace{0.10in}
+  \portfolioCaption{\textbf{Missing targets:} I've built a system to find advertising opportunities on Amazon and Google. The image shows the keywords and competitor products (asin="...") to advertise on as well as expected sales from the advertising placement (missing target). There are hundreds of high-quality missing targets, in this case for a top-ranked cushion seller.}
 
-\begin{textblock*}{3.18in}(0.50in,6.00in)
+  \vspace{0.34in}
   \centering
-  \portfolioImage{3.02in}{images/RunAudit window.png}
-\end{textblock*}
-\begin{textblock*}{3.18in}(0.50in,9.77in)
-  \portfolioCaption{\textbf{About RunAudit.} A workspace showing my analysis engine detecting gaps in a document. In RunAudit, the security auditor uploads a document into our product, select which frameworks to audit it against; the AI-assisted audit will highlight where the company is non-compliant to the framework it is audited against.}
-\end{textblock*}
-
-\begin{textblock*}{4.00in}(4.00in,4.35in)
-  \centering
-  \portfolioImage{3.22in}{images/02-market-economics-stem-coding-robot.pdf}
-\end{textblock*}
-\begin{textblock*}{4.00in}(4.00in,9.01in)
-  \portfolioCaption{\textbf{Product launch.} A Product Launch research report evaluating detailed market demand, competitor analysis, unit economics, compliance considerations and technical aspects to recommend a product to launch on Amazon marketplace (shortened to first page of the report).}
-\end{textblock*}
+  \portfolioImage{0.78\linewidth}{images/02-market-economics-stem-coding-robot.pdf}
+  \vspace{0.10in}
+  \portfolioCaption{\textbf{Product launch:} A Product Launch research report evaluating detailed market demand, competitor analysis, unit economics, compliance considerations and technical aspects to recommend a product to launch on Amazon marketplace (shortened to first page of the report).
+  This is very relevant to our customers many of whom are actively expanding their portfolio.}
+\end{minipage}
 
 \end{document}
