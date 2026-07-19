@@ -2,12 +2,14 @@
 
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
-\usepackage[usenames,dvipsnames]{color}
+\usepackage[usenames,dvipsnames]{xcolor}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage[absolute,overlay]{textpos}
 \input{glyphtounicode}
 
 \pagestyle{fancy}
@@ -44,6 +46,17 @@
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.15em,itemsep=0pt,topsep=3pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand{\portfolioImage}[2]{%
+  \begingroup
+  \setlength{\fboxsep}{0pt}%
+  \setlength{\fboxrule}{0.35pt}%
+  \fcolorbox{black!22}{white}{\includegraphics[width=#1]{#2}}%
+  \endgroup
+}
+\newcommand{\portfolioCaption}[1]{%
+  {\fontsize{8.3}{10.2}\selectfont\color{black!82}#1}%
+}
 
 \begin{document}
 
@@ -98,19 +111,19 @@ learning, and analytics pipelines processing hundreds of gigabytes of data.
   \resumeProjectHeading
     {AI Engineer $|$ \textit{RunAudit} (Contract)}{January 2026 -- Present}
   \resumeItemListStart
-    \resumeItem{Built a agentic compliance audit system that enabled security auditors to
-    complete ISO 27001, CSF and other security frameworks 3x faster.}
+    \resumeItem{Built an agentic compliance-documentation system that enabled security auditors to
+    complete ISO 27001 and NIST CSF workflows three times faster.}
   \resumeItemListEnd
 
   \resumeProjectHeading
     {LLM Engineer $|$ \textit{Problemologist AI}}{June 2024 -- April 2026}
   \resumeItemListStart
-    \resumeItem{Developed multi-agent systems for manufacturing and mechanical engineering tasks,
-    to speed up machinery design.}
+    \resumeItem{Developed multi-agent systems for manufacturing and mechanical-engineering tasks,
+    including machinery design and technical analysis.}
     \resumeItem{Created domain-specific datasets and training pipelines for supervised fine-tuning
     and reinforcement learning of language models.}
-    \resumeItem{Fine-tuned and evaluated LLMs on engineering tasks.}
-    \resumeItem{Built a prompt optimization process that reduced task failure rates by 30\%.}
+    \resumeItem{Fine-tuned and evaluated LLMs on engineering tasks using reproducible domain-specific benchmarks.}
+    \resumeItem{Built an evaluation-driven prompt optimization process that reduced task failure rates by three times.}
   \resumeItemListEnd
 
   \resumeProjectHeading
@@ -142,5 +155,46 @@ learning, and analytics pipelines processing hundreds of gigabytes of data.
     {Matej Bel University $|$ \textit{B.Sc. Economics \& Statistics} $|$ Banska Bystrica, Slovakia}
     {September 2021 -- May 2024}
 \resumeSubHeadingListEnd
+
+\newpage
+\thispagestyle{empty}
+\mbox{}
+
+\begin{textblock*}{7.58in}(0.46in,0.34in)
+  {\fontsize{23}{25}\selectfont\scshape\textbf{Mini Portfolio}}\\[-2pt]
+  {\color{black!70}\rule{7.58in}{0.5pt}}
+\end{textblock*}
+
+\begin{textblock*}{3.18in}(0.50in,1.03in)
+  \centering
+  \portfolioImage{2.72in}{images/Insights.png}
+\end{textblock*}
+\begin{textblock*}{3.18in}(0.50in,4.90in)
+  \portfolioCaption{This is the analytics tool that helps business owners gain insight into underperforming areas of their business and helps them take action}
+\end{textblock*}
+
+\begin{textblock*}{4.00in}(4.00in,1.03in)
+  \centering
+  \portfolioImage{3.94in}{images/missing targets.png}
+\end{textblock*}
+\begin{textblock*}{4.00in}(4.00in,3.42in)
+  \portfolioCaption{\textbf{Missing targets.} Highlights missed advertising targets and the associated lost-sales opportunities so teams can quickly identify where action is needed.}
+\end{textblock*}
+
+\begin{textblock*}{3.18in}(0.50in,6.00in)
+  \centering
+  \portfolioImage{3.02in}{images/RunAudit window.png}
+\end{textblock*}
+\begin{textblock*}{3.18in}(0.50in,9.77in)
+  \portfolioCaption{\textbf{About RunAudit.} An AI-assisted compliance workspace that helps auditors review evidence, identify gaps, and complete security-framework assessments more efficiently.}
+\end{textblock*}
+
+\begin{textblock*}{4.00in}(4.00in,4.22in)
+  \centering
+  \portfolioImage{3.22in}{images/02-market-economics-stem-coding-robot.pdf}
+\end{textblock*}
+\begin{textblock*}{4.00in}(4.00in,8.88in)
+  \portfolioCaption{\textbf{Product launch.} A product-launch research report combining market demand, competitor analysis, unit economics, compliance considerations, and a recommended launch concept.}
+\end{textblock*}
 
 \end{document}
