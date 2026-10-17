@@ -9,7 +9,9 @@
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \usepackage{graphicx}
-\input{glyphtounicode}
+\ifdefined\pdfglyphtounicode
+  \input{glyphtounicode}
+\fi
 
 \pagestyle{fancy}
 \fancyhf{}
@@ -32,7 +34,9 @@
   {\vspace{-5pt}\scshape\raggedright\large}
   {}{0em}{}[\color{black}\titlerule\vspace{-6pt}]
 
-\pdfgentounicode=1
+\ifdefined\pdfgentounicode
+  \pdfgentounicode=1
+\fi
 
 \newcommand{\resumeItem}[1]{\item\small{#1\vspace{-2pt}}}
 \newcommand{\resumeProjectHeading}[2]{
@@ -94,9 +98,16 @@ learning, and analytics pipelines processing hundreds of gigabytes of data.
 
 \section{Experience}
 \resumeSubHeadingListStart
+    \resumeProjectHeading
+        {Tech \& Product lead $|$ \textit{RunAudit}}{October 2026 -- Ongoing}
+    \resumeItemListStart
+        \resumeItem{Building a full suite for security auditing profession to conduct audit faster.}
+        \resumeItem{Defining product design across numerous features; translating non-technical co-founders' requirements into designs and shipped product.}
+        \resumeItem{Overseeing and managing work of three AI/backend engineers.}
+    \resumeItemListEnd
 
   \resumeProjectHeading
-    {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- Present}
+    {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- October 2026}
   \resumeItemListStart
     \resumeItem{Built and deployed Amazon advertising optimization systems that identified over
     \$400K in budget reallocations, representing \$160K+ in projected incremental profit.}
@@ -109,10 +120,10 @@ learning, and analytics pipelines processing hundreds of gigabytes of data.
   \resumeItemListEnd
 
   \resumeProjectHeading
-    {AI Engineer $|$ \textit{RunAudit} (Contract)}{January 2026 -- Present}
+    {AI Engineer $|$ \textit{RunAudit}}{January 2026 -- April 2026}
   \resumeItemListStart
-    \resumeItem{Built an agentic compliance-documentation system that enabled security auditors to
-    complete ISO 27001 and NIST CSF workflows three times faster.}
+    \resumeItem{Built a LLM pipeline and a tool for assisting security auditors speed up document and policy review in organizations, enabling higher auditor efficiency.}
+    \resumeItem{Redesigned the application bringing appeal to users and potential investors (see https://runaudit.dev).}
   \resumeItemListEnd
 
   \resumeProjectHeading
