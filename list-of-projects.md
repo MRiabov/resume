@@ -14,8 +14,8 @@ need a specific contribution.
   the repository and date range. PR titles are descriptive because they were
   written as change logs, not marketing copy.
 - **Do not invent impact.** PR titles show what was built; the metric bullets
-  in the CV (`$400K` reallocations, `$160K` profit, `~$90K` sales at high
-  advertising efficiency from missing targets, `3x` faster audits) come from the resume
+  in the CV (`~$90K` sales at high advertising efficiency from missing targets,
+  `3x` faster audits) come from the resume
   history or from Maksym and must keep their stated confidence. The
   missing-target number is a colleague-reported ballpark, not a measured
   attribution.
@@ -44,6 +44,27 @@ feasibility, and produces customer-facing reports. Includes realtime
 scraping, competitor/review enrichment, capital-aware viability, purchase
 intent expansion, and agent-to-agent handoffs. Representative PRs: #268,
 #390, #415, #421, #448, #501, #519, #551, #622, #695, #721, #808, #813, #837.
+
+The v1 weekly research shipped (#388, #390, #421, #422, #424). The final redo
+was never PR'd; the code and docs are at
+`/home/maksym/Work/job/worktrees/math.nyle.ai/redo-product-launch/math.nyle.ai`.
+Read `docs/current/product-launch-opportunities.md` (PRD),
+`docs/current/product-launch-opportunities-implementation.md` (technical
+design) and `docs/current/product-launch-executive-summary.md` (customer
+summary). The redo is substantially larger than the shipped v1:
+
+- two-stage workflow: cheap weekly discovery across all sellers, then bounded
+  deep research only for shortlisted opportunities;
+- deep research runs a market agent, deterministic demand expansion, competitor
+  and review analysis, unit economics, compliance and technical feasibility,
+  then writes a business-plan-style report recommending what to launch and how
+  to differentiate;
+- per-opportunity reports plus portfolio-level executive summaries, used by
+  internal teams to recommend products to launch;
+- cost target around $10 per customer run;
+- built on Hatchet workflows and ClickHouse, with typed report JSON, a
+  deterministic fallback, scraper-verified evidence, audit metadata and PDF
+  rendering.
 
 **Insights engine.** Deterministic, precomputed "non-obvious facts" about an
 account, channelled into structured dashboard responses, then rendered into
@@ -155,9 +176,9 @@ confidence label with the number; do not upgrade a ballpark into a measurement.
 
 | Project | Reported outcome | Confidence |
 |---|---|---|
-| Nyle — ads optimisation | $400K+ in budget reallocations, $160K+ incremental profit | Stated in the CV (Maksym-authored) |
+| Nyle — ads optimisation | Former CV claim: $400K+ in budget reallocations, $160K+ incremental profit | Retired from the CVs (projected/estimated); do not reintroduce without Maksym's confirmation |
 | Nyle — missing targets | ~$90K in sales at high advertising efficiency (~$22.5K ad spend; 25% ACOS internally) over the last five months | Colleague-reported ballpark (Nov 2026); not a measured attribution |
-| Nyle — product launch | Customer-facing reports delivered; some recommended products were launched by sellers | Prior CV wording; confirm before reuse |
+| Nyle — product launch | Business-plan-style reports used by internal teams to recommend what to launch and how to differentiate | Final redo built and documented; never PR'd |
 | Nyle — insights | Business owners use weekly profit and waste findings to act | Qualitative; no metric |
 | RunAudit — document review | Auditors complete ISO 27001 / NIST CSF workflows ~3x faster | Stated in the CV; confirm |
 | RunAudit — evidence and workpapers | Auditors review source-anchored evidence and sign off workpapers | Product capability; no external metric |
