@@ -225,8 +225,8 @@ need a specific contribution.
   written as change logs, not marketing copy.
 - **Do not invent impact.** PR titles show what was built; the metric bullets
   in the CV (`$400K` reallocations, `$160K` projected profit, `3x` faster
-  audits, `3-10x` segmentation speedup) come from the resume history and must
-  be confirmed by Maksym before reuse.
+  audits) come from the resume history and must be confirmed by Maksym before
+  reuse.
 - **Dates are PR timestamps, not employment dates.** RunAudit PR activity
   overlaps the Nyle AI period; the resume uses contract dates, which can differ
   from when code was pushed.

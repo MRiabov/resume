@@ -36,9 +36,10 @@
 %     documentation, which is the closest analogue to regulated data.
 %   - Projects section exists to carry the two strongest direct
 %     matches: CAD-QA (dataset + benchmark + evaluation) and the
-%     high-resolution wire segmentation model (imaging at WSI-like
-%     scale). Both were dropped from the general AI resume; they are
-%     the reason this version can compete for a pathology data role.
+%     reproduction of a high-resolution wire segmentation method
+%     (imaging at WSI-like scale). Both were dropped from the general AI
+%     resume; they are the reason this version can compete for a pathology
+%     data role.
 %   - The 2022-23 Pantheon internship is cut: it is the least relevant
 %     role and one page matters more. Re-add it if the application asks
 %     for a complete employment history.
@@ -118,7 +119,7 @@ Data scientist and AI engineer experienced in curating datasets, building reprod
 pipelines and evaluating ML models. At Nyle AI, built analytics over hundreds of gigabytes of
 ClickHouse/PostgreSQL data and ML systems that identified \$400K+ in advertising budget
 reallocations (\$160K+ projected profit). Published a benchmark dataset and evaluation pipeline
-(CAD-QA) and built high-resolution segmentation models. B.Sc. Economics \& Statistics; M.Sc.
+(CAD-QA) and implemented high-resolution segmentation models. B.Sc. Economics \& Statistics; M.Sc.
 Artificial Intelligence in progress.
 % Deciphex: the ad is explicit that datasets, statistics and model
 % validation are the job. The summary deliberately avoids "LLM agents"
@@ -199,15 +200,18 @@ Artificial Intelligence in progress.
     evaluation pipeline for reproducible benchmarking.}
   \resumeItemListEnd
   \resumeProjectHeading
-    {High-Resolution Wire Segmentation $|$ \textit{computer vision}}{September 2025}
+    {High-Resolution Wire Segmentation $|$ \textit{computer vision (reproduction)}}{September 2025}
   \resumeItemListStart
-    \resumeItem{Built a transformer-based segmentation model and tiled inference pipeline for
-    3000$\times$4000 px images, 3--10$\times$ faster and more memory-efficient than prior
-    methods; released code and model weights.}
+    \resumeItem{Reproduced a published transformer-based segmentation method for
+    3000$\times$4000 px images, including tiled inference and memory-bounded execution;
+    released code and model weights.}
     % Deciphex: this is the closest thing in your history to whole-slide
     % imaging. In interview, draw the line explicitly: tiling very large
     % images, handling memory limits, stitching predictions, and
     % validating segmentation output are the same problems at WSI scale.
+    % Do NOT quote the paper's 3-10x speed/memory figures as your own
+    % result. The defensible claim is that you reproduced the method and
+    % built the inference path at that image scale.
   \resumeItemListEnd
 \resumeSubHeadingListEnd
 

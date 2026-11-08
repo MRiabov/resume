@@ -15,10 +15,10 @@ need a specific contribution.
   written as change logs, not marketing copy.
 - **Do not invent impact.** PR titles show what was built; the metric bullets
   in the CV (`$400K` reallocations, `$160K` projected profit, `~$30K` extra
-  budget at ~25% ACOS from missing targets, `3x` faster audits, `3-10x`
-  segmentation speedup) come from the resume history or from Maksym and must
-  keep their stated confidence. The missing-target number is a
-  colleague-reported ballpark, not a measured attribution.
+  budget at ~25% ACOS from missing targets, `3x` faster audits) come from the
+  resume history or from Maksym and must keep their stated confidence. The
+  missing-target number is a colleague-reported ballpark, not a measured
+  attribution.
 - **Dates are PR timestamps, not employment dates.** RunAudit PR activity
   overlaps the Nyle AI period; the resume uses contract dates, which can differ
   from when code was pushed.
@@ -142,7 +142,7 @@ confidence label with the number; do not upgrade a ballpark into a measurement.
 | Nyle — insights | Business owners use weekly profit and waste findings to act | Qualitative; no metric |
 | RunAudit — document review | Auditors complete ISO 27001 / NIST CSF workflows ~3x faster | Stated in the CV; confirm |
 | RunAudit — evidence and workpapers | Auditors review source-anchored evidence and sign off workpapers | Product capability; no external metric |
-| Personal — wire segmentation | 3–10x faster and more memory-efficient than prior methods | Project claim; GitHub and Hugging Face artefacts exist |
+| Personal — wire segmentation | Reproduced a published transformer segmentation method and released code and weights | Reproduction; the speed and memory figures belong to the paper, not an independent result |
 
 CV-ready phrasing for the missing-targets result:
 
@@ -160,7 +160,7 @@ CV-ready phrasing for the missing-targets result:
 | Reproducible analytics over hundreds of GB | Nyle #248, #462, #785–#787, #921 |
 | Evidence traceability and audit-grade documentation | RunAudit #102, #112, #161, #165, #261, #284 |
 | LLM document review, ~3x faster audits | RunAudit #27, #35, #48; metric comes from resume history, not a PR |
-| Imaging at whole-slide-like scale | personal `wire-seg-hr-impl` / `WireSegHR`; not in the company repos |
+| Imaging at whole-slide-like scale | personal `wire-seg-hr-impl` / `WireSegHR` (a paper reproduction); not in the company repos |
 | Statistical grounding | B.Sc. Economics & Statistics; not repo evidence |
 
 ### Caveats
