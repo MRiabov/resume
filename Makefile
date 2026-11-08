@@ -12,3 +12,7 @@ watch:
 
 clean:
 	cd $(LATEX_DIR) && latexmk -c $(LATEX_MAIN)
+
+.PHONY: projects
+projects:
+	python3 scripts/generate_list_of_projects.py
