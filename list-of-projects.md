@@ -129,6 +129,22 @@ built the document-review product:
 - product/specs: PRD and architecture overhaul (`runaudit-specs` #11),
   workbench documentation (#24), and a spec per feature.
 
+### Personal projects (outside the PR index)
+
+These are not in the company PR tables, but they are the evidence behind two
+CV project bullets. Keep the provenance attached.
+
+- **CAD-QA** — a domain-specific dataset for evaluating language models on CAD
+  and spatial reasoning. The dataset was released publicly; there is **no
+  first-author paper and no peer-reviewed publication**, and it is **not
+  current SOTA**. The defensible contribution is dataset construction,
+  validation, documentation and the evaluation pipeline. Do not write
+  "published a benchmark" without qualification.
+- **High-resolution wire segmentation** — a reproduction of a published
+  transformer segmentation method, with tiled inference at 3000x4000 px. Code
+  and weights were released. The speed and memory figures belong to the paper,
+  not to an independent result.
+
 ### Reported outcomes
 
 Use these when a CV or application needs proof that a project worked. Keep the
@@ -155,6 +171,7 @@ CV-ready phrasing for the missing-targets result:
 | Claim used in the CV | Where the evidence is |
 |---|---|
 | Curated evaluation dataset and harness | `runaudit-backend` #42, `runaudit-devtools` #5/#8, `runaudit` #128/#133/#163 |
+| Released dataset and evaluation pipeline | personal CAD-QA (dataset release; no first-author paper, not current SOTA) |
 | Model evaluation, failure analysis, backtests | Nyle #420, #456, #507, #660; RunAudit `gap-analysis-engine` #17 |
 | Missing-target recommendations produced real allocations | Nyle #283, #420, #578, #626, #660, #692; `~$30K at ~25% ACOS` is colleague-reported (ballpark) |
 | Reproducible analytics over hundreds of GB | Nyle #248, #462, #785–#787, #921 |
@@ -174,9 +191,10 @@ CV-ready phrasing for the missing-targets result:
   the CV says April 2026; RunAudit split-repo activity (April–August) overlaps
   the Nyle period. Use the CV's employment dates in applications.
 - **Company repos are private.** Links only resolve for accounts with access.
-- **Personal projects are not in this file.** CAD-QA, `wire-seg-hr-impl`,
-  `RepairsComponents-v0`, HereCRM, and CodeContext have no company PR history.
-  Add a short section here if an application needs them.
+- **Personal projects have their own section above.** CAD-QA and
+  `wire-seg-hr-impl` are summarised with their provenance. `RepairsComponents-v0`,
+  HereCRM, and CodeContext are not listed; add them only if an application
+  needs them.
 - Regenerate before relying on the totals; the file is a snapshot, not a live
   view.
 
