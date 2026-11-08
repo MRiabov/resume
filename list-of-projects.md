@@ -176,7 +176,7 @@ CV-ready phrasing for the missing-targets result:
 | Released dataset and evaluation pipeline | personal CAD-QA (dataset release; no first-author paper, not current SOTA) |
 | Model evaluation, failure analysis, backtests | Nyle #420, #456, #507, #660; RunAudit `gap-analysis-engine` #17 |
 | Missing-target recommendations produced real sales | Nyle #283, #420, #578, #626, #660, #692; `~$90K sales at 25% ACOS` is colleague-reported (ballpark) |
-| Reproducible analytics over hundreds of GB | Nyle #248, #462, #785–#787, #921 |
+| Reproducible big-data analytics | Nyle #248, #462, #785–#787, #921 |
 | Evidence traceability and audit-grade documentation | RunAudit #102, #112, #161, #165, #261, #284 |
 | LLM document review, ~3x faster audits | RunAudit #27, #35, #48; metric comes from resume history, not a PR |
 | Imaging at whole-slide-like scale | personal `wire-seg-hr-impl` / `WireSegHR` (a paper reproduction); not in the company repos |
