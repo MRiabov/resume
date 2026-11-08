@@ -66,6 +66,13 @@ summary). The redo is substantially larger than the shipped v1:
   deterministic fallback, scraper-verified evidence, audit metadata and PDF
   rendering.
 
+**Why there is no PR:** the company was capital-constrained, so the redo was
+not merged. Instead, Maksym delivered the reports to customers on a
+paid-per-report basis. That is a commercial outcome, not an abandoned branch.
+Keep the capital context in this inventory; do not put the company's financial
+situation on a CV. The defensible CV claim is that the reports were delivered
+to customers for a per-report fee.
+
 **Insights engine.** Deterministic, precomputed "non-obvious facts" about an
 account, channelled into structured dashboard responses, then rendered into
 HTML/PDF reports. Covers channel scoping, actionable steps, schema versions
@@ -178,7 +185,7 @@ confidence label with the number; do not upgrade a ballpark into a measurement.
 |---|---|---|
 | Nyle — ads optimisation | Former CV claim: $400K+ in budget reallocations, $160K+ incremental profit | Retired from the CVs (projected/estimated); do not reintroduce without Maksym's confirmation |
 | Nyle — missing targets | ~$90K in sales at high advertising efficiency (~$22.5K ad spend; 25% ACOS internally) over the last five months | Colleague-reported ballpark (Nov 2026); not a measured attribution |
-| Nyle — product launch | Business-plan-style reports used by internal teams to recommend what to launch and how to differentiate | Final redo built and documented; never PR'd |
+| Nyle — product launch | Business-plan-style reports used by internal teams and delivered to customers on a paid-per-report basis | Final redo built and documented; never PR'd because the company was capital-constrained |
 | Nyle — insights | Business owners use weekly profit and waste findings to act | Qualitative; no metric |
 | RunAudit — document review | Auditors complete ISO 27001 / NIST CSF workflows ~3x faster | Stated in the CV; confirm |
 | RunAudit — evidence and workpapers | Auditors review source-anchored evidence and sign off workpapers | Product capability; no external metric |
