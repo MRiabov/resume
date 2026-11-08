@@ -14,8 +14,8 @@ need a specific contribution.
   the repository and date range. PR titles are descriptive because they were
   written as change logs, not marketing copy.
 - **Do not invent impact.** PR titles show what was built; the metric bullets
-  in the CV (`$400K` reallocations, `$160K` profit, `~$90K` sales at
-  25% ACOS from missing targets, `3x` faster audits) come from the resume
+  in the CV (`$400K` reallocations, `$160K` profit, `~$90K` sales at high
+  advertising efficiency from missing targets, `3x` faster audits) come from the resume
   history or from Maksym and must keep their stated confidence. The
   missing-target number is a colleague-reported ballpark, not a measured
   attribution.
@@ -57,11 +57,12 @@ opportunities: risk ranking, relevance scoring, LLM review, ACOS guardrails,
 impact estimation, capturable demand, stage caches, and snapshot serving.
 This is the closest thing in the Nyle history to "build a model, validate it,
 then ship a decision surface". **Outcome:** colleagues reported roughly
-**$90K in sales at 25% ACOS** from the missing-target recommendations, over
-the last five months of the Nyle engagement. At 25% ACOS that implies about
-$22.5K of ad spend. The five-month period is Maksym's figure, not a PR-derived
-window; treat the numbers as colleague-reported ballparks, not a measured
-attribution. Representative PRs: #175, #283, #404, #420, #507, #577,
+**$90K in sales at high advertising efficiency** from the missing-target
+recommendations, over the last five months of the Nyle engagement. Internally,
+that was 25% ACOS, which implies about $22.5K of ad spend. Do not put ACOS or
+the percentage on a CV: readers outside ad tech cannot tell whether 25% is
+good. The five-month period is Maksym's figure, not a PR-derived window; treat
+the numbers as colleague-reported ballparks, not a measured attribution. Representative PRs: #175, #283, #404, #420, #507, #577,
 #578, #615, #626, #660, #692, #754.
 
 **Market Intelligence and forecasting.** Search Query Performance ingestion,
@@ -155,7 +156,7 @@ confidence label with the number; do not upgrade a ballpark into a measurement.
 | Project | Reported outcome | Confidence |
 |---|---|---|
 | Nyle — ads optimisation | $400K+ in budget reallocations, $160K+ incremental profit | Stated in the CV (Maksym-authored) |
-| Nyle — missing targets | ~$90K in sales at ~25% ACOS (~$22.5K ad spend) over the last five months | Colleague-reported ballpark (Nov 2026); not a measured attribution |
+| Nyle — missing targets | ~$90K in sales at high advertising efficiency (~$22.5K ad spend; 25% ACOS internally) over the last five months | Colleague-reported ballpark (Nov 2026); not a measured attribution |
 | Nyle — product launch | Customer-facing reports delivered; some recommended products were launched by sellers | Prior CV wording; confirm before reuse |
 | Nyle — insights | Business owners use weekly profit and waste findings to act | Qualitative; no metric |
 | RunAudit — document review | Auditors complete ISO 27001 / NIST CSF workflows ~3x faster | Stated in the CV; confirm |
@@ -165,7 +166,7 @@ confidence label with the number; do not upgrade a ballpark into a measurement.
 CV-ready phrasing for the missing-targets result:
 
 > Built Amazon advertising opportunity scoring that surfaced missing targets;
-> the recommendations generated ~$90K in sales at 25% ACOS (~$22.5K ad spend)
+> the recommendations generated ~$90K in sales at high advertising efficiency
 > in five months.
 
 ### Mapping CV claims to evidence
@@ -175,7 +176,7 @@ CV-ready phrasing for the missing-targets result:
 | Curated evaluation dataset and harness | `runaudit-backend` #42, `runaudit-devtools` #5/#8, `runaudit` #128/#133/#163 |
 | Released dataset and evaluation pipeline | personal CAD-QA (dataset release; no first-author paper, not current SOTA) |
 | Model evaluation, failure analysis, backtests | Nyle #420, #456, #507, #660; RunAudit `gap-analysis-engine` #17 |
-| Missing-target recommendations produced real sales | Nyle #283, #420, #578, #626, #660, #692; `~$90K sales at 25% ACOS` is colleague-reported (ballpark) |
+| Missing-target recommendations produced real sales | Nyle #283, #420, #578, #626, #660, #692; `~$90K sales at high advertising efficiency` is colleague-reported (ballpark) |
 | Reproducible big-data analytics | Nyle #248, #462, #785–#787, #921 |
 | Evidence traceability and audit-grade documentation | RunAudit #102, #112, #161, #165, #261, #284 |
 | LLM document review, ~3x faster audits | RunAudit #27, #35, #48; metric comes from resume history, not a PR |
