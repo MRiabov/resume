@@ -22,6 +22,10 @@ need a specific contribution.
 - **Dates are PR timestamps, not employment dates.** RunAudit PR activity
   overlaps the Nyle AI period; the resume uses contract dates, which can differ
   from when code was pushed.
+- **Writing an application answer?** Reuse
+  [Application answers](#application-answers) rather than rewriting a story
+  from memory; it carries the design, the PR evidence and the claims not to
+  make. Add a new entry whenever an answer turns out well.
 
 ## Where to look first
 
@@ -103,6 +107,9 @@ Keyword Planner ETL. Representative PRs: #207, #251, #343, #360, #381, #451,
 attention, paid/organic cannibalisation curves, budget caps, branded-search
 and low-stock guardrails, and centralised lost-sales formulas. Representative
 PRs: #182, #188, #250, #279, #282, #292, #378, #592, #620, #673, #715.
+The strongest single story in this workstream is the branded-search
+incrementality finding; it is written up as an interview answer in
+[Application answers](#application-answers) below.
 
 **Data platform, ETL, and reliability.** ClickHouse extracts and integration
 tests, replica sync, historical snapshots, category refresh, uv workspace
@@ -210,6 +217,90 @@ CV-ready phrasing for the missing-targets result:
 | LLM document review, ~3x faster audits | RunAudit #27, #35, #48; metric comes from resume history, not a PR |
 | Imaging at whole-slide-like scale | personal `wire-seg-hr-impl` / `WireSegHR` (a paper reproduction); not in the company repos |
 | Statistical grounding | B.Sc. Economics & Statistics; not repo evidence |
+
+### Application answers
+
+Long-form answers to application and interview questions, kept here so a later
+session reuses them instead of rewriting from memory. Each one separates the
+mechanically verifiable part (PRs) from the narrated part (what was measured,
+what was concluded), and keeps the confidence labels.
+
+**"Describe an experiment you ran on an ML pipeline" — branded-search
+incrementality, Nyle AI.**
+
+- **Claim being defended:** advertising on own-brand search terms did not
+  create incremental sales once the listing already ranked well organically,
+  so the system stopped recommending that spend.
+- **Design:** observational backtest, not a randomised holdout. Search terms
+  were labelled branded / non-branded (own brand vs competitor brand, fuzzy
+  typo matching gated by an LLM, Amazon and Google); historical terms were
+  bucketed by the organic rank the listing held; a panel of weeks was replayed
+  to estimate marginal sales per marginal unit of ad spend per bucket. The
+  organic-rank split is the natural control, because spend was not randomised;
+  the branded bucket was cross-checked against weeks where spend did move.
+- **Finding:** in the branded bucket the marginal return collapsed towards
+  zero once organic rank was strong - spend moved, sales did not. Non-branded
+  buckets kept a positive slope. Where the listing did not rank well, branded
+  ads still converted, which is why the conclusion is about organic rank, not
+  about brand terms being worthless.
+- **What shipped:** paid/organic cannibalisation curves that discount forecast
+  sales for placements the listing would win anyway, feeding the bid
+  optimiser, plus a branded-query top-of-search threshold rule.
+- **Evidence:** labels #334, #392, #516, #530, #537; cannibalisation curves and
+  bid-task integration #378, normalisation #409/#457, monotone enforcement
+  #540 (open) → #620 (merged); Google cannibalisation #521; SQP top-of-search
+  thresholds #671; backtest documentation #456.
+- **Guardrail caveat:** the direct "block branded ads above an organic-rank
+  threshold" PR #182 was **closed, not merged**. Do not claim the block
+  shipped; say the finding fed the cannibalisation curves and the threshold
+  rule, which did merge.
+- **No dollar figure.** The `~$90K` belongs to missing-target recommendations.
+  Do not borrow it for this workstream, and do not present the backtest as
+  causal evidence from an A/B test.
+
+Answer text, as used in applications:
+
+```text
+The result: ads on branded search terms were cannibalising organic sales, so we
+stopped buying them where the product already ranked well. Replaying historical
+search-term data showed that cutting branded spend held sales flat, while
+non-branded spend kept a positive return.
+
+Context. I was an ML scientist and engineer on the ads optimisation team at an
+ecommerce SaaS; the product recommended where sellers should advertise, and I
+built the pipeline that found and scored new placements.
+
+The observation. Sellers advertising on their own brand term see excellent
+platform metrics: high CTR, high attributed ROAS. Those are attribution, not
+incrementality. Amazon credits the ad with a sale the organic listing would
+probably have won anyway. A shopper searching a brand name has already decided
+what to buy; the ad pays for a click that was coming for free.
+
+The experiment. I labelled search terms branded / non-branded (own brand vs
+competitor brand, LLM review plus fuzzy matching for typos and localised
+spellings), then bucketed historical terms by the organic rank the product held
+at the time. For each bucket I replayed a panel of weeks and estimated marginal
+sales per marginal unit of ad spend: does the return fall to zero above some
+organic rank, and does sales respond to spend at all in the branded bucket?
+Because I was cutting across time rather than randomising, I used the
+organic-rank split as the natural comparison and checked the flat-spend bucket
+against weeks where spend did move.
+
+Result. In the branded bucket, marginal sales per marginal spend collapsed
+towards zero once organic rank was strong: spend moved, the sales line did not.
+Non-branded buckets kept a positive slope. Where we did not rank well, the same
+branded ads still converted - so it was organic rank, not the brand, that made
+them useless.
+
+What shipped. The finding became paid/organic cannibalisation curves (later
+enforced monotone) that discount forecast sales for placements the listing
+would win anyway, feeding the bid optimiser, plus a branded-query threshold
+rule. The system stopped recommending spend on terms it could not defend.
+
+Caveat. This is a backtest, not a randomised holdout: observational,
+seasonality- and selection-exposed. I would present the direction as solid and
+any single euro figure as an estimate.
+```
 
 ### Caveats
 
