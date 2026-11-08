@@ -156,39 +156,38 @@ and evaluation pipeline. M.Sc. Artificial Intelligence (expected 2027).
     \resumeProjectHeading
         {Tech \& Product Lead $|$ \textit{RunAudit}}{October 2026 -- Ongoing}
     \resumeItemListStart
-        \resumeItem{Leading an AI-assisted audit platform that tests security controls against
-        ISO 27001, NIST CSF, SOC 2, GDPR and DORA, producing evidence-linked findings that
-        auditors can trace back to source documents.}
-        \resumeItem{Defining data models, metadata and validation rules for evidence ingestion,
-        document review and workpapers, including source anchoring and provenance across PDF,
-        Excel and Markdown.}
-        \resumeItem{Translating non-technical requirements into product designs and data
-        specifications; directing three AI/backend engineers.}
+        \resumeItem{Own product and delivery for a three-engineer team building an AI audit
+        platform for security audit firms.}
+        \resumeItem{The platform reviews security documentation against ISO 27001, NIST CSF,
+        SOC 2, GDPR and DORA and shows auditors where evidence is missing or non-compliant,
+        with every finding linked to the source document.}
+        \resumeItem{Work directly with non-technical founders to turn customer requirements into
+        shipped product, and set the evidence standards that make audit findings defensible.}
     \resumeItemListEnd
 
   \resumeProjectHeading
     {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- October 2026}
   \resumeItemListStart
-    \resumeItem{Built and deployed advertising optimisation systems that identified over \$400K in
-    budget reallocations, representing \$160K+ in incremental profit.}
-    \resumeItem{Designed reproducible big-data analytics on ClickHouse and PostgreSQL, including
-    ingestion, transformation, caching and SQL coverage tests for weekly decision-support metrics.}
-    \resumeItem{Built and evaluated ML and LLM systems for advertising opportunity detection,
-    search-term relevance and demand forecasting, using backtests, guardrails and failure
-    analysis to qualify outputs.}
-    \resumeItem{Built an agentic product-launch system producing evidence reports on market demand,
-    competitors, unit economics and compliance.}
+    \resumeItem{Built and deployed Amazon advertising optimisation systems that identified over
+    \$400K in budget reallocations, delivering \$160K+ in incremental profit.}
+    \resumeItem{Built the analytics behind weekly profit recommendations that showed Amazon
+    sellers where to cut wasted ad spend and adjust pricing and inventory.}
+    \resumeItem{Built and evaluated ML and LLM systems that find advertising opportunities, score
+    search-term relevance and forecast demand, validating them against historical outcomes
+    before release.}
+    \resumeItem{Built an agentic product-launch research system that produces customer-facing
+    reports on market demand, competitors, unit economics and compliance.}
   \resumeItemListEnd
 
   \resumeProjectHeading
     {AI Engineer $|$ \textit{RunAudit}}{January 2026 -- April 2026}
   \resumeItemListStart
-    \resumeItem{Built an LLM pipeline that reviews security policies and documents against
-    ISO 27001 and NIST CSF, helping auditors complete workflows roughly three times faster.}
-    \resumeItem{Built a curated evaluation dataset and harness to measure extraction and
-    gap-analysis quality, with LLM tracing and observability.}
-    \resumeItem{Normalised PDF, Excel and Markdown evidence into a common document model with
-    anchored citations for review.}
+    \resumeItem{Built an LLM system that reviews security policies and documents against
+    ISO 27001 and NIST CSF, helping auditors complete reviews about three times faster.}
+    \resumeItem{Built the evaluation dataset and quality checks used to measure how accurately
+    the system finds compliance gaps, so model changes could be compared objectively.}
+    \resumeItem{Brought PDF, Excel and Markdown evidence into one reviewable format, with every
+    finding cited back to its source.}
   \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -198,9 +197,9 @@ and evaluation pipeline. M.Sc. Artificial Intelligence (expected 2027).
   \resumeProjectHeading
     {CAD-QA $|$ \textit{dataset and evaluation pipeline}}{March 2025 -- April 2025}
   \resumeItemListStart
-    \resumeItem{Created and released a domain-specific dataset for evaluating language models on
-    CAD and spatial reasoning; designed the data-generation, validation and evaluation pipeline
-    for reproducible benchmarking.}
+    \resumeItem{Created and released a dataset for evaluating language models on CAD and spatial
+    reasoning, including the data generation, validation and scoring needed for reproducible
+    comparisons.}
     % Deciphex: CAD-QA is a released dataset, not a peer-reviewed paper,
     % and it is not current SOTA. "Released" is the accurate verb; do not
     % imply first-author publication. It is still direct evidence for
@@ -210,8 +209,8 @@ and evaluation pipeline. M.Sc. Artificial Intelligence (expected 2027).
   \resumeProjectHeading
     {High-Resolution Wire Segmentation $|$ \textit{computer vision (reproduction)}}{September 2025}
   \resumeItemListStart
-    \resumeItem{Reproduced a published transformer-based segmentation method for
-    3000$\times$4000 px images, including tiled inference and memory-bounded execution;
+    \resumeItem{Reproduced a published transformer-based segmentation method for very large
+    images (3000$\times$4000 px), including the pipeline needed to run it within memory limits;
     released code and model weights.}
     % Deciphex: this is the closest thing in your history to whole-slide
     % imaging. In interview, draw the line explicitly: tiling very large
@@ -246,9 +245,9 @@ and evaluation pipeline. M.Sc. Artificial Intelligence (expected 2027).
 %   Dataset curation      -> CAD-QA: generated, validated and documented
 %                            a benchmark dataset; RunAudit "silver" eval
 %                            reference dataset.
-%   Reproducible work     -> Nyle pipelines (SQL coverage tests, CI,
-%                            caching, versioned releases); Git/CI/CD.
-%   Model evaluation      -> Backtests, guardrails, failure analysis,
+%   Reproducible work     -> Nyle analytics validated against historical
+%                            outcomes; CI, versioned releases.
+%   Model evaluation      -> Validation against historical outcomes,
 %                            error analysis, benchmark design.
 %   Imaging               -> Wire segmentation at 3000x4000 px; tiling,
 %                            memory constraints, prediction stitching.
