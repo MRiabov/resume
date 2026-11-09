@@ -1,117 +1,140 @@
-company,hq_city,hq_state,sector,ireland_sites,cv,confidence,evidence
-DocuSign,San Francisco,CA,SaaS / e-signature,Dublin,ML,A,ML Engineer + Lead ML Engineer live (careers.docusign.com)
-Workday,Pleasanton,CA,HR & finance SaaS,Dublin,ML,A,"Senior Applied AI Engineer, Applied AI Engineer live"
-Sirius XM,New York,NY,Media / audio,Dublin,ML,A,"Senior ML Engineer, Senior Staff ML Engineer live"
-2K (Take-Two),New York,NY,Gaming,Dublin,ML,A,Senior ML Engineer live
-Sonatus,Sunnyvale,CA,Automotive software,Dublin,ML,A,Staff ML Engineer live
-Dun & Bradstreet,Jacksonville,FL,Data & analytics,Dublin,ML,A,AI Engineer (R-20123) live
-PayPal,San Jose,CA,Payments,"Dublin, Dundalk",ML,A,Staff ML Engineer live
-Intercom,San Francisco,CA,Customer-service AI,Dublin,ML,A,"Senior Product Engineer, AI Infrastructure live"
-Analog Devices,Wilmington,MA,Semiconductors,Limerick,ML,A,Principal AI/ML Robotics Simulation Engineer live
-McKesson,Irving,TX,Healthcare distribution,Cork,ML,A,"Sr Specialist, ML Engineering live"
-Telnyx,Chicago,IL,Telecom API,Dublin,Backend,A,Senior Software Engineer (Python) live
-Etsy,Brooklyn,NY,Marketplace,Dublin,Either,A,"Senior SWE, ML Search Systems live"
-Fidelity Investments,Boston,MA,Financial services,"Dublin, Galway",Either,A,"AI Engineering, full-stack and platform roles live"
-JPMorganChase,New York,NY,Banking,"Dublin, Cork",Either,A,"Cloud Agentic AI, Senior Lead SWE Python live"
-Fiserv,Milwaukee,WI,Payments,Dublin,Backend,A,Technical Lead live
-Bank of America,Charlotte,NC,Banking,Dublin,Either,A,"12 open Irish roles, technology-heavy"
-Squarespace,New York,NY,Website SaaS,Dublin,Backend,A,"Senior SWE Backend, Database live"
-Toast,Boston,MA,Restaurant SaaS,Dublin,Either,A,120-job AI R&D expansion announced
-Anthropic,San Francisco,CA,AI lab,Dublin,ML,A,Dublin engineering / research roles open
-Salesforce,San Francisco,CA,SaaS,Dublin,Either,A,221 open Irish roles (most on the board)
-Amazon Web Services,Seattle,WA,Cloud,Dublin,Either,A,163 open Irish roles
-Amazon,Seattle,WA,E-commerce / cloud,Dublin,Either,A,99 open Irish roles
-Google,Mountain View,CA,Technology,Dublin,Either,A,97 open Irish roles; EU HQ + engineering
-Microsoft,Redmond,WA,Technology,Dublin,Either,A,48 open Irish roles
-Stripe,South San Francisco,CA,Payments,Dublin,Either,A,90 open Irish roles
-MongoDB,New York,NY,Database,Dublin,Backend,A,63 roles; Dublin is an engineering + product hub
-Susquehanna International Group,Bala Cynwyd,PA,Trading,Dublin,Either,A,74 open Irish roles; heavy Python/quant
-Oracle,Austin,TX,Technology,Dublin,Backend,A,Principal Network Reliability Engineer live
-ServiceNow,Santa Clara,CA,Enterprise SaaS,Dublin,Either,A,14 Irish roles; 600+ person Dublin product hub
-Citi,New York,NY,Banking,Dublin,Either,A,Director of GenAI Engineering live
-Abbott,Abbott Park,IL,Medtech,"Sligo, Longford, Clonmel, Cootehill",ML,A,"Senior Data Engineer (Sligo) live, Data/AI team"
-Intel,Santa Clara,CA,Semiconductors,Leixlip,Verify,B,Checked Nov 2026: no ML roles at Leixlip; site is fab/process engineering
-Apple,Cupertino,CA,Technology,Cork,Either,B,"Cork is a 6,000+ person campus with engineering and ops"
-IBM,Armonk,NY,Technology,Dublin,Either,B,IBM Research Dublin + software
-Cisco,San Jose,CA,Networking,Dublin,Backend,B,Dublin engineering presence
-Dell,Round Rock,TX,Hardware / infrastructure,Cork,Backend,B,"Cork campus, engineering and support"
-AMD,Santa Clara,CA,Semiconductors,Dublin,Verify,B,Checked Nov 2026: no ML roles in Dublin; site is CPU/GPU design and verification
-Qualcomm,San Diego,CA,Semiconductors,Cork,Verify,B,"Unverified; Cork is design/R&D, expect verification not ML"
-onsemi,Scottsdale,AZ,Semiconductors,Limerick,Verify,B,Checked Nov 2026: no ML roles in Limerick; site is analog/mixed-signal design
-Broadcom (incl. VMware),Palo Alto,CA,Semiconductors / software,Cork,Backend,B,Cork campus
-Uber,San Francisco,CA,Mobility,Limerick,Backend,B,Limerick centre of excellence
-Zendesk,San Francisco,CA,Customer support SaaS,Dublin,Backend,B,"Dublin product/engineering, cited by IDA"
-HubSpot,Cambridge,MA,Marketing / CRM SaaS,Dublin,Backend,B,Dublin office; check engineering reqs
-GitLab,All-remote,US,Developer tools,Remote Ireland,Backend,B,All-remote; hires in Ireland
-Goldman Sachs,New York,NY,Banking,Dublin,Backend,B,Dublin engineering
-Morgan Stanley,New York,NY,Banking,Dublin,Backend,B,Dublin technology
-State Street,Boston,MA,Custody / asset servicing,"Dublin, Kilkenny",Backend,B,Large Irish technology footprint
-Northern Trust,Chicago,IL,Custody,Limerick,Backend,B,Limerick technology centre
-Optum (UnitedHealth),Minnetonka,MN,Healthcare,"Dublin, Letterkenny",Either,B,"Two Irish sites, engineering and data"
-Pfizer,New York,NY,Pharma,"Dublin, Cork",ML,B,Digital/data roles across Irish sites
-Merck & Co (MSD),Rahway,NJ,Pharma,"Dublin, Cork, Tipperary, Kildare",ML,B,Large manufacturing + data science footprint
-Johnson & Johnson,New Brunswick,NJ,Medtech / pharma,"Cork, Limerick",ML,B,Cork and Limerick sites
-Medtronic,Minneapolis,MN,Medtech,"Galway, Dublin",ML,B,Galway is a major R&D and manufacturing hub
-Boston Scientific,Marlborough,MA,Medtech,"Galway, Clonmel",ML,B,Galway R&D
-Stryker,Kalamazoo,MI,Medtech,"Cork, Limerick",ML,B,Cork and Limerick
-Eli Lilly,Indianapolis,IN,Pharma,"Limerick, Kinsale",ML,B,New Limerick and Kinsale sites
-Amgen,Thousand Oaks,CA,Biotech,Dublin,ML,B,Dun Laoghaire facility + Dublin office
-Regeneron,Tarrytown,NY,Biotech,Limerick,ML,B,Industrial operations + data
-Thermo Fisher,Waltham,MA,Life sciences,Cork,ML,B,Cork site
-Bristol Myers Squibb,New York,NY,Pharma,Dublin,ML,B,Cruiserath + Dublin
-Notion,San Francisco,CA,Productivity SaaS,Dublin,Backend,B,Dublin presence cited by Built In
-Asana,San Francisco,CA,Productivity SaaS,Dublin,Backend,B,Dublin presence cited by Built In
-Rippling,San Francisco,CA,HR / IT SaaS,Dublin,Backend,B,Dublin office; mostly GTM roles seen
-Palantir,Denver,CO,Data platforms,Dublin,Either,B,Dublin office; forward-deployed engineering
-Mastercard,Purchase,NY,Payments,Dublin,Either,B,Dublin is the European Technology Hub + R&D Foundry
-Datadog,New York,NY,Observability,Dublin,Backend,B,Dublin is a European hub
-DraftKings,Boston,MA,Sportsbook / gaming,Dublin,Backend,B,Dublin engineering team
-Klaviyo,Boston,MA,Marketing SaaS,Dublin,Backend,B,2025 Dublin office; 100+ roles planned
-NextRoll,San Francisco,CA,Adtech / ML,Dublin,ML,B,Dublin is one of four international hubs
-Workhuman,Framingham,MA,HR SaaS,Dublin,Backend,B,Dublin is the engineering base
-Udemy,San Francisco,CA,Edtech,Dublin,Backend,B,Dublin office
-Pluralsight,Draper,UT,Edtech,Dublin,Backend,B,Grand Canal Dock office
-Clearwater Analytics,Boise,ID,Fintech / investment ops,Dublin,Backend,B,Enfusion Dublin office (acquired)
-Sojern,Omaha,NE,Travel adtech,Dublin,ML,B,Dublin office
-Smartling,New York,NY,Translation SaaS,Dublin,Backend,B,Dublin office
-Meta,Menlo Park,CA,Technology,Dublin,Either,B,Engineering roles in Dublin; recheck which
-LinkedIn,Sunnyvale,CA,Technology,Dublin,Either,B,Engineering + EMEA HQ roles
-Microchip Technology,Chandler,AZ,Semiconductors,Cork,Verify,C,"Unverified; expect design/verification, not ML"
-Synopsys,Sunnyvale,CA,EDA,Dublin,Verify,C,"Unverified; EDA R&D, not applied ML"
-Cadence Design Systems,San Jose,CA,EDA,Cork,Verify,C,"Unverified; EDA R&D, not applied ML"
-Cloud Software Group (Citrix),Fort Lauderdale,FL,Software,Dublin,Backend,C,Dublin site
-Akamai,Cambridge,MA,CDN / security,Dublin,Backend,C,Dublin site
-Airbnb,San Francisco,CA,Travel marketplace,Dublin,Backend,C,Dublin office; engineering unconfirmed
-Dropbox,San Francisco,CA,SaaS,Dublin,Backend,C,Dublin office
-Twilio,San Francisco,CA,Communications API,Dublin,Backend,C,Dublin office
-Zoom,San Jose,CA,Communications,Dublin,Backend,C,Dublin office
-Cloudflare,San Francisco,CA,Security / edge,Dublin,Backend,C,Dublin office
-CrowdStrike,Austin,TX,Security,Dublin,Backend,C,Dublin office
-Okta,San Francisco,CA,Identity,Dublin,Backend,C,Dublin office
-Visa,San Francisco,CA,Payments,Dublin,Backend,C,Dublin office
-American Express,New York,NY,Payments,Dublin,Backend,C,Dublin office
-BNY,New York,NY,Custody,Dublin,Backend,C,Dublin office
-BlackRock,New York,NY,Asset management,Dublin,Backend,C,Dublin office
-FIS,Jacksonville,FL,Fintech,Dublin,Backend,C,Dublin office
-Broadridge,Lake Success,NY,Fintech,Dublin,Backend,C,Dublin office
-Bloomberg,New York,NY,Financial data,Dublin,Backend,C,Dublin office
-Equifax,Atlanta,GA,Credit data,Dublin,Backend,C,Dublin office
-Block (Square),Oakland,CA,Payments,Dublin,Backend,C,Dublin office
-Snowflake,Bozeman,MT,Data cloud,Dublin,Either,C,Check Irish reqs
-Databricks,San Francisco,CA,Data / AI platform,Dublin,Either,C,Check Irish reqs
-Elastic,San Francisco,CA,Search / observability,Dublin,Backend,C,Distributed employer; check Ireland
-Confluent,Mountain View,CA,Data streaming,Dublin,Backend,C,Check Irish reqs
-OpenAI,San Francisco,CA,AI lab,Dublin,ML,C,Dublin office announced; check engineering reqs
-Gilead Sciences,Foster City,CA,Biotech,Dublin,ML,C,Dublin office
-Biogen,Cambridge,MA,Biotech,Dublin,ML,C,Dublin office
-Baxter,Deerfield,IL,Medtech,Mayo,ML,C,Castlebar site
-BD,Franklin Lakes,NJ,Medtech,Drogheda,ML,C,Drogheda site
-Zimmer Biomet,Warsaw,IN,Medtech,Galway,ML,C,Galway site
-Teleflex,Wayne,PA,Medtech,Athlone,ML,C,Athlone site
-Merit Medical,South Jordan,UT,Medtech,Galway,ML,C,Galway site
-Viatris,Canonsburg,PA,Pharma,Dublin,ML,C,Dublin office
-Organon,Jersey City,NJ,Pharma,Dublin,ML,C,Dublin office
-GE HealthCare,Chicago,IL,Medtech,Cork,ML,C,Cork site
-Carrier,Palm Beach Gardens,FL,HVAC / industrial,Cork,Backend,C,Cork site
-Honeywell,Charlotte,NC,Industrial,Dublin,Backend,C,Irish site; check software roles
-Emerson,St. Louis,MO,Industrial automation,Dublin,Backend,C,Irish site; check software roles
+company,hq_city,hq_state,sector,ireland_sites,cv,confidence,source,evidence,citation
+2K (Take-Two),New York,NY,Gaming,Dublin,ML,A,curated,Senior ML Engineer live,
+Abbott,Abbott Park,IL,Medtech,"Sligo, Longford, Clonmel, Cootehill",ML,A,curated+findall,"Senior Data Engineer (Sligo) live, Data/AI team",https://linkedin.com/in/aditi-sharma-0605
+Amazon,Seattle,WA,E-commerce / cloud,Dublin,Either,A,curated+findall,99 open Irish roles,https://theorg.com/org/amazon/offices/dublin
+Amazon Web Services,Seattle,WA,Cloud,Dublin,Either,A,curated,163 open Irish roles,
+Analog Devices,Wilmington,MA,Semiconductors,Limerick,ML,A,curated+findall,Principal AI/ML Robotics Simulation Engineer live,https://www.idaireland.com/success-stories/analog-devices
+Anthropic,San Francisco,CA,AI lab,Dublin,ML,A,curated,Dublin engineering / research roles open,
+Bank of America,Charlotte,NC,Banking,Dublin,Either,A,curated,"12 open Irish roles, technology-heavy",
+Citi,New York,NY,Banking,Dublin,Either,A,curated,Director of GenAI Engineering live,
+DocuSign,San Francisco,CA,SaaS / e-signature,Dublin,ML,A,curated,ML Engineer + Lead ML Engineer live (careers.docusign.com),
+Dun & Bradstreet,Jacksonville,FL,Data & analytics,Dublin,ML,A,curated,AI Engineer (R-20123) live,
+Etsy,Brooklyn,NY,Marketplace,Dublin,Either,A,curated,"Senior SWE, ML Search Systems live",
+Fidelity Investments,Boston,MA,Financial services,"Dublin, Galway",Either,A,curated+findall,"AI Engineering, full-stack and platform roles live",https://jobs.fidelity.com/ie/jobs/2128870/senior-software-engineer
+Fiserv,Milwaukee,WI,Payments,Dublin,Backend,A,curated,Technical Lead live,
+Google,Mountain View,CA,Technology,Dublin,Either,A,curated+findall,97 open Irish roles; EU HQ + engineering,https://www.irishjobs.ie/jobs/software-engineer/in-dublin
+Intercom,San Francisco,CA,Customer-service AI,Dublin,ML,A,curated+findall,"Senior Product Engineer, AI Infrastructure live",https://www.intercom.com/about?redirect_from=/about/leandra-fishman
+JPMorganChase,New York,NY,Banking,"Dublin, Cork",Either,A,curated+findall,"Cloud Agentic AI, Senior Lead SWE Python live",https://www.jpmorgan.com/IE/en/about-us
+McKesson,Irving,TX,Healthcare distribution,Cork,ML,A,curated,"Sr Specialist, ML Engineering live",
+Microsoft,Redmond,WA,Technology,Dublin,Either,A,curated+findall,48 open Irish roles,https://enterprise.gov.ie/en/news-and-events/department-news/2020/november/23112020a.html
+MongoDB,New York,NY,Database,Dublin,Backend,A,curated+findall,63 roles; Dublin is an engineering + product hub,https://www.mongodb.com/company/office-locations
+Oracle,Austin,TX,Technology,Dublin,Backend,A,curated+findall,Principal Network Reliability Engineer live,https://www.oracle.com/ie/corporate/contact/field-offices
+PayPal,San Jose,CA,Payments,"Dublin, Dundalk",ML,A,curated+findall,Staff ML Engineer live,https://www.idaireland.com/latest-news/press-release/paypal-establishes-ai-and-fraud-data-science-centre-in-dublin
+Salesforce,San Francisco,CA,SaaS,Dublin,Either,A,curated+findall,221 open Irish roles (most on the board),https://www.salesforce.com/company/locations
+ServiceNow,Santa Clara,CA,Enterprise SaaS,Dublin,Either,A,curated+findall,14 Irish roles; 600+ person Dublin product hub,https://www.servicenow.com/company/locations.html
+Sirius XM,New York,NY,Media / audio,Dublin,ML,A,curated+findall,"Senior ML Engineer, Senior Staff ML Engineer live",https://careers.siriusxm.com/careers/jobs/16298
+Sonatus,Sunnyvale,CA,Automotive software,Dublin,ML,A,curated,Staff ML Engineer live,
+Squarespace,New York,NY,Website SaaS,Dublin,Backend,A,curated+findall,"Senior SWE Backend, Database live",https://www.squarespace.com/imprint
+Stripe,South San Francisco,CA,Payments,Dublin,Either,A,curated+findall,90 open Irish roles,https://stripe.com/newsroom/news/stripe-opens-new-dublin-hq
+Susquehanna International Group,Bala Cynwyd,PA,Trading,Dublin,Either,A,curated,74 open Irish roles; heavy Python/quant,
+Telnyx,Chicago,IL,Telecom API,Dublin,Backend,A,curated,Senior Software Engineer (Python) live,
+Toast,Boston,MA,Restaurant SaaS,Dublin,Either,A,curated+findall,120-job AI R&D expansion announced,https://enterprise.gov.ie/en/news-and-events/department-news/2022/june/23062022.html
+Workday,Pleasanton,CA,HR & finance SaaS,Dublin,ML,A,curated+findall,"Senior Applied AI Engineer, Applied AI Engineer live",https://www.idaireland.com/latest-news/press-release/workday-welcomes-minister-coveney-to-officially-open-%E2%80%98dockline%E2%80%99;-announces-2-million-funding-for
+Adobe Inc.,San Jose,CA,Creative SaaS,Dublin,Backend,B,findall,"Adobe's office directory lists a Dublin, Ireland office. A current Adobe Software Engineer profile is located in Dublin, County Dublin, Ireland, supporting at least one qualifying ",https://www.adobe.com/about-adobe/contact/offices.html
+AMD,Santa Clara,CA,Semiconductors,Dublin,Verify,B,curated+findall,Checked Nov 2026: no ML roles in Dublin; site is CPU/GPU design and verification,https://www.idaireland.in/success-stories/amd
+Amgen,Thousand Oaks,CA,Biotech,Dublin,ML,B,curated,Dun Laoghaire facility + Dublin office,
+Apple,Cupertino,CA,Technology,Cork,Either,B,curated+findall,"Cork is a 6,000+ person campus with engineering and ops",https://www.corkcity.ie/en/council-services/news-room/latest-news/civic-reception-acknowledges-45-years-of-apple-operations-in-cork
+Asana,San Francisco,CA,Productivity SaaS,Dublin,Backend,B,curated,Dublin presence cited by Built In,
+"Autodesk, Inc.",San Rafael,CA,Design software,Dublin,Backend,B,findall,Autodesk describes its Dublin office as having engineering functions. Current professional profiles identify at least two Autodesk employees in Dublin with software-engineering tit,https://adsknews.autodesk.com/en/news/dublin-ireland-team-expansion-hiring-job
+Boston Scientific,Marlborough,MA,Medtech,"Galway, Clonmel",ML,B,curated,Galway R&D,
+Bristol Myers Squibb,New York,NY,Pharma,Dublin,ML,B,curated,Cruiserath + Dublin,
+Broadcom (incl. VMware),Palo Alto,CA,Semiconductors / software,Cork,Backend,B,curated,Cork campus,
+Cisco,San Jose,CA,Networking,Dublin,Backend,B,curated+findall,Dublin engineering presence,https://news-blogs.cisco.com/emea/2022/07/17/cisco-launches-initiatives-to-address-e28-billion-opportunity-of-a-more-inclusive-digital-ireland
+Clearwater Analytics,Boise,ID,Fintech / investment ops,Dublin,Backend,B,curated,Enfusion Dublin office (acquired),
+"Cohesity, Inc.",San Jose,CA,Data management,"Cork, Dublin",Backend,B,findall,The Dublin office is described as supporting product development. Public professional profiles identify a Cohesity principal software engineer in Dublin and a current Cohesity soft,https://hiringnow.ie/companies/cohesity/
+Datadog,New York,NY,Observability,Dublin,Backend,B,curated+findall,Dublin is a European hub,https://builtindublin.ie/job/senior-ai-engineer-notebooks/10551952
+Datavant,San Francisco,CA,Healthcare data,Galway,Either,B,findall,Datavant’s announcement identifies Galway as its Global R&D Centre and says it was recruiting engineering roles focused on experienced software professionals. The cited professiona,https://www.datavant.com/press-release/datavant-hits-100-hires-as-it-officially-opens-new-state-of-the-art-global-rd-centre-in-galway
+Dell,Round Rock,TX,Hardware / infrastructure,Cork,Backend,B,curated+findall,"Cork campus, engineering and support",https://www.idaireland.com/success-stories/dell-technologies
+DraftKings,Boston,MA,Sportsbook / gaming,Dublin,Backend,B,curated+findall,Dublin engineering team,https://careers.draftkings.com/locations/ireland
+eBay Inc.,San Jose,CA,E-commerce,Dublin,Backend,B,findall,"eBay’s Ireland careers listing identifies engineering roles in Dublin, and an engineering job posting specifies work at the Dublin office. Public professional profiles identify at ",https://jobs.ebayinc.com/us/en/jobs-in-ireland
+Eli Lilly,Indianapolis,IN,Pharma,"Limerick, Kinsale",ML,B,curated,New Limerick and Kinsale sites,
+"Expedia Group, Inc.",Seattle,WA,Travel,Dublin,Backend,B,findall,"Expedia Group's careers page identifies its Dublin office. A current professional profile lists an Expedia Group machine learning engineer in Dublin, County Dublin, Ireland. That s",https://careers.expediagroup.com/locations/dublin-ireland
+GitLab,All-remote,US,Developer tools,Remote Ireland,Backend,B,curated,All-remote; hires in Ireland,
+Goldman Sachs,New York,NY,Banking,Dublin,Backend,B,curated,Dublin engineering,
+"Guidewire Software, Inc.",San Mateo,CA,Insurance software,Dublin,Backend,B,findall,"Guidewire lists its Dublin office in Blanchardstown, and a Dublin Software Engineer II role is posted for a product-development team, supporting that qualifying engineering work is",https://www.guidewire.com/about/careers/locations
+HubSpot,Cambridge,MA,Marketing / CRM SaaS,Dublin,Backend,B,curated+findall,Dublin office; check engineering reqs,https://www.idaireland.com/latest-news/press-release/hubspot-to-invest-40-35m-in-ireland
+IBM,Armonk,NY,Technology,Dublin,Either,B,curated+findall,IBM Research Dublin + software,https://research.ibm.com/labs/ireland
+"Indeed, Inc.",Austin,TX,Job marketplace,Dublin,Either,B,findall,The Dublin office directory gives the office location and lists staff with software-engineering titles. Additional Dublin-based Indeed professional profiles identify software engin,https://theorg.com/org/indeed/offices/dublin
+"Integral Ad Science, Inc.",New York,NY,Adtech,Dublin,ML,B,findall,"IAS lists an office in Dublin, County Dublin. Eight public professional profiles identify current IAS software-engineering roles located in Dublin or County Dublin, establishing at",https://integralads.com/contact-us
+Intel,Santa Clara,CA,Semiconductors,Leixlip,Verify,B,curated+findall,Checked Nov 2026: no ML roles at Leixlip; site is fab/process engineering,https://www.intel.com/content/www/ie/en/company-overview/intel-leixlip.html
+Johnson & Johnson,New Brunswick,NJ,Medtech / pharma,"Cork, Limerick",ML,B,curated+findall,Cork and Limerick sites,https://www.janssen.com/ireland/about-us/janssen-in-ireland
+Klaviyo,Boston,MA,Marketing SaaS,Dublin,Backend,B,curated,2025 Dublin office; 100+ roles planned,
+LinkedIn,Sunnyvale,CA,Technology,Dublin,Either,B,curated+findall,Engineering + EMEA HQ roles,https://www.rte.ie/news/business/2025/0314/1502075-linkedin-dublin-offices/
+Mastercard,Purchase,NY,Payments,Dublin,Either,B,curated+findall,Dublin is the European Technology Hub + R&D Foundry,https://www.mastercard.com/ie/en/innovation/build-with-us/innovation-tech-hub.html
+Medtronic,Minneapolis,MN,Medtech,"Galway, Dublin",ML,B,curated,Galway is a major R&D and manufacturing hub,
+Merck & Co (MSD),Rahway,NJ,Pharma,"Dublin, Cork, Tipperary, Kildare",ML,B,curated,Large manufacturing + data science footprint,
+Meta,Menlo Park,CA,Technology,Dublin,Either,B,curated+findall,Engineering roles in Dublin; recheck which,https://www.metacareers.com/locations/dublin?offices%5B0%5D=Dublin%2C%20Ireland&p%5Boffices%5D%5B0%5D=Dublin%2C%20Ireland
+Morgan Stanley,New York,NY,Banking,Dublin,Backend,B,curated,Dublin technology,
+Motorola Solutions,Chicago,IL,Public safety tech,Cork,Backend,B,findall,"The source identifies Motorola Solutions' Global R&D Centre in Cork and says nearly 200 employees are based at Navigation Square, with roles spanning software engineering and other",https://www.motorolasolutions.com/newsroom/press-releases/taoiseach-micheal-martin-opens-new-global-rd-centre-in-cork.html
+Nasuni Corporation,Boston,MA,Cloud storage,Cork,Backend,B,findall,"Nasuni lists an office in Cork. Current professional profiles identify a Principal Software Engineer, a Senior Software Engineer, and a Consulting Software Engineer working for Nas",https://www.nasuni.com/about-us
+"NETGEAR, Inc.",San Jose,CA,Networking,Cork,Backend,B,findall,"NETGEAR describes its Cork office as an engineering hub. Four current professional profiles identify software-engineering roles at NETGEAR in Cork, County Cork; this supports at le",https://www.netgear.com/about/careers/sanjose-usa
+NextRoll,San Francisco,CA,Adtech / ML,Dublin,ML,B,curated,Dublin is one of four international hubs,
+Northern Trust,Chicago,IL,Custody,Limerick,Backend,B,curated,Limerick technology centre,
+Notion,San Francisco,CA,Productivity SaaS,Dublin,Backend,B,curated,Dublin presence cited by Built In,
+onsemi,Scottsdale,AZ,Semiconductors,Limerick,Verify,B,curated+findall,Checked Nov 2026: no ML roles in Limerick; site is analog/mixed-signal design,https://www.onsemi.com/company/about-onsemi/locations?region=all
+Optum (UnitedHealth),Minnetonka,MN,Healthcare,"Dublin, Letterkenny",Either,B,curated+findall,"Two Irish sites, engineering and data",https://www.irishtimes.com/advertising-feature/2025/07/02/optum-ireland-shaping-the-future-of-healthcare-through-product-and-data/
+Palantir,Denver,CO,Data platforms,Dublin,Either,B,curated,Dublin office; forward-deployed engineering,
+"Palo Alto Networks, Inc.",Santa Clara,CA,Security,Dublin,Backend,B,findall,"The company lists its Dublin office at an address in the Republic of Ireland. A current public professional profile places its Director of Data Engineering and Platforms in Dublin,",https://www.paloaltonetworks.com/about-us/locations
+Pfizer,New York,NY,Pharma,"Dublin, Cork",ML,B,curated,Digital/data roles across Irish sites,
+Pluralsight,Draper,UT,Edtech,Dublin,Backend,B,curated,Grand Canal Dock office,
+"Proofpoint, Inc.",Sunnyvale,CA,Security,Cork,Backend,B,findall,Proofpoint announced a Cork office and said it would house engineering and R&D functions. Seven public professional profiles identify people in Cork with qualifying software engine,https://www.proofpoint.com/uk/newsroom/press-releases/cybersecurity-leader-proofpoint-expands-global-presence-international-hub
+Qualcomm,San Diego,CA,Semiconductors,Cork,Verify,B,curated+findall,"Unverified; Cork is design/R&D, expect verification not ML",https://www.qualcomm.com/company/facilities/offices?country=Ireland
+Qualtrics,Provo,UT,Experience management SaaS,Dublin,Backend,B,findall,"The Qualtrics Ireland address is in Dublin, and the company states that its Dublin office has a strong engineering presence and an R&D innovation centre. Five distinct current prof",https://www.qualtrics.com/support/getting-started-qualtrics/payment-billing-renewals
+Quest Software,Aliso Viejo,CA,IT management software,Cork,Backend,B,findall,"Quest says its Cork teams work across AI engineering and software development, and a professional profile identifies a Quest Staff Software Engineer in Cork, County Cork. The repor",https://www.quest.com/news/press-releases/quest-software-opens-new-centre-for-advanced-ai-architecture-in-ireland
+"Qumulo, Inc.",Seattle,WA,Data storage,Cork,Backend,B,findall,Qumulo’s announcement confirms an R&D hub in Cork. Current Cork-based Qumulo technical profiles with software-engineering experience support an approximate count of 8; this is a pr,https://qumulo.com/press-releases/qumulo-selects-ireland-for-european-software-research-and-development-hub
+"Rapid7, Inc.",Boston,MA,Security,"Dublin, Galway",Backend,B,findall,Rapid7 lists Dublin and Galway offices in Ireland. A current Dublin-based Senior Software Engineer profile and a Dublin-based Senior Principal Software Engineer profile support at ,https://careers.rapid7.com/locations
+Regeneron,Tarrytown,NY,Biotech,Limerick,ML,B,curated,Industrial operations + data,
+"Rent the Runway, Inc.",New York,NY,Fashion rental / e-commerce,Galway,ML,B,findall,"The 10-K reports a 60-person Galway team, primarily in engineering and data analytics. The company’s Ireland site lead also describes the Galway office as having Engineering, Produ",https://www.sec.gov/Archives/edgar/data/1468327/000146832726000020/wdq-20260131.htm
+Rippling,San Francisco,CA,HR / IT SaaS,Dublin,Backend,B,curated,Dublin office; mostly GTM roles seen,
+Smartling,New York,NY,Translation SaaS,Dublin,Backend,B,curated,Dublin office,
+Sojern,Omaha,NE,Travel adtech,Dublin,ML,B,curated,Dublin office,
+State Street,Boston,MA,Custody / asset servicing,"Dublin, Kilkenny",Backend,B,curated,Large Irish technology footprint,
+Stryker,Kalamazoo,MI,Medtech,"Cork, Limerick",ML,B,curated,Cork and Limerick,
+Thermo Fisher,Waltham,MA,Life sciences,Cork,ML,B,curated,Cork site,
+"ThreatLocker, Inc.",Orlando,FL,Security,Dublin,Backend,B,findall,"The company identifies its Dublin office, and its Dublin listing for a Kernel Software Developer describes coding and maintaining kernel systems. This supports an engineering-devel",http://threatlocker.com/press-release/threatlocker-launches-emea-headquarters-dublin
+Uber,San Francisco,CA,Mobility,Limerick,Backend,B,curated,Limerick centre of excellence,
+Udemy,San Francisco,CA,Edtech,Dublin,Backend,B,curated,Dublin office,
+UL Solutions Inc.,Northbrook,IL,Testing / compliance,Dublin,Verify,B,findall,"A current public profile lists a Senior Machine Learning Engineer at UL in Dublin, County Dublin. A current UL Solutions AI Laboratory head is also listed in Greater Dublin, and UL",https://ie.linkedin.com/in/keithroney
+Wayfair Inc.,Boston,MA,E-commerce,Galway,Backend,B,findall,"Wayfair’s corporate-office listing includes Galway, Ireland. A public professional profile identifies a Wayfair software engineer in Galway, supporting at least one person in a qua",https://aboutwayfair.com/locations
+Workhuman,Framingham,MA,HR SaaS,Dublin,Backend,B,curated,Dublin is the engineering base,
+Yahoo,Sunnyvale,CA,Media / internet,Dublin,Either,B,findall,Yahoo's announcement identifies its Dublin office and says it supports engineering and research-and-development roles. Four distinct current professional profiles identify Yahoo so,https://www.yahooinc.com/press/yahoo-announces-official-opening-of-new-dublin-office
+Zendesk,San Francisco,CA,Customer support SaaS,Dublin,Backend,B,curated+findall,"Dublin product/engineering, cited by IDA",https://www.idaireland.com/success-stories/zendesk
+Airbnb,San Francisco,CA,Travel marketplace,Dublin,Backend,C,curated,Dublin office; engineering unconfirmed,
+Akamai,Cambridge,MA,CDN / security,Dublin,Backend,C,curated,Dublin site,
+American Express,New York,NY,Payments,Dublin,Backend,C,curated,Dublin office,
+Baxter,Deerfield,IL,Medtech,Mayo,ML,C,curated,Castlebar site,
+BD,Franklin Lakes,NJ,Medtech,Drogheda,ML,C,curated,Drogheda site,
+Biogen,Cambridge,MA,Biotech,Dublin,ML,C,curated,Dublin office,
+BlackRock,New York,NY,Asset management,Dublin,Backend,C,curated,Dublin office,
+Block (Square),Oakland,CA,Payments,Dublin,Backend,C,curated,Dublin office,
+Bloomberg,New York,NY,Financial data,Dublin,Backend,C,curated+findall,Dublin office,https://www.bloomberg.com/company/press/bloomberg-expands-irish-operations-and-appoints-new-dublin-leadership-team
+BNY,New York,NY,Custody,Dublin,Backend,C,curated,Dublin office,
+Broadridge,Lake Success,NY,Fintech,Dublin,Backend,C,curated,Dublin office,
+Cadence Design Systems,San Jose,CA,EDA,Cork,Verify,C,curated+findall,"Unverified; EDA R&D, not applied ML",https://www.idaireland.com/success-stories/cadence
+Carrier,Palm Beach Gardens,FL,HVAC / industrial,Cork,Backend,C,curated,Cork site,
+Cloud Software Group (Citrix),Fort Lauderdale,FL,Software,Dublin,Backend,C,curated,Dublin site,
+Cloudflare,San Francisco,CA,Security / edge,Dublin,Backend,C,curated,Dublin office,
+Confluent,Mountain View,CA,Data streaming,Dublin,Backend,C,curated,Check Irish reqs,
+CrowdStrike,Austin,TX,Security,Dublin,Backend,C,curated,Dublin office,
+Databricks,San Francisco,CA,Data / AI platform,Dublin,Either,C,curated,Check Irish reqs,
+Dropbox,San Francisco,CA,SaaS,Dublin,Backend,C,curated,Dublin office,
+Elastic,San Francisco,CA,Search / observability,Dublin,Backend,C,curated,Distributed employer; check Ireland,
+Emerson,St. Louis,MO,Industrial automation,Dublin,Backend,C,curated,Irish site; check software roles,
+Equifax,Atlanta,GA,Credit data,Dublin,Backend,C,curated,Dublin office,
+FIS,Jacksonville,FL,Fintech,Dublin,Backend,C,curated,Dublin office,
+GE HealthCare,Chicago,IL,Medtech,Cork,ML,C,curated,Cork site,
+Gilead Sciences,Foster City,CA,Biotech,Dublin,ML,C,curated,Dublin office,
+Honeywell,Charlotte,NC,Industrial,Dublin,Backend,C,curated,Irish site; check software roles,
+Merit Medical,South Jordan,UT,Medtech,Galway,ML,C,curated,Galway site,
+Microchip Technology,Chandler,AZ,Semiconductors,Cork,Verify,C,curated+findall,"Unverified; expect design/verification, not ML",https://www.microchip.com/en-us/about/news-releases/corporate/microchip-technology-leaps-up-irelands-2023-best-employers
+Okta,San Francisco,CA,Identity,Dublin,Backend,C,curated+findall,Dublin office,https://linkedin.com/in/suranjana-shinde
+OpenAI,San Francisco,CA,AI lab,Dublin,ML,C,curated,Dublin office announced; check engineering reqs,
+Organon,Jersey City,NJ,Pharma,Dublin,ML,C,curated,Dublin office,
+Snowflake,Bozeman,MT,Data cloud,Dublin,Either,C,curated,FindAll evaluated and did not match (Nov 2026); check Irish reqs before applying,
+Synopsys,Sunnyvale,CA,EDA,Dublin,Verify,C,curated+findall,"Unverified; EDA R&D, not applied ML",https://careers.synopsys.com/ireland
+Teleflex,Wayne,PA,Medtech,Athlone,ML,C,curated,Athlone site,
+Twilio,San Francisco,CA,Communications API,Dublin,Backend,C,curated+findall,Dublin office,https://www.sec.gov/Archives/edgar/data/1447669/000144766926000021/twlo-20251231.htm
+Viatris,Canonsburg,PA,Pharma,Dublin,ML,C,curated,Dublin office,
+Visa,San Francisco,CA,Payments,Dublin,Backend,C,curated+findall,Dublin office,https://usa.visa.com/content/dam/VCOM/global/support-legal/documents/visa-list-of-entities-privacy-program.pdf
+Zimmer Biomet,Warsaw,IN,Medtech,Galway,ML,C,curated,Galway site,
+Zoom,San Jose,CA,Communications,Dublin,Backend,C,curated,Dublin office,
