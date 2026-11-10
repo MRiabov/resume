@@ -27,9 +27,22 @@ evidences the Irish engineering presence). 65 rows now have a citation.
 Every company here is comfortably above 200 employees globally, so size does
 not narrow the list — the Irish engineering function does.
 
+**Applying at 1–2 years of experience?** Read
+[The 1–2 YoE view](#the-12-yoe-view-checked-10-november-2026) instead of the
+tier tables and work from `targets/us-companies-ireland-entry-level.csv`.
+The tier-A evidence in this file is mostly Senior, Staff, Principal and Lead
+requisitions: 18 of the 139 companies are worth an application now, 16 need a
+five-minute check first, 2 should wait for the next cohort, and 6 are
+senior-only today.
+
 ## Start here (highest chance of a reply)
 
 Ordered by fit to the CV that exists today, not by company prestige.
+
+> This ordering assumes a mid-level application. At 1–2 YoE, several roles
+> listed below are senior-only (Telnyx, 2K, Sirius XM, Squarespace, DocuSign,
+> PayPal, Fiserv, Analog Devices) — use the
+> [1–2 YoE view](#the-12-yoe-view-checked-10-november-2026) instead.
 
 **Send `backend`:**
 1. Susquehanna International Group — 74 Irish roles, Python/SQL heavy, hires graduates
@@ -58,6 +71,167 @@ Ordered by fit to the CV that exists today, not by company prestige.
 Two finds from the FindAll pass that the hand-built list missed: **Rent the
 Runway** runs a 60-person engineering, data and ML team in Galway, and
 **eBay** has a Dublin engineering office. Both are cited in the CSV.
+
+## The 1–2 YoE view (checked 10 November 2026)
+
+The register was built to find *any* Irish ML or backend engineering job, so
+much of its live evidence is the wrong seniority for a candidate with about a
+year of experience: "Senior ML Engineer", "Staff ML Engineer", "Principal",
+"Technical Lead", "Director of GenAI Engineering". Prestige and sector fit do
+not fix that — a Senior ML req in Dublin is not a 1–2 YoE role no matter how
+good the CV is.
+
+This section narrows the 139 companies to the ones that actually recruit at
+1–2 years. The filtered file is
+`targets/us-companies-ireland-entry-level.csv` (42 companies, one row each,
+with `role_or_programme`, `evidence`, `citation` and `checked` columns). The
+master register above is left intact, so the narrowing is reversible: nothing
+was deleted, the shortlist is a view.
+
+**The rule.** A company is a target only if at least one is true:
+
+1. it runs a named graduate programme with an Irish cohort — SIG, Fidelity
+   Leap, Mastercard Launch, BlackRock Analyst, State Street Early Career;
+2. it has a live Irish entry-level req: Software Engineer I, Associate, AMTS,
+   "Early Career", "University Grad";
+3. it has a large Irish engineering organisation where the SWE I rung recurs
+   even without a formal programme.
+
+Companies that pass on none of these are dropped, including ones the master
+list ranks tier A. `fit` values in the CSV:
+
+| `fit` | Meaning |
+|---|---|
+| `apply_now` | Route verified this week: an open 2026/27 Irish req or an annual programme whose window is open |
+| `next_cycle` | Programme is real, current cohort closed; diary the next window |
+| `watch` | Entry rung or programme exists at the company, but the Irish stream is unconfirmed or the req is not open |
+| `skip` | Irish reqs are senior-only, or the company is visibly hiring fewer juniors |
+
+### Apply now — 18
+
+Alphabetical; every row has a URL in the CSV.
+
+| Company | Irish site | Route | What was verified |
+|---|---|---|---|
+| Amazon | Dublin | Software Development Engineer — 2027 (AUTA) | 214 open Dublin roles including the 2027 SDE req; AWS teams hire off the same board |
+| Apple | Cork | 2027 SWE and ML Engineer graduate programmes, 23 months | Two 2027 Cork cohorts, one software and one ML |
+| BlackRock | Dublin | 2027 Graduate Analyst — Software Engineering | Two-year analyst programme, grads Jun 2026 – Jul 2027 |
+| Cisco | Galway | Graduate Software Engineer (Webex) | Graduate SWE and graduate cloud engineer reqs in Galway |
+| Citi | Dublin | 2027 graduate software development analyst | Two-year Dublin programme; 2027 early careers opened |
+| Fidelity Investments | Dublin, Galway | Leap Technology Graduate Programme | Irish technology immersion programme; graduate intake reports the Associate Software Engineer title |
+| Google | Dublin | 2027 Early Career Software Engineer / graduate | 2027 Dublin internships and graduate opportunities opened |
+| Mastercard | Dublin | Software Engineer I / Launch Graduate Program | Launch is the 18-month global programme; Dublin SWE I posted Sep 2026 |
+| Microsoft | Dublin | 2027 Software Engineer, Dublin | Req open to 30 Mar 2027; plus a recent-graduate track |
+| MongoDB | Dublin | Entry-level Software Engineer | Dublin opened full-time entry-level SE roles |
+| Northern Trust | Limerick | Graduate Technology Analyst Program | Software-development stream in the Limerick tech centre |
+| Optum (UnitedHealth) | Dublin, Letterkenny | Technology Development Program — Software Engineering | Bootcamp + 12 months, two six-month rotations |
+| Salesforce | Dublin | Software Engineering AMTS | AMTS is Salesforce's new-graduate rung |
+| Susquehanna International Group | Dublin | Software Developer Graduate, Sep 2027 | Opened 21 Aug 2026, rolling; C#/C++/Python, EUR 32–42k |
+| State Street | Dublin, Kilkenny | Early Career Entry Program 2027 | Kilkenny software-engineering early-career req for 2027 |
+| Stripe | Dublin | Software Engineer, New Grad | Dublin new-grad req posted May 2026, early-career req still open |
+| Stryker | Cork | R&D Software Engineering Graduate Program, Sep 2027 | 24-month structured programme, software route into medtech |
+| Toast | Dublin | Software Engineer I — Fintech | SWE I is the entry rung; SE1 median EUR 49k in Dublin |
+
+Caveats on this block: Apple's Cork cohorts are advertised as 23-month
+programmes (Apple sometimes lists them as internship-type contracts), and
+Amazon's AUTA req is listed under a US board that carries an Irish location —
+check the Dublin filter on amazon.jobs before applying.
+
+### Next cycle — 2
+
+- **JPMorganChase** — 2027 Software Engineer Program (two years, Dublin,
+  EUR 35.4–56.7k). Applications closed 1 November 2026, so the next window is
+  the 2028 cycle.
+- **Intercom** — Graduate Product Engineer, Dublin (Product Engineer 1 rung).
+  The 2026 cohort posting has closed; expect a 2027 posting.
+
+### Check before spending an evening — 16
+
+The entry rung exists at these companies but the Irish stream is not
+confirmed, or the current Irish req is a level above. One line each:
+
+- **Bank of America** — 2027 Dublin technology placement posted; confirm the
+  full-time analyst route rather than the six-month placement.
+- **IBM** — "Software Developer 2027" in Mulhuddart is flagged *by
+  invitation only*; IBM also runs open entry-level reqs.
+- **Oracle** — Dublin graduate developer reqs recur annually; the confirmed
+  posting was the 2025 cohort.
+- **PayPal** — a 2027 graduate programme is reported open for software and
+  AI; confirm the Dublin or Dundalk stream.
+- **Morgan Stanley** — 2027 Technology Full-Time Analyst Programme exists;
+  the advertised stream found was London, so confirm a Dublin seat.
+- **Goldman Sachs** — EMEA New Analyst Programme starts summer 2027; Dublin
+  engineering seat not confirmed.
+- **Dell** — IT Graduate Rotation Program includes software engineering;
+  Cork intake unconfirmed.
+- **HubSpot** — dedicated "Entry Level Software Engineer (Ireland)" req and
+  an emerging-talent programme exist, but the confirmed Irish cohort was 2025.
+- **Datadog** — early-careers hub and a Dublin engineering hub, no Dublin
+  entry-level engineering req confirmed this week.
+- **Workday** — associate rung exists, but most Dublin engineering reqs ask
+  5+ years and there is no Irish graduate programme.
+- **Etsy** — Dublin is a hiring hub; Software Engineer II asks 2+ years,
+  which is the top of the band, and ML Engineer II is search-ads specific.
+- **DocuSign** — P1 (Software Engineer I) rung exists, but the new-grad
+  programme is US-centric and the Dublin board is senior AI/ML.
+- **Squarespace** — L1 new-grad rung and early-career page exist; the Dublin
+  engineering board had no openings.
+- **Klaviyo** — Software Engineer I campus programme runs for Dec 2026 and
+  spring 2027 grads, but it is Boston-based.
+- **Meta** — Production Engineer (University Grad) in Dublin is a real
+  university req, but it is reliability engineering, not product backend.
+- **Adobe** — 2027 university-graduate SWE programme confirmed in San Jose;
+  Dublin seat unconfirmed.
+
+### Skip — 6
+
+Irish reqs are senior-only, or the company is visibly hiring fewer juniors:
+
+| Company | Why |
+|---|---|
+| Anthropic | Its own research reports a shrinking share of junior technical hires (a widely cited reading: 27% to 9%, early 2025 to mid 2026); Dublin reqs are Staff+ |
+| 2K (Take-Two) | Senior ML Engineer only |
+| Sonatus | Staff ML Engineer only |
+| Sirius XM | Senior and Senior Staff ML Engineer only |
+| Telnyx | Senior Software Engineer (Python) only |
+| McKesson | Sr Specialist, ML Engineering only |
+
+### Why the other 97 are not in the file
+
+- **Small Irish satellites.** A Cork or Galway R&D outpost of 8–60 engineers
+  hires specialists, not juniors: Qumulo, Nasuni, NETGEAR, Proofpoint,
+  Datavant (Galway), Rent the Runway (Galway), Clearwater/Enfusion. The
+  60-person Galway team is a real find for a senior IC, not for a first job.
+- **Medtech and pharma plants.** The Irish site is manufacturing, quality or
+  industrial operations first, and the data/AI team beside it is small:
+  Abbott Sligo, Boston Scientific Galway, Zimmer Biomet, Teleflex, Merit
+  Medical, Baxter, BD, Eli Lilly, Pfizer, MSD. Stryker is the exception
+  because it runs a software graduate programme in Cork.
+- **Chip design.** AMD, Intel, onsemi, Qualcomm, Cadence, Synopsys and
+  Microchip run RTL/UVM verification and fab process work in Ireland. "AI" on
+  a chip site means verification, not LLM systems.
+- **AI labs.** OpenAI's Dublin office is a small presence with no graduate
+  route confirmed, and the labs that do hire in Dublin hire at Staff+ level.
+- **Senior-titled live reqs.** DocuSign, Squarespace and Workday headline
+  with Senior/Staff/Principal/Lead roles and sit in the `watch` block above;
+  they may hire juniors later, but today the Irish board says otherwise.
+- **Large consultancies and non-US employers** were already excluded from the
+  master register (Accenture, Slalom, SAP, Siemens).
+
+### Timing
+
+- The Irish graduate cycle is September–November for a September start.
+  Today is 10 November 2026: SIG is rolling, Microsoft runs to 30 March 2027,
+  JPMorganChase's 2027 cohort already closed on 1 November.
+- The candidate graduates in February 2027, so the 2027 cohorts are the right
+  target — eligibility is "graduating in 2027", not "graduated in 2026".
+- Recheck weekly rather than monthly:
+  `eurotoptech.com/jobs/country/ireland`, `techjobs.ie`,
+  `hiringnow.ie`, and the 18 company boards above filtered to Ireland.
+- Send `ml-focused` to Apple Cork (ML cohort), Google, Microsoft, Amazon and
+  Intercom; send `backend` to SIG, Stripe, the banks, Mastercard, Toast,
+  MongoDB and Cisco. When a company runs both, the graduate programme decides
+  the CV, not the company's sector.
 
 ## How the confidence levels work
 
