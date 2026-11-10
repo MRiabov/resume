@@ -31,9 +31,9 @@ not narrow the list — the Irish engineering function does.
 [The 1–2 YoE view](#the-12-yoe-view-checked-10-november-2026) instead of the
 tier tables and work from `targets/us-companies-ireland-entry-level.csv`.
 The tier-A evidence in this file is mostly Senior, Staff, Principal and Lead
-requisitions: 18 of the 139 companies are worth an application now, 16 need a
-five-minute check first, 2 should wait for the next cohort, and 6 are
-senior-only today.
+requisitions: 18 of the 139 companies were worth an application now (all
+applied as of 10 November 2026), 16 need a five-minute check first, 2 should
+wait for the next cohort, and 6 are senior-only today.
 
 ## Start here (highest chance of a reply)
 
@@ -84,9 +84,18 @@ good the CV is.
 This section narrows the 139 companies to the ones that actually recruit at
 1–2 years. The filtered file is
 `targets/us-companies-ireland-entry-level.csv` (42 companies, one row each,
-with `role_or_programme`, `evidence`, `citation` and `checked` columns). The
+with `role_or_programme`, `evidence`, `citation`, `checked` and `applied_on`
+columns). The
 master register above is left intact, so the narrowing is reversible: nothing
 was deleted, the shortlist is a view.
+
+**Progress (10 November 2026).** The first 25 rows have been applied to: all
+18 `apply_now`, both `next_cycle` rows, and the first five `watch` rows. Filter
+`applied_on` to empty for the 17 left — 11 `watch` and the 6 `skip` rows, which
+are kept so they are not re-checked. Two of the 25 were speculative by
+construction: JPMorganChase's 2027 cohort closed on 1 November and Intercom's
+2026 graduate posting had closed, so those are only in a real pipeline if the
+confirmation names a live req.
 
 **The rule.** A company is a target only if at least one is true:
 
