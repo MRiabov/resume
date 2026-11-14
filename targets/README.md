@@ -5,6 +5,12 @@ Built for two CVs: `AI_Engineer/tailored/ml-focused/` and
 
 Companion data: `targets/us-companies-ireland.csv` (one row per company).
 
+**Chasing roles that are not advertised?** Start with
+`targets/unposted-hiring.md`: signal taxonomy, the scoring rubric and the
+pipeline in `targets/unposted-signals.csv` (`make pipeline` rescores it).
+The messages are in `targets/outreach-notes.md`, with the claim boundaries from
+`list-of-projects.md` already applied.
+
 **Scope.** "American company" means US-headquartered, and the list is
 restricted to companies with an Irish site — the CV carries a Stamp 4, so
 Ireland is where an application can actually land. AmCham Ireland counts

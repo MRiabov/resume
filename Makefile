@@ -16,3 +16,7 @@ clean:
 .PHONY: projects
 projects:
 	python3 scripts/generate_list_of_projects.py
+
+.PHONY: pipeline
+pipeline:
+	python3 scripts/score_unposted_targets.py
