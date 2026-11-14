@@ -35,6 +35,13 @@ LLM systems on a ClickHouse/PostgreSQL platform. **RunAudit** is the evidence
 for regulated, evidence-heavy data work: document ingestion, traceability,
 audit workpapers, and a curated evaluation corpus.
 
+**Client work** ([below](#client-work-paid-outside-the-pr-index)) answers a
+third: can he scope, price and deliver for a paying client on his own? The
+clinical-trial licensing POC is the only paid engagement outside employment, and
+it is the strongest single piece of evidence in this file for freelance or
+contract positioning. It also sits in the same niche as RunAudit — both are
+document-heavy, regulated review work where a wrong answer is expensive.
+
 ### Nyle AI — `math.nyle.ai` (486 PRs) and `Nyle_Frontend` (12)
 
 A Python analytics and ML platform for Amazon sellers, worked on from May to
@@ -167,6 +174,98 @@ built the document-review product:
 - product/specs: PRD and architecture overhaul (`runaudit-specs` #11),
   workbench documentation (#24), and a spec per feature.
 
+### Client work (paid, outside the PR index)
+
+This work is not in any of the company tables below. It is the only paid
+engagement outside employment, and it is the evidence for freelance or contract
+claims: a client, a written requirements document, a fixed price, a deadline,
+and a delivered, deployed product.
+
+**Clinical-trial instrument licensing POC (November 2026).** Repository:
+`~/Work/job/clinical-trial-instrument-license-lookup` (private,
+`MRiabov/clinical-trial-instrument-license-lookup`). Live: SPA at
+<https://licensing-profile.pages.dev>, API on Railway; both are in
+`docs/general-architecture/deployment.md`. The demo runs on mock fixtures.
+
+- **What it is.** A deep-research agent that assembles a licensing profile for a
+  clinical-trial instrument (validated questionnaire: EQ-5D, SF-36, KCCQ, PANSS,
+  ALSFRS-R …), per instrument version, from public web research plus a
+  mixed-format internal knowledge base. Every value carries its source, its
+  location inside that source, and a verbatim quote.
+- **The design bet, and the reason to read the repo.** The model emits
+  *observations with quotes*, and a deterministic pass composes the profile and
+  sets every field's status. The application re-verifies each quote against the
+  stored page or chunk and drops what it cannot locate, counting the drops. A
+  generated summary would have been faster and would have quietly resolved the
+  conflicts the tool exists to show. This is the argument to make to anyone
+  buying an LLM system: it is auditable field by field, it shows conflicting
+  sources side by side instead of picking a winner, and a missing value renders
+  as `not found` rather than a guess.
+- **Scope landed beyond the brief.** Instrument-version discovery as a
+  background job, per-version research, clinical versus academic licensing
+  reported separately with third-party providers (MAPI) flagged, BCP-47 language
+  codes with the source wording retained, official versus acquired translations,
+  application steps with form URLs and access posture, and an Excel tracker
+  import that reports project usage per version. The client's own 9 acceptance
+  criteria became 13 in `docs/features/licensing_profile/prd.md`, each with the
+  deviation and its reason recorded.
+- **Commercial terms.** €350 fixed for a proof of concept, agreed on 2 November
+  2026 in `docs/reference/client-requirements/chat.md`. The client is a senior
+  software developer who found Maksym through a group where Maksym was active;
+  the engagement is related to the client's job but outside their work, funded
+  from their own budget. Identifiers are redacted in the committed export; the
+  unredacted copy is held outside the repository.
+- **Delivery.** Requirements PDF on 2 November, first commit on 4 November,
+  delivery on 6 November: four days brief to handover, 339 non-merge commits.
+  Backend, SPA, standalone demo, CircleCI, deployed to Cloudflare Pages and
+  Railway. The reference material, transcriptions and workbook are committed so
+  the requirements survive a fresh clone.
+- **Measured result.** An evaluation round over the client's nine-instrument
+  test set, three independent scorers, recorded in
+  `docs/features/licensing_profile/eval-knowledge-base.md`: **619 of 619
+  evidence quotes verified** against the stored source text, the **licence
+  holder correct on 13 of 13** against a hand-curated web baseline with **zero
+  false positives**, and **$1.256** of total model and search spend for nine
+  profiles, about half an hour of wall time with six in flight. The round also
+  found its own defects, which is the part worth quoting: 30 of 98 corpus
+  statements were never read, 17 of those because alias matching on chunk text
+  missed spreadsheet rows, and the filename-retrieval fix is recorded as
+  **not re-measured**.
+
+**Claims that are supported.**
+
+- Scoped from a client requirements document and delivered in four days at a
+  fixed price.
+- Evidence-first extraction: a source, a location and a verified verbatim quote
+  on every populated field; conflicts surfaced, never resolved silently.
+- A nine-instrument evaluation with per-field accuracy against a hand-curated
+  baseline, 100% evidence-quote validity, and measured cost per profile.
+- The honest-empty-state pattern: fields that found nothing render `not found`
+  with what was searched, rather than a plausible invention.
+
+**Claims to avoid.**
+
+- **Any time saving.** No time saving was measured, and nothing in the record
+  supports one. The customer asked for a POC explicitly "not looking for
+  something ready-to-implement in a real world setting", so there was no
+  production workflow to measure against. This retires the "half an hour a day"
+  line used in outreach in November 2026.
+- **Production use.** It is a proof of concept on mock fixtures. The scoring
+  surface inside the product is deliberately cut and shows an empty state; the
+  accuracy target for the test set is still open with the client.
+- **The client's identity, employer, or sector beyond "clinical-trial
+  instrument licensing".** The transcript was redacted for a reason.
+- **A team.** One person, start to finish; do not imply otherwise.
+
+**Pricing lesson.**
+
+€350 for a build delivered in four days, roughly €90 a day, for a backend, a
+SPA, a demo, CI and a deployment. It was reasonable as a first paid piece,
+because it bought a live demo, a written requirements-to-delivery trail and a
+reference. It is not a rate. A second engagement of this shape should be quoted
+an order of magnitude higher, and the scope-and-price conversation — not the
+choice of customer segment — is the constraint on freelance income.
+
 ### Personal projects (outside the PR index)
 
 These are not in the company PR tables, but they are the evidence behind two
@@ -196,6 +295,7 @@ confidence label with the number; do not upgrade a ballpark into a measurement.
 | Nyle — insights | Business owners use weekly profit and waste findings to act | Qualitative; no metric |
 | RunAudit — document review | Auditors complete ISO 27001 / NIST CSF workflows ~3x faster | Stated in the CV; confirm |
 | RunAudit — evidence and workpapers | Auditors review source-anchored evidence and sign off workpapers | Product capability; no external metric |
+| Client — clinical-trial licensing POC | Nine instruments: 619/619 evidence quotes verified against source, licence holder 13/13 against a hand-curated baseline, 0 false positives, $1.256 model and search spend | Measured by Maksym's own harness, November 2026; the baseline is hand-curated, not ground truth; 30 of 98 corpus statements were never read |
 | Personal — wire segmentation | Reproduced a published transformer segmentation method and released code and weights | Reproduction; the speed and memory figures belong to the paper, not an independent result |
 
 CV-ready phrasing for the missing-targets result:
@@ -216,6 +316,8 @@ CV-ready phrasing for the missing-targets result:
 | Evidence traceability and audit-grade documentation | RunAudit #102, #112, #161, #165, #261, #284 |
 | LLM document review, ~3x faster audits | RunAudit #27, #35, #48; metric comes from resume history, not a PR |
 | Imaging at whole-slide-like scale | personal `wire-seg-hr-impl` / `WireSegHR` (a paper reproduction); not in the company repos |
+| Delivered an auditable deep-research agent for a paying client | client clinical-trial POC: `backend/eval/` harness, `docs/features/licensing_profile/eval-knowledge-base.md`, `docs/reference/client-requirements/` |
+| Scoped and priced a build from a client requirements document | client clinical-trial POC: `chat.md` (€350 agreed 2 November 2026), `requirements.md`, `requirements.pdf`, delivered 6 November 2026 |
 | Statistical grounding | B.Sc. Economics & Statistics; not repo evidence |
 
 ### Application answers
@@ -313,7 +415,9 @@ any single euro figure as an estimate.
   the CV says April 2026; RunAudit split-repo activity (April–August) overlaps
   the Nyle period. Use the CV's employment dates in applications.
 - **Company repos are private.** Links only resolve for accounts with access.
-- **Personal projects have their own section above.** CAD-QA and
+- **Client work and personal projects have their own sections above.** The
+  clinical-trial POC is paid client work with a commercial price and its own
+  claim boundaries — read those before quoting it. CAD-QA and
   `wire-seg-hr-impl` are summarised with their provenance. `RepairsComponents-v0`,
   HereCRM, and CodeContext are not listed; add them only if an application
   needs them.
