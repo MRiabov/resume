@@ -6,10 +6,14 @@ Built for two CVs: `AI_Engineer/tailored/ml-focused/` and
 Companion data: `targets/us-companies-ireland.csv` (one row per company).
 
 **Chasing roles that are not advertised?** Start with
-`targets/unposted-hiring.md`: signal taxonomy, the scoring rubric and the
-pipeline in `targets/unposted-signals.csv` (`make pipeline` rescores it).
-The messages are in `targets/outreach-notes.md`, with the claim boundaries from
-`list-of-projects.md` already applied.
+`targets/unposted-hiring.md`: how to find companies that are not on this
+register, the scoring rubric, and the pipeline in
+`targets/unposted-signals.csv` (`make pipeline` rescores it, `make screen
+FILE=names.txt` checks new names against this file). The messages are in
+`targets/outreach-notes.md`, with the claim boundaries from
+`list-of-projects.md` already applied. That file deliberately drops this one's
+US-headquarters filter — it is about being hired in Ireland, not about where the
+parent company sits.
 
 **Scope.** "American company" means US-headquartered, and the list is
 restricted to companies with an Irish site — the CV carries a Stamp 4, so

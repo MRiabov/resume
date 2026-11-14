@@ -20,3 +20,8 @@ projects:
 .PHONY: pipeline
 pipeline:
 	python3 scripts/score_unposted_targets.py
+
+# FILE=names.txt, one company per line; '-' reads stdin.
+.PHONY: screen
+screen:
+	python3 scripts/screen_candidates.py $(FILE)
