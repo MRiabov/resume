@@ -82,31 +82,36 @@ that generated \$90K in sales in five months.}
   \resumeProjectHeading
     {CAD-QA $|$ \textit{A benchmark for CAD reasoning}}{2026}
   \resumeItemListStart
-    \resumeItem{Released a dataset for 3D reasoning over CAD programs: a dataset measuring failure of
-    LLM models as the number of reasoning step increases.
-    \resumeItem{Released a dataset generator that can train LLMs on geometrical reasoning and CAD task solutions.}
-    \resumeItem{Open-sourced the dataset generator, so the benchmark can be rebuilt and extended.}
+    \resumeItem{Released a dataset for 3D reasoning over CAD programs that measures how model accuracy
+    falls as the number of reasoning steps grows.}
+    \resumeItem{Released and open-sourced the generator behind it, which also produces training data
+    for geometrical reasoning and CAD tasks.}
   \resumeItemListEnd
 
   \resumeProjectHeading
     {EngineerBench $|$ \textit{A dataset for engineering evaluation}}{January -- April 2026}
   \resumeItemListStart
-    \resumeItem{Built a benchmark that generates engineering problems to evaluate and train models on: a pipeline including physics simulation where one agent designs a 3d physics task and another solves it; verified that model success rate was ~20% on most easy tasks in the beginning of 2026.}
+    \resumeItem{Built a benchmark that generates engineering problems to evaluate and train models
+    on: one agent designs a physics task, another solves it, and simulation checks the result. Models
+    solved about 20\% of constrained planning tasks in early 2026.}
   \resumeItemListEnd
 
   \resumeProjectHeading
     {Does splitting tool calls increase agent reliability? $|$ \textit{study}}{November 2026 -- Present}
   \resumeItemListStart
-    \resumeItem{Disproving a hypothesis that making smaller tool calls aids in success rates of frontier models.}
-    \resumeItem{Constructed a tool-calling dataset and evaluated 15 LLM models from frontier beginning of 2026 ago of whether splitting tool calls (dividing multiple tool calls into smaller ones) ever yielded performance regression.}
-    \resumeItem{Proved that splitting tool calls does not help over 3500 LLM calls.}
+    \resumeItem{Tested the hypothesis that splitting large tool calls into smaller ones improves
+    frontier-model success rates.}
+    \resumeItem{Constructed a tool-calling dataset and evaluated 15 models released between 2024 and
+    2026, checking whether splitting ever caused a regression.}
+    \resumeItem{Found no gain from splitting across more than 3,500 model calls.}
 
   \resumeItemListEnd
 
   \resumeProjectHeading
     {Robot Cleaner $|$ \textit{evaluation protocol}}{June 2026 -- Present}
   \resumeItemListStart
-    \resumeItem{Wrote the an simulation environment for a robotics project and evaluated classical/non-LLM policies on it.}
+    \resumeItem{Wrote the simulation environment for a robotics project and evaluated classical,
+    non-LLM policies on it.}
   \resumeItemListEnd
 
 \resumeSubHeadingListEnd
