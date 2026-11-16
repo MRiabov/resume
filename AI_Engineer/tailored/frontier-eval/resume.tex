@@ -1,0 +1,168 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\ifdefined\pdfglyphtounicode
+  \input{glyphtounicode}
+\fi
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{8pt}
+
+\addtolength{\oddsidemargin}{-0.58in}
+\addtolength{\evensidemargin}{-0.58in}
+\addtolength{\textwidth}{1.16in}
+\addtolength{\topmargin}{-0.52in}
+\addtolength{\textheight}{1.18in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}
+  {\vspace{-5pt}\scshape\raggedright\large}
+  {}{0em}{}[\color{black}\titlerule\vspace{-6pt}]
+
+\ifdefined\pdfgentounicode
+  \pdfgentounicode=1
+\fi
+
+\newcommand{\resumeItem}[1]{\item\small{#1\vspace{-2pt}}}
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+    \small\textbf{#1} & \small #2 \\
+  \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.15em,itemsep=0pt,topsep=3pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% Frontier-model research role. Outcome first, method second; production work
+% stays secondary. Claims bounded by list-of-projects.md: CAD-QA is a released
+% dataset, not a paper; EngineerBench's 20% is under hard constraints; the
+% tool-call study is running; Robot Cleaner has no end-to-end result.
+
+\begin{document}
+
+\begin{center}
+  {\Huge\scshape\textbf{Maksym Riabov}}\\[-1pt]
+  {\large\textbf{AI Research Engineer $|$ LLM Benchmarks \& Evaluation}}\\[3pt]
+  \small
+  Dublin, Ireland $|$
+  +353 89 948 5670 $|$
+  \href{mailto:maksymriabov2004@gmail.com}{\underline{maksymriabov2004@gmail.com}} $|$
+  \href{https://linkedin.com/in/maksym-riabov}{\underline{LinkedIn}} $|$
+  \href{https://github.com/MRiabov}{\underline{GitHub}} $|$
+  Stamp 4
+\end{center}
+
+\section{Summary}
+{\small
+AI engineer who builds benchmarks for frontier models and studies where they break. Released CAD-QA,
+which tests whether a model actually understands a 3D model, and built EngineerBench, which generates
+and grades its own engineering problems. Now running a pre-registered study of tool-call reliability. At Nyle AI, built advertising systems
+that generated \$90K in sales in five months.}
+
+\section{Research}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {CAD-QA $|$ \textit{benchmark for CAD reasoning}}{2026}
+  \resumeItemListStart
+    \resumeItem{Released a dataset for 3D reasoning over CAD programs: 1,445 verified examples from
+    simple lookups to five-step reasoning, with answers checked against the geometry rather than
+    judged by another model.}
+    \resumeItem{Evaluated open models on it and exposed a real deficiency in 3D reasoning: a small
+    model scored 30\% on easy questions but 14\% on multi-step ones, chance level.}
+    \resumeItem{Open-sourced the dataset generator, so the benchmark can be rebuilt and extended.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {EngineerBench $|$ \textit{generated engineering benchmarks}}{January -- April 2026}
+  \resumeItemListStart
+    \resumeItem{Built a benchmark that generates its own engineering problems: one agent designs a
+    physics task, another solves it, and simulation checks whether the design actually works. It
+    produced 100 hand-checked tasks, including failed attempts, so the dataset shows where models
+    break.}
+    \resumeItem{Frontier models wrote believable tasks and plans but solved only 20\% of constrained
+    problems; judging a simulation from video was where they failed.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {Tool-call reliability $|$ \textit{pre-registered study}}{November 2026 -- Present}
+  \resumeItemListStart
+    \resumeItem{Running a pre-registered study of a common practice: splitting a large tool call into
+    smaller calls. Built the benchmark for a 15-model comparison and fixed the protocol before the
+    first run.}
+    \resumeItem{Retries alone explained a 4.7$\times$ gain in production completion, and current
+    frontier models did equally well either way; the real failure was a missing field the model was
+    never told about.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {Robot Cleaner $|$ \textit{evaluation protocol}}{June 2026 -- Present}
+  \resumeItemListStart
+    \resumeItem{Wrote the evaluation protocol for a simulated cleaning robot: fixed scenes, every
+    attempt counted, confidence intervals by tier. No end-to-end result yet; the protocol is the
+    contribution.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- October 2026}
+  \resumeItemListStart
+    \resumeItem{Built and deployed advertising optimisation systems that generated about \$90K in sales
+    at high advertising efficiency in five months.}
+    \resumeItem{Showed branded ads were mostly taking credit for sales the listing would have won
+    anyway, and changed what the optimiser recommended.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {AI Engineer, then Tech \& Product Lead $|$ \textit{RunAudit}}{January 2026 -- Present}
+  \resumeItemListStart
+    \resumeItem{Built an LLM review pipeline that makes ISO 27001 and NIST CSF audits about three times
+    faster, and the evaluation set that measures whether it finds the right gaps.}
+    \resumeItem{Every finding cites its source document; now lead product and delivery for three
+    engineers.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Skills}
+\begin{itemize}[leftmargin=0pt,label={}]
+  \small\item{
+    \textbf{Evaluation:} benchmark design, dataset construction, scoring rubrics, paired experiments,
+    confidence intervals, fixed protocols, failure analysis \\
+    \textbf{Models:} GPT, Gemini, DeepSeek, Qwen, GLM, MiniMax, Mistral, Gemma; SFT, rejection
+    sampling, GRPO; Python, PyTorch, vLLM \\
+    \textbf{Engineering:} SQL, ClickHouse, PostgreSQL, FastAPI, Docker, AWS
+  }
+\end{itemize}\vspace{-8pt}
+
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {National College of Ireland $|$ \textit{M.Sc. Artificial Intelligence (2:1 predicted)}}{January 2026 -- February 2027}
+  \resumeProjectHeading
+    {Matej Bel University $|$ \textit{B.Sc. Economics \& Statistics} $|$ Banska Bystrica, Slovakia}
+    {September 2021 -- May 2024}
+\resumeSubHeadingListEnd
+
+\end{document}
