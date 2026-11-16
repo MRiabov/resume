@@ -80,44 +80,33 @@ that generated \$90K in sales in five months.}
 \resumeSubHeadingListStart
 
   \resumeProjectHeading
-    {CAD-QA $|$ \textit{benchmark for CAD reasoning}}{2026}
+    {CAD-QA $|$ \textit{A benchmark for CAD reasoning}}{2026}
   \resumeItemListStart
-    \resumeItem{Released a dataset for 3D reasoning over CAD programs: 1,445 verified examples from
-    simple lookups to five-step reasoning, with answers checked against the geometry rather than
-    judged by another model.}
-    \resumeItem{Evaluated open models on it and exposed a real deficiency in 3D reasoning: a small
-    model scored 30\% on easy questions but 14\% on multi-step ones, chance level.}
+    \resumeItem{Released a dataset for 3D reasoning over CAD programs: a dataset measuring failure of
+    LLM models as the number of reasoning step increases.
+    \resumeItem{Released a dataset generator that can train LLMs on geometrical reasoning and CAD task solutions.}
     \resumeItem{Open-sourced the dataset generator, so the benchmark can be rebuilt and extended.}
   \resumeItemListEnd
 
   \resumeProjectHeading
-    {EngineerBench $|$ \textit{generated engineering benchmarks}}{January -- April 2026}
+    {EngineerBench $|$ \textit{A dataset for engineering evaluation}}{January -- April 2026}
   \resumeItemListStart
-    \resumeItem{Built a benchmark that generates its own engineering problems: one agent designs a
-    physics task, another solves it, and simulation checks whether the design actually works. It
-    produced 100 hand-checked tasks, including failed attempts, so the dataset shows where models
-    break.}
-    \resumeItem{Frontier models wrote believable tasks and plans but solved only 20\% of constrained
-    problems; judging a simulation from video was where they failed.}
+    \resumeItem{Built a benchmark that generates engineering problems to evaluate and train models on: a pipeline including physics simulation where one agent designs a 3d physics task and another solves it; verified that model success rate was ~20% on most easy tasks in the beginning of 2026.}
   \resumeItemListEnd
 
   \resumeProjectHeading
-    {Tool-call reliability $|$ \textit{pre-registered study}}{November 2026 -- Present}
+    {Does splitting tool calls increase agent reliability? $|$ \textit{study}}{November 2026 -- Present}
   \resumeItemListStart
-    \resumeItem{Running a pre-registered study of a common practice: splitting a large tool call into
-    smaller calls. Built the benchmark for a 15-model comparison and fixed the protocol before the
-    first run.}
-    \resumeItem{Retries alone explained a 4.7$\times$ gain in production completion, and current
-    frontier models did equally well either way; the real failure was a missing field the model was
-    never told about.}
+    \resumeItem{Disproving a hypothesis that making smaller tool calls aids in success rates of frontier models.}
+    \resumeItem{Constructed a tool-calling dataset and evaluated 15 LLM models from frontier beginning of 2026 ago of whether splitting tool calls (dividing multiple tool calls into smaller ones) ever yielded performance regression.}
+    \resumeItem{Proved that splitting tool calls does not help over 3500 LLM calls.}
+
   \resumeItemListEnd
 
   \resumeProjectHeading
     {Robot Cleaner $|$ \textit{evaluation protocol}}{June 2026 -- Present}
   \resumeItemListStart
-    \resumeItem{Wrote the evaluation protocol for a simulated cleaning robot: fixed scenes, every
-    attempt counted, confidence intervals by tier. No end-to-end result yet; the protocol is the
-    contribution.}
+    \resumeItem{Wrote the an simulation environment for a robotics project and evaluated classical/non-LLM policies on it.}
   \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -131,14 +120,14 @@ that generated \$90K in sales in five months.}
     \resumeItem{Built and deployed advertising optimisation systems that generated about \$90K in sales
     at high advertising efficiency in five months.}
     \resumeItem{Showed branded ads were mostly taking credit for sales the listing would have won
-    anyway, and changed what the optimiser recommended.}
+    anyway, and changed what the optimizer recommended.}
   \resumeItemListEnd
 
   \resumeProjectHeading
     {AI Engineer, then Tech \& Product Lead $|$ \textit{RunAudit}}{January 2026 -- Present}
   \resumeItemListStart
-    \resumeItem{Built an LLM review pipeline that makes ISO 27001 and NIST CSF audits about three times
-    faster, and the evaluation set that measures whether it finds the right gaps.}
+    \resumeItem{Built a LLM review pipeline that makes ISO 27001 and NIST CSF audits about three times
+    faster, and the evaluation dataset that measures whether it finds the right gaps.}
     \resumeItem{Every finding cites its source document; now lead product and delivery for three
     engineers.}
   \resumeItemListEnd

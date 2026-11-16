@@ -185,7 +185,9 @@ and a delivered, deployed product.
 `~/Work/job/clinical-trial-instrument-license-lookup` (private,
 `MRiabov/clinical-trial-instrument-license-lookup`). Live: SPA at
 <https://licensing-profile.pages.dev>, API on Railway; both are in
-`docs/general-architecture/deployment.md`. The demo runs on mock fixtures.
+`docs/general-architecture/deployment.md`. The deployed SPA is the product
+frontend calling the live FastAPI service; `apps/demo` is a separate
+mock-fixture build, and it is not deployed.
 
 - **What it is.** A deep-research agent that assembles a licensing profile for a
   clinical-trial instrument (validated questionnaire: EQ-5D, SF-36, KCCQ, PANSS,
@@ -250,9 +252,18 @@ and a delivered, deployed product.
   something ready-to-implement in a real world setting", so there was no
   production workflow to measure against. This retires the "half an hour a day"
   line used in outreach in November 2026.
-- **Production use.** It is a proof of concept on mock fixtures. The scoring
-  surface inside the product is deliberately cut and shows an empty state; the
-  accuracy target for the test set is still open with the client.
+- **Validated use.** Say that the service is deployed and live; do not say it is
+  validated, or that the client runs their process on it. It has been live since
+  6 November 2026 — SPA on Cloudflare Pages, FastAPI on Railway, managed
+  Postgres, paid model and search providers behind it — with the API allowed to
+  sleep while the CDN keeps the UI up
+  (`docs/general-architecture/deployment.md`). What is missing is acceptance,
+  not deployment: no signed-off accuracy target for the test set and no
+  customer workflow to measure against, because the POC was bought on the terms
+  above. The scoring surface inside the product is deliberately cut and shows
+  an empty state.
+- **"Mock fixtures."** `apps/demo` is a separate mock-fixture build and is not
+  deployed. Never describe the live app that way — it calls the real API.
 - **The client's identity, employer, or sector beyond "clinical-trial
   instrument licensing".** The transcript was redacted for a reason.
 - **A team.** One person, start to finish; do not imply otherwise.
