@@ -1,0 +1,151 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\ifdefined\pdfglyphtounicode
+  \input{glyphtounicode}
+\fi
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{8pt}
+
+\addtolength{\oddsidemargin}{-0.58in}
+\addtolength{\evensidemargin}{-0.58in}
+\addtolength{\textwidth}{1.16in}
+\addtolength{\topmargin}{-0.52in}
+\addtolength{\textheight}{1.18in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}
+  {\vspace{-5pt}\bfseries\raggedright\large}
+  {}{0em}{}[\color{black}\titlerule\vspace{-6pt}]
+
+\ifdefined\pdfgentounicode
+  \pdfgentounicode=1
+\fi
+
+\newcommand{\resumeItem}[1]{\item\small{#1\vspace{-2pt}}}
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+    \small\textbf{#1} & \small #2 \\
+  \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.1em,itemsep=0pt,topsep=3pt,label={\textbullet}]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand{\portfolioImage}[2]{%
+  \begingroup
+  \setlength{\fboxsep}{0pt}%
+  \setlength{\fboxrule}{0.35pt}%
+  \fcolorbox{black!22}{white}{\includegraphics[width=#1]{#2}}%
+  \endgroup
+}
+\newcommand{\portfolioCaption}[1]{%
+  \par\raggedright
+  {\fontsize{8.3}{10.2}\selectfont\color{black!82}#1\par}%
+}
+
+\begin{document}
+
+\begin{center}
+  {\Huge\textbf{Max Riabov}}\\[-1pt]
+  {\large\textbf{AI Engineer}}\\[3pt]
+  \small
+  Dublin, Ireland $|$
+  +353 89 948 5670 $|$
+  \href{mailto:maksymriabov2004@gmail.com}{\underline{maksymriabov2004@gmail.com}} $|$
+  \href{https://linkedin.com/in/maksym-riabov}{\underline{LinkedIn}} $|$
+  \href{https://github.com/MRiabov}{\underline{GitHub}} $|$
+  Stamp 4
+\end{center}
+
+\section{Summary}
+{\small
+AI Engineer with 1+ years of experience building production LLM agents, optimization systems
+and data-intensive applications. At Nyle AI, built advertising optimization systems that
+generated \$90K in sales at high advertising efficiency (25\% ACOS) in five months. At RunAudit, built a number of data pipelines that made
+security \& compliance audits 3x faster. Experienced in Python, LLM evaluation and orchestration, machine learning, and big-data analysis.}
+
+\section{Skills}
+\begin{itemize}[leftmargin=0pt,label={}]
+  \small\item{
+    \textbf{Languages:} Python, TypeScript (React), SQL, Go  \\
+    \textbf{AI/ML:} Data analytics, Machine learning, LLM agents, model evaluation, prompt optimization, Data extraction and analysis using LLM \\
+    \textbf{Data \& Infrastructure:} PostgreSQL, ClickHouse (OLAP DBs), Pandas/Polars, FastAPI, durable workflow orchestration, microservices, observability, CI/CD,  \\
+    \textbf{Delivery \& Collaboration:} Stakeholder communication, requirements gathering, technical leadership, product management. \\
+    \textbf{Cloud \& DevOps:} AWS, Hetzner, Docker, Kubernetes, Serverless.
+    \textbf{Coding agents:} Strong but thoughtful use of coding agents.
+  }
+\end{itemize}\vspace{-8pt}
+
+\section{Experience}
+\resumeSubHeadingListStart
+    \resumeProjectHeading
+        {AI Engineer \& Product designer $|$ \textit{RunAudit}}{October 2026 -- Ongoing}
+    \resumeItemListStart
+        \resumeItem{Building a software suite for security auditing profession to conduct audit faster.}
+        \resumeItem{Defining product design across numerous features; translating non-technical co-founders' requirements into designs and shipped product; overseen a team that delivered them.}
+        \resumeItem{Overseeing and managing work of three AI/backend engineers.}
+        \resumeItem{Managed deployment on AWS.}
+
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- October 2026}
+  \resumeItemListStart
+    \resumeItem{Built and deployed Amazon advertising optimization systems that generated \$90K in sales at high advertising efficiency in five months.}
+    \resumeItem{Developed a product launch system combining market analysis, compliance evaluation, and financial modelling to identify and assist in execution of commercially viable products to launch.}
+    \resumeItem{Deployed analytics systems helping business owners identify profit opportunities and reduce waste across advertising, pricing, and inventory.}
+    \resumeItem{Assisted other ML engineers to optimize pipelines for cost effectiveness and reliability.}
+    \resumeItem{Owned AI features end to end, from requirements and data pipelines through experimentation, evaluation,
+    deployment and monitoring.}
+\resumeItemListEnd
+
+  \resumeProjectHeading
+    {AI Engineer $|$ \textit{RunAudit}}{January 2026 -- April 2026}
+  \resumeItemListStart
+    \resumeItem{Built a LLM pipeline and a tool for assisting security auditors speed up document and policy review in organizations, enabling higher auditor efficiency.}
+    \resumeItem{Redesigned the application bringing appeal to users and potential investors (see https://app.runaudit.ai).}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {Software Engineer Intern $|$ \textit{Pantheon Tech}}{November 2022 -- February 2023}
+  \resumeItemListStart
+    \resumeItem{Co-developed a distributed platform for monitoring and managing on-premises data-centre infrastructure.}
+    \resumeItem{Built a high-throughput Java and PostgreSQL pipeline within a microservice architecture
+    to improve server reliability and operational visibility.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {National College of Ireland $|$ \textit{M.Sc. Artificial Intelligence (2:1 predicted)}}
+    {January 2026 -- February 2027}
+  \resumeItem{\textbf{Relevant modules:} Machine Learning, Engineering and Evaluating AI, Intelligent Agents and Process Automation.}
+  \resumeProjectHeading
+    {Matej Bel University $|$ \textit{B.Sc. Economics \& Statistics} $|$ Banska Bystrica, Slovakia}
+    {September 2021 -- May 2024}
+\resumeSubHeadingListEnd
+
+\end{document}
