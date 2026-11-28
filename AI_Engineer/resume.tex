@@ -1,4 +1,6 @@
 \documentclass[letterpaper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
 
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
@@ -31,7 +33,7 @@
 \setlength{\tabcolsep}{0in}
 
 \titleformat{\section}
-  {\vspace{-5pt}\scshape\raggedright\large}
+  {\vspace{-5pt}\bfseries\raggedright\large}
   {}{0em}{}[\color{black}\titlerule\vspace{-6pt}]
 
 \ifdefined\pdfgentounicode
@@ -47,7 +49,7 @@
 }
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt,label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.15em,itemsep=0pt,topsep=3pt]}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.1em,itemsep=0pt,topsep=3pt,label={\textbullet}]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
 \newcommand{\portfolioImage}[2]{%
@@ -65,7 +67,7 @@
 \begin{document}
 
 \begin{center}
-  {\Huge\scshape\textbf{Max Riabov}}\\[-1pt]
+  {\Huge\textbf{Max Riabov}}\\[-1pt]
   {\large\textbf{AI Engineer}}\\[3pt]
   \small
   Dublin, Ireland $|$
