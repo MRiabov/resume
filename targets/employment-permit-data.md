@@ -50,6 +50,71 @@ Useful if you want the file already parsed: the MIT-licensed repo
 ships tidy CSVs (`permits_by_company_wide.csv`, `permits_by_company_monthly.csv`)
 built from the 2025 workbooks.
 
+## Where the IT jobs are — and are not
+
+**JobsMatch has no job listings.** It is permit statistics: employers, sectors,
+occupations. Anything phrased as "jobs on JobsMatch" is a category view, not a
+vacancy. The IT cut is the sector filter:
+
+<https://jobsmatch.ie/sponsorship/employers?sector=Information%20%26%20Communication> —
+**1,106 employers, 14,982 permits, 2023 to 2026**, second only to Health & Social
+Work (28,862) and 13% of all permits.
+
+Two things to know about that list before using it:
+
+- **The biggest filers are consultancies and agencies.** Accenture (697), TCS
+  (515), Cognizant (428) appear because they employ the permit holder directly;
+  CPL, Reperio Human Capital and Fruition Group appear because a recruiter files
+  for a client. In the second case the employer is unknown until interview, so
+  treat those rows as recruiter contacts, not company targets.
+- **The register's Tier-A companies dominate the permit-heavy tail.** Google
+  (1,196 permits) and Amazon (769) are multi-year repeat issuers with a dedicated
+  immigration function, which is the property being bought here. None of it is a
+  substitute for reading `targets/README.md` to see who has live requisitions.
+
+**Live ads are on VisaJobs:** <https://www.visajobs.ie/jobs>, 6,562 roles on
+29 November 2026. Search is `?q=`, which is the only useful filter for our
+purposes: `?q=python` returned 14 roles, `?q=machine+learning` 25. That scarcity
+is the honest picture — a vacancy with explicit sponsorship evidence is a thin
+slice of the Irish market, and it is why the unposted-hiring pipeline exists at
+all.
+
+## Overlap with this register
+
+`scripts/permit_overlap.py` joins the two datasets and writes
+`targets/permit-overlap.csv` (columns: register company, DETE entity, months
+active, permits, entity check, cv, confidence). Regenerate monthly with
+`make permits`.
+
+On the 2026 file (January–October): **80 of the 139 register companies appear in
+the permit data, 33 of them with permits in six or more of the ten months.** The
+most persistent: Google 270, Amazon 129, Analog Devices 95, AWS 93, Microsoft 82,
+Mastercard 82, Intel 79, Stripe 63, Apple 44, Meta 44, MongoDB 43, ServiceNow 28,
+Bloomberg 27, Intercom 13, Datadog 4.
+
+Two things to hold in mind when reading that table. **A low count is not a weak
+employer** — Datadog's 4 permits in 2026 says the Dublin office hires mostly
+locally, not that it will not hire you, and the same reading applies to every
+single-digit row. And **the join is not a truth machine**: it matches on
+normalised names, so `BlackRock` collapses into `Blackrock Clinic Unlimited
+Company` (a Dublin hospital), `Citi` into `Citi Bus Limited` (a bus operator),
+`Carrier` into `Carrier Intercompany Lending DAC` (a treasury entity, not the
+Cork plant) and `Qualcomm` into `Qualcom Systems Limited` (different company,
+one `m`). Those four are recorded as `exclude` and a fifth, `Cisco`, as `verify`
+in `targets/permit-aliases.csv`.
+
+Worth knowing what the exclusions imply: the real BlackRock may simply have no
+permits in the year, which is the ordinary case for a fund manager hiring
+locally. An exclusion says "this row was the wrong company", not "no permits".
+
+The classification pass behind that file is the one place a model was used: 84
+rows read once, verdicts written down as data. Doing it inside `make permits`
+would be more precise on unseen names but would put a key, a model version and a
+non-deterministic step in the middle of a monthly reproducible join. The alias
+file gets the accuracy once, at authoring time, and costs nothing at runtime. Add
+a row there when a new collision shows up; the script prints the current
+exclusions on every run.
+
 ## What it is not
 
 - **Not a licence register.** An employer does not need permission to hire from

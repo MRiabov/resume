@@ -1,0 +1,81 @@
+company,permit_employer,months_active,permits,entity_check,cv,confidence
+Google,Google Ireland Limited,10,270,ok,Either,A
+Amazon,Amazon Development Centre Ireland Limited,10,129,ok,Either,A
+Analog Devices,Analog Devices International Unlimited Company,10,95,ok,ML,A
+Amazon Web Services,Amazon Web Services EMEA SARL,10,93,ok,Either,A
+Microsoft,Microsoft Ireland Research Unlimited Company,10,82,ok,Either,A
+Mastercard,Mastercard Ireland Limited,10,82,ok,Either,B
+Intel,Intel Ireland Limited,10,79,ok,Verify,B
+Stripe,Stripe Technology Company Limited,10,63,ok,Either,A
+Apple,Apple Distribution International Limited,10,44,ok,Either,B
+Meta,Meta Platforms Ireland Limited,10,44,ok,Either,B
+Abbott,Abbott Ireland,10,33,ok,ML,A
+ServiceNow,ServiceNow Ireland Limited,10,28,ok,Either,A
+Bloomberg,Bloomberg Data Management Services Limited,10,27,ok,Backend,C
+MongoDB,MongoDB Limited,9,43,ok,Backend,A
+Bank of America,Bank of America Europe Designated Activity Company,9,33,ok,Either,A
+Emerson,Emerson Automation Solutions Ireland Limited,9,25,ok,Backend,C
+Eli Lilly,Eli Lilly Cork Limited,9,24,ok,ML,B
+Workday,Workday Limited,9,19,ok,ML,A
+McKesson,McKesson Cork Business Solutions Unlimited Company,9,16,ok,ML,A
+Intercom,Intercom R&D Unlimited Company,9,13,ok,ML,A
+eBay Inc.,Ebay Europe Services Limited,8,36,ok,Backend,B
+Fiserv,Fiserv Solutions (Europe) Limited,8,19,ok,Backend,A
+Boston Scientific,Boston Scientific Cork,8,12,ok,ML,B
+Dell,Dell Products Unlimited Company,8,12,ok,Backend,B
+HubSpot,HubSpot Ireland Limited,8,10,ok,Backend,B
+Johnson & Johnson,Johnson and Johnson Vision Care Ireland Unlimited Company,7,23,ok,ML,B
+Regeneron,Regeneron Ireland DAC,7,17,ok,ML,B
+Susquehanna International Group,Susquehanna International Group Limited,7,15,ok,Either,A
+Medtronic,Medtronic Vascular Galway Unlimited Company,6,14,ok,ML,B
+Cadence Design Systems,Cadence Design Systems (Ireland) Limited,6,10,ok,Verify,C
+IBM,IBM Ireland Limited,6,7,ok,Either,B
+State Street,State Street International (Ireland) Limited,6,7,ok,Backend,B
+Northern Trust,Northern Trust Management Services (Ireland) Ltd,6,6,ok,Backend,B
+"Proofpoint, Inc.",Proofpoint Ireland Limited,5,7,ok,Backend,B
+Quest Software,Quest Software International Limited,5,7,ok,Backend,B
+Teleflex,Teleflex Medical Europe Limited,5,6,ok,ML,C
+Pfizer,Pfizer Ireland Pharmaceuticals Unlimited Company,5,5,ok,ML,B
+"Guidewire Software, Inc.",Guidewire Software (Ireland) Limited,4,11,ok,Backend,B
+Datadog,Datadog Ireland Limited,4,4,ok,Backend,B
+PayPal,PayPal Europe Services Limited,3,9,ok,ML,A
+DocuSign,DocuSign International (EMEA) Limited,3,5,ok,ML,A
+Amgen,Amgen Technology (Ireland) Unlimited Company,3,5,ok,ML,B
+Sirius XM,Sirius XM Ireland Limited,3,4,ok,ML,A
+Sonatus,Sonatus Ireland Limited,3,4,ok,ML,A
+Klaviyo,Klaviyo Ireland Limited,3,4,ok,Backend,B
+Squarespace,Squarespace Ireland Limited,3,3,ok,Backend,A
+Telnyx,Telnyx Ireland Limited,3,3,ok,Backend,A
+LinkedIn,LinkedIn Ireland Unlimited Company,3,3,ok,Either,B
+Motorola Solutions,Motorola Solutions Ireland Ltd,3,3,ok,Backend,B
+Wayfair Inc.,Wayfair Stores Limited,3,3,ok,Backend,B
+GE HealthCare,GE Healthcare Ireland Limited,3,3,ok,ML,C
+Gilead Sciences,Gilead Sciences Ireland UC,3,3,ok,ML,C
+Honeywell,Honeywell Advanced Limited,2,4,ok,Backend,C
+Anthropic,Anthropic Ireland Limited,2,3,ok,ML,A
+Microchip Technology,Microchip Technology Ireland Limited,2,3,ok,Verify,C
+Twilio,Twilio Ireland Limited,2,3,ok,Backend,C
+Oracle,Oracle Emea Ltd,2,2,ok,Backend,A
+Adobe Inc.,Adobe Systems Software Ireland Limited,2,2,ok,Backend,B
+"Autodesk, Inc.",Autodesk Ireland Operations Unlimited Company,2,2,ok,Backend,B
+Stryker,Stryker Ireland Limited,2,2,ok,ML,B
+Udemy,Udemy Ireland Limited,2,2,ok,Backend,B
+OpenAI,OpenAI Ireland Limited,2,2,ok,ML,C
+Synopsys,Synopsys International Ltd,2,2,ok,Verify,C
+Etsy,Etsy Ireland Unlimited Company,1,1,ok,Either,A
+Cisco,Cisco Limited,1,1,verify,Backend,B
+"Cohesity, Inc.",Cohesity International (Ireland) Tech Limited,1,1,ok,Backend,B
+Datavant,Datavant Limited,1,1,ok,Either,B
+GitLab,GitLab Ireland Limited,1,1,ok,Backend,B
+Goldman Sachs,Goldman Sachs Asset Management Fund Services Limited,1,1,ok,Backend,B
+"Indeed, Inc.",Indeed Ireland Operations Limited,1,1,ok,Either,B
+Notion,"Notion Labs, Ireland Limited",1,1,ok,Backend,B
+"Rent the Runway, Inc.",Rent the Runway Ltd.,1,1,ok,ML,B
+Rippling,Rippling Ireland Limited,1,1,ok,Backend,B
+Smartling,Smartling Ireland Limited,1,1,ok,Backend,B
+Sojern,Sojern Intl Limited,1,1,ok,ML,B
+Yahoo,Yahoo EMEA Limited,1,1,ok,Either,B
+Zendesk,Zendesk International Limited,1,1,ok,Backend,B
+Broadridge,Broadridge Ireland Limited,1,1,ok,Backend,C
+FIS,FIS Limited,1,1,ok,Backend,C
+Okta,Okta Identity Ireland Limited,1,1,ok,Backend,C

@@ -21,6 +21,11 @@ projects:
 pipeline:
 	python3 scripts/score_unposted_targets.py
 
+# Joins the register to Ireland's company-level permit file (DETE xlsx).
+.PHONY: permits
+permits:
+	python3 scripts/permit_overlap.py
+
 # FILE=names.txt, one company per line; '-' reads stdin.
 .PHONY: screen
 screen:

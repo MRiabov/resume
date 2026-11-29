@@ -4,3 +4,5 @@
 *.log
 *.synctex.gz
 *.out
+__pycache__/
+*.pyc

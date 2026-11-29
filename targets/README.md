@@ -18,7 +18,10 @@ parent company sits.
 **Who has already hired non-EEA nationals?** `targets/employment-permit-data.md`
 indexes DETE's monthly company-level employment permit file (every named Irish
 employer issued a permit, back to 2014) plus the sites that re-cut it, and says
-how to use it as a hiring signal rather than an eligibility filter.
+how to use it as a hiring signal rather than an eligibility filter. `make
+permits` joins that file to this register and writes
+`targets/permit-overlap.csv`: 80 of these 139 companies appear in the 2026
+edition, 33 of them with permits in six or more months.
 
 **Scope.** "American company" means US-headquartered, and the list is
 restricted to companies with an Irish site — the CV carries a Stamp 4, so

@@ -1,0 +1,6 @@
+company,permit_employer,decision,note
+BlackRock,Blackrock Clinic Unlimited Company,exclude,Hospital in Dublin; not the asset manager. Name normalisation collapses them
+Citi,Citi Bus Limited,exclude,Dublin bus operator; not Citigroup
+Carrier,Carrier Intercompany Lending DAC,exclude,Treasury/lending entity; not the Cork HVAC site
+Qualcomm,Qualcom Systems Limited,exclude,One-m spelling, and a different registered company
+Cisco,Cisco Limited,verify,Confirm this is Cisco's Irish entity before using the row
