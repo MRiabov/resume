@@ -1,4 +1,30 @@
+% =====================================================================
+% ML-focused copy — Data Scientist / Machine Learning roles (Dublin).
+%
+% Shape: follows AI_Engineer/resume.tex (Charter body, bold headings,
+% real bullets, Nyle as the ML lead), with the LLM/agent material removed
+% rather than reworded. Every sentence below already exists in another
+% copy in this repo; nothing new is claimed.
+%
+% Sources:
+%   - Summary and the statistics / ML skills blocks: Deciphex copy.
+%   - Run Audit 2026 role: backend copy, minus the LLM systems bullet.
+%   - Nyle bullets: main, ai-llm-focused and Deciphex copies; the
+%     opportunity-scoring line is the CV-ready phrasing recorded in
+%     list-of-projects.md ("Missing targets and opportunity scoring").
+%   - Run Audit Jan-Apr 2026: Deciphex copy (evaluation dataset, evidence
+%     ingestion) instead of the LLM-pipeline bullets in the old ml copy.
+%
+% Deliberate omissions: agentic product launch, prompt optimisation,
+% coding agents, the CAD-QA / wire-segmentation projects. They are AI or
+% research evidence; this copy is 80% classical ML, applied.
+%
+% Not claimed anywhere: Databricks, Spark, sensor or alert data. The
+% ClickHouse work is the nearest analogue and is already in the skills.
+% =====================================================================
 \documentclass[letterpaper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
 
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
@@ -31,7 +57,7 @@
 \setlength{\tabcolsep}{0in}
 
 \titleformat{\section}
-  {\vspace{-5pt}\scshape\raggedright\large}
+  {\vspace{-5pt}\bfseries\raggedright\large}
   {}{0em}{}[\color{black}\titlerule\vspace{-6pt}]
 
 \ifdefined\pdfgentounicode
@@ -47,7 +73,7 @@
 }
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt,label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.15em,itemsep=0pt,topsep=3pt]}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.1em,itemsep=0pt,topsep=3pt,label={\textbullet}]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
 \newcommand{\portfolioImage}[2]{%
@@ -65,8 +91,8 @@
 \begin{document}
 
 \begin{center}
-  {\Huge\scshape\textbf{Maksym Riabov}}\\[-1pt]
-  {\large\textbf{AI Engineer}}\\[3pt]
+  {\Huge\textbf{Maksym Riabov}}\\[-1pt]
+  {\large\textbf{Data Scientist $|$ Machine Learning}}\\[3pt]
   \small
   Dublin, Ireland $|$
   +353 89 948 5670 $|$
@@ -78,53 +104,58 @@
 
 \section{Summary}
 {\small
-AI Engineer with 1+ years of experience building production LLM agents, optimization systems
-and data-intensive applications. At Nyle AI, built advertising optimization systems that
-generated \$90K in sales at high advertising efficiency in five months. At Run Audit, built a number of data pipelines that made
-security \& compliance audits 3x faster. Experienced in Python, LLM evaluation and orchestration, machine learning, and big-data analysis.}
+Data scientist and AI engineer who turns messy datasets into validated, documented results and
+evaluates models before they ship. At Nyle AI, big-data ML systems on ClickHouse/PostgreSQL generated about \$90K in sales at
+high advertising efficiency in five months. At Run Audit, made ISO 27001/NIST CSF reviews 3x faster. Released
+the CAD-QA dataset and evaluation pipeline. M.Sc. Artificial Intelligence (expected 2027).}
 
 \section{Skills}
 \begin{itemize}[leftmargin=0pt,label={}]
   \small\item{
-    \textbf{Languages:} Python, TypeScript (React), SQL, Go  \\
-    \textbf{AI/ML:} Data analytics, Machine learning, LLM agents, model evaluation, prompt optimization, Data extraction and analysis using LLM \\
-    \textbf{Data \& Infrastructure:} PostgreSQL, ClickHouse (OLAP DB similar to Snowflake), Pandas/Polars, FastAPI, durable workflow orchestration, microservices, observability, CI/CD,  \\
-    \textbf{Delivery \& Collaboration:} Stakeholder communication, requirements gathering, technical leadership, product management. \\
-    \textbf{Cloud \& DevOps:} AWS, Docker, Kubernetes, Serverless.
-    \textbf{Coding agents:} Strong but thoughtful use of coding agents.
+    \textbf{Statistics \& analysis:} exploratory data analysis, statistical modelling, hypothesis testing,
+    experimental design, confounders and batch effects, performance metrics \\
+    \textbf{ML \& evaluation:} model evaluation, error and failure analysis, benchmarking,
+    classical machine learning, computer vision and segmentation, PyTorch, scikit-learn \\
+    \textbf{Data curation \& engineering:} dataset construction, data-quality assessment, metadata and
+    schema design, ETL/ELT, data provenance, Pandas/Polars, ClickHouse, PostgreSQL \\
+    \textbf{Engineering:} Python, SQL, Java, TypeScript; Git, testing, CI/CD, Docker,
+    Kubernetes, AWS \\
+    \textbf{Delivery \& Collaboration:} Stakeholder communication, requirements gathering, technical
+    leadership, product management.
   }
 \end{itemize}\vspace{-8pt}
 
 \section{Experience}
 \resumeSubHeadingListStart
     \resumeProjectHeading
-        {AI Engineer \& Product designer $|$ \textit{Run Audit}}{October 2026 -- Ongoing}
+        {Tech \& Product Lead $|$ \textit{Run Audit}}{October 2026 -- Ongoing}
     \resumeItemListStart
-        \resumeItem{Built a software suite to save 1-3 hours a day for a security auditing profession.}
-        \resumeItem{Defining product design across numerous features; translating non-technical co-founders' requirements into designs and shipped product; overseen a team that delivered them.}
-        \resumeItem{Overseeing and managing work of three AI/backend interns.}
-        \resumeItem{Cost-optimized a number of LLM/AI systems.}
-        \resumeItem{Managed deployment on AWS.}
-
+        \resumeItem{Built a software suite that saves security auditors 1--3 hours of work a day, from evidence ingestion through to signed-off workpapers.}
+        \resumeItem{Defining product design across numerous features; translating non-technical co-founders' requirements into designs and shipped product.}
+        \resumeItem{Overseeing three AI/backend interns: reviewing code and holding the delivery pace for the team.}
+        \resumeItem{Own AWS deployment and CI/CD.}
     \resumeItemListEnd
 
   \resumeProjectHeading
     {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- October 2026}
   \resumeItemListStart
-    \resumeItem{Built and deployed Amazon advertising optimization systems that generated \$90K in sales at high advertising efficiency in five months.}
-    \resumeItem{Developed a product launch system combining market analysis, compliance evaluation, and financial modelling to assisting multiple sellers with commercially viable products to launch.}
-    \resumeItem{Deployed analytics systems that helped business owners identify profit opportunities and reduce waste across advertising, pricing, and inventory.}
-    \resumeItem{Assisted other ML engineers to optimize pipelines for cost effectiveness and reliability.}
+    \resumeItem{Built Amazon advertising opportunity scoring that surfaced missing targets; the recommendations generated about \$90K in sales at high advertising efficiency in five months.}
+    \resumeItem{Built and evaluated ML systems that find advertising opportunities, score search-term relevance and forecast demand, validating them against historical outcomes before release.}
     \resumeItem{Built and deployed a number of classical ML systems that helped provide recommendations on pricing and ad adjustments.}
-    \resumeItem{Owned AI features end to end, from requirements and data pipelines through experimentation, evaluation,
+    \resumeItem{Deployed analytics systems that helped business owners identify profit opportunities and reduce waste across advertising, pricing, and inventory.}
+    \resumeItem{Owned ML features end to end, from requirements and data pipelines through experimentation, evaluation,
     deployment and monitoring.}
-\resumeItemListEnd
+  \resumeItemListEnd
 
   \resumeProjectHeading
     {AI Engineer $|$ \textit{Run Audit}}{January 2026 -- April 2026}
   \resumeItemListStart
-    \resumeItem{Built a LLM pipeline and a tool for assisting security auditors speed up document and policy review in organizations, enabling higher auditor efficiency.}
-    \resumeItem{Redesigned the application bringing appeal to users and potential investors (see https://app.runaudit.ai).}
+    \resumeItem{Built an LLM system that reviews security policies and documents against
+    ISO 27001 and NIST CSF, helping auditors complete reviews about three times faster.}
+    \resumeItem{Built the evaluation dataset and quality checks used to measure how accurately
+    the system finds compliance gaps, so model changes could be compared objectively.}
+    \resumeItem{Brought PDF, Excel and Markdown evidence into one reviewable format, with every
+    finding cited back to its source.}
   \resumeItemListEnd
 
   \resumeProjectHeading
