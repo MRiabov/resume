@@ -125,7 +125,7 @@ the company is.
 | `headcount` | 3 | Engineers visibly joined with no matching advert | LinkedIn People, sorted by "started recently" |
 | `new_site` | 3 | A new office, centre or R&D hub, especially with a number attached | IDA Ireland, Silicon Republic, the company's newsroom |
 | `new_product` | 2 | A launch implies a team behind it | Changelog, Product Hunt, release notes, investor updates |
-| `sponsor_filing` | 2 | Immigration paperwork filed to hire a specific person | US: LCA disclosure data. UK: register of licensed sponsors. **Ireland publishes no company-level equivalent** |
+| `sponsor_filing` | 2 | Immigration paperwork filed to hire a specific person | US: LCA disclosure data. UK: register of licensed sponsors. Ireland: DETE's monthly *Employment permits issued to companies* file — see `targets/employment-permit-data.md` |
 | `shipping` | 2 | Delivery velocity rose without a hiring announcement | Engineering blog cadence, GitHub org activity, changelog frequency |
 | `hub_only` | 1 | A documented engineering presence and nothing more | The register's Tier B |
 | `none` | 0 | Nothing found | — |

@@ -15,6 +15,11 @@ FILE=names.txt` checks new names against this file). The messages are in
 US-headquarters filter — it is about being hired in Ireland, not about where the
 parent company sits.
 
+**Who has already hired non-EEA nationals?** `targets/employment-permit-data.md`
+indexes DETE's monthly company-level employment permit file (every named Irish
+employer issued a permit, back to 2014) plus the sites that re-cut it, and says
+how to use it as a hiring signal rather than an eligibility filter.
+
 **Scope.** "American company" means US-headquartered, and the list is
 restricted to companies with an Irish site — the CV carries a Stamp 4, so
 Ireland is where an application can actually land. AmCham Ireland counts
