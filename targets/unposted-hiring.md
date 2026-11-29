@@ -153,11 +153,14 @@ still parks, because a good signal does not fix a wrong job.
 | `watch` | 5-8 | Real team, weak signal. Check monthly; do not write yet. |
 | `park` | ≤4 or `fit = 0` | Not a target. Kept so it is not re-researched. |
 
-The four rows in the file today: **Tines 13** (entry-level commitment at a Dublin
-engineering company), **Whatnot 11**, **Origina 11**, **Ericsson 11**. Whatnot is
-`fit = 1` rather than 2 on purpose — a 130-person site doubling its headcount is
-a genuine approved-headcount signal, but nothing in the release says it will
-hire juniors, and a young site usually hires seniors first.
+The nine rows in the file today, scored by `make pipeline`: **Ekco 13** (25 graduate
+placements in AI, automation and data, assessment day in December 2026),
+**Dubsof 13** (EUR 5.5m, beta to GA, doubling a small Dublin team), **Tines 13**
+(entry-level commitment at a Dublin engineering company), then **Aave Labs / Push
+11**, **Auxilion 11**, **Whatnot 11**, **Ericsson 11**, **Comtrade 360 11** and
+**Origina 11**. Whatnot and Ericsson are `fit = 1` on purpose — doubling a
+130-person site is a genuine approved-headcount signal, but nothing in the release
+says it will hire juniors, and a young site usually hires seniors first.
 
 ## Working the sheet
 
@@ -193,6 +196,11 @@ more rows.
   contact for a work purpose is a legitimate interest under GDPR; a personal
   mobile number in a git repository is not.
 - **One message per person, one follow-up.** No sequences, no automation.
+- **Check the jurisdiction on every headline.** NTT Data's 200 "highly skilled"
+  AI roles announced on 26 November 2026 are in **Derry**, created by a £23.1m
+  investment in Northern Ireland — a UK right-to-work question, not an Irish one.
+  A Stamp 4 does nothing for them, and the same trap sits in any "island of
+  Ireland" or "north-west" framing. Filter by county before screening.
 - **Do not quote the "80% of jobs are never advertised" figure.** It traces back
   to informal surveys and is repeated more confidently than the evidence
   supports. The direction is right; the number invites a correction.
