@@ -174,6 +174,54 @@ holders and partner-or-spouse permissions are renewed on different tests, so rea
 the current Immigration Service Delivery page for the basis actually on the card
 rather than assuming the general case.
 
+## If the Stamp 4 comes from temporary protection
+
+A Ukrainian Stamp 4 held under the Temporary Protection Directive is a different
+animal from a CSEP-derived one, and its dates are the ones that matter. Checked
+29 November 2026:
+
+- **Temporary Protection runs to 4 March 2028**, not 2027. Council Implementing
+  Decision (EU) 2026/1912 extended it a third time, and permits were extended
+  automatically. A card expiring in March 2027 is therefore an **IRP renewal**,
+  not the end of the permission. Renew before expiry (the system asks for up to 12
+  weeks' notice) so employers and airlines can still read the card.
+- **The Temporary Protection Transition Scheme (TPTS) closes 30 March 2027.**
+  This is the real deadline, and it is a once-off: applications open 30 September
+  2026 to 30 March 2027 and none are accepted after. It grants a Stamp 4 for two
+  years, renewable in two-year blocks, on the ordinary stamp conditions.
+
+TPTS gates, all of which are hard:
+
+| Condition | Reading |
+|---|---|
+| Resident as a beneficiary of temporary protection for one year on or before 30 September 2026 | Met by anyone here since 2022 |
+| Employed or self-employed for six months immediately before 30 September 2026 | Means working on or before **30 March 2026** |
+| Average gross earnings of at least €29,432 a year, employment or self-employment only | No social welfare, no spouse's income, no combining |
+| Not in State-supported accommodation at the time of application | Excludes UCTAT, rapid build, ARP-supported hosting |
+| Still employed at the date of application **and** at the date of decision | A gap between applying and deciding can sink it |
+
+Two consequences that are easy to miss.
+
+**Temporary Protection time is not reckonable for naturalisation; TPTS time is.**
+For someone here since 2022, the citizenship clock is at zero and only starts when
+a TPTS permission is granted. That makes the scheme worth more than any single job
+in this repo, and it argues for applying early in the window rather than at the
+deadline — the sooner it is granted, the sooner the five reckonable years begin.
+
+**Employment continuity has immigration value, not just CV value.** Until the
+TPTS decision lands, an ordinary job that pays the threshold beats a gap spent
+waiting for the right role. That cuts against the "hold out for ML" instinct in
+`targets/README.md`, and the two should be traded off deliberately rather than by
+default.
+
+If the gates are not met, Temporary Protection still runs to March 2028 and the
+permit route becomes the thing to arrange *before* it ends — which is the one
+scenario where a Critical Skills permit is not a downgrade. Note that switching to
+any employment permit forfeits temporary protection (the statuses cannot be held
+together), so TPTS beats a permit whenever it is available. Whether a beneficiary
+of temporary protection can apply for a permit from inside the State is a question
+for Immigration Service Delivery or an adviser, not something this data answers.
+
 ## The cold-email path, and why CSEP is not available from here
 
 The story that circulates — "he emailed a few startups from that list and they got
