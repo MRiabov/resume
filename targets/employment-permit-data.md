@@ -200,13 +200,30 @@ TPTS gates, all of which are hard:
 | Not in State-supported accommodation at the time of application | Excludes UCTAT, rapid build, ARP-supported hosting |
 | Still employed at the date of application **and** at the date of decision | A gap between applying and deciding can sink it |
 
-Two consequences that are easy to miss.
+Two consequences that are easy to miss, the first of which is genuinely unsettled.
 
-**Temporary Protection time is not reckonable for naturalisation; TPTS time is.**
-For someone here since 2022, the citizenship clock is at zero and only starts when
-a TPTS permission is granted. That makes the scheme worth more than any single job
-in this repo, and it argues for applying early in the window rather than at the
-deadline — the sooner it is granted, the sooner the five reckonable years begin.
+**Whether Temporary Protection time counts towards naturalisation is contested right
+now, and it is moving against holders.** A first draft of this section claimed that
+TP time is not reckonable and the clock is at zero. That is what the Department
+asserts in parliamentary answers ("existing policy is that time spent on temporary
+permissions is not reckonable"), but the General Scheme of the Irish Nationality
+and Citizenship (Amendment) Bill 2026 says its own purpose is to "move time spent
+in the State on the basis of Temporary Protection ... **from being** reckonable
+residence", and IHREC has objected to the "proposed exclusion of residence under
+Temporary Protection from reckonable residence" as a change. So either the
+exclusion is already the practice and the Bill only codifies it, or it is a
+substantive removal. Both readings are live, and the practical answer is to take
+advice on your own file rather than rely on either summary.
+
+What is not in doubt is that the same Bill, if enacted, makes naturalisation
+harder overall: eight years of reckonable residence instead of five (two
+continuous), a language test, a civics test and a self-sufficiency condition. As
+of 29 November 2026 it is at pre-legislative scrutiny (meetings on 19 and 24
+November), not enacted, with no commencement date published — so the current five
+year rule still applies. The savings clause protects the reckonable-residence
+calculation for applications lodged before commencement, which makes the timing of
+an application, if you might already qualify, worth a professional opinion now
+rather than next year.
 
 **Employment continuity has immigration value, not just CV value.** Until the
 TPTS decision lands, an ordinary job that pays the threshold beats a gap spent
