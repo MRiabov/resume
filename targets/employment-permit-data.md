@@ -134,10 +134,12 @@ exclusions on every run.
 
 ## How to use it for this search
 
-1. **Rank by persistence, not volume.** One permit in one month is noise — a
-   single hire, possibly an intra-company transfer. Permits spread across six or
-   more months means a real international pipeline and an HR function that has
-   done the paperwork repeatedly. That is the property worth having.
+1. **Pick the end of the list that matches the tactic.** Permits spread across
+   six or more months means a real international pipeline and an HR function that
+   has done the paperwork repeatedly — the right filter for applying through a
+   careers page. The opposite end, employers with one or two permits, is the right
+   filter for cold-emailing a founder (see below), because they have still proven
+   they will hire a non-EEA national and they are small enough to answer.
 2. **Join it to the register.** Overlay the file on
    `targets/us-companies-ireland.csv`: a register company that also appears here
    has proven it will hire a non-EEA national, which removes the single most
@@ -154,16 +156,57 @@ exclusions on every run.
 
 ## Stamp 4 caveat that governs all of the above
 
-Stamp 4 already permits work without an employment permit, and its renewal is
-not tied to an employer. For the next role, sponsorship is irrelevant — so no
-part of the search should be narrowed to sponsors-only, and the site lists above
-should be used as evidence of *hiring behaviour*, not as an eligibility filter.
+Stamp 4 already permits work without an employment permit, and renewing it does
+not require an employer to hold or file a permit on your behalf. For the next
+role, sponsorship is irrelevant — so no part of the search should be narrowed to
+sponsors-only, and the site lists above should be used as evidence of *hiring
+behaviour*, not as an eligibility filter.
 
 It stays worth keeping for two reasons. First, these employers have an
 established route for non-EEA hires, so an IRP stamp is routine paperwork there
 rather than a first. Second, if the permission ever lapses or a permit route is
 needed later (a Critical Skills permit is employer-driven, not CV-driven), this
 is the population that already knows how to run one.
+
+One thing to confirm separately, because it is not in the data: a Stamp 4's
+renewal conditions follow the basis it was granted on. Former Critical Skills
+holders and partner-or-spouse permissions are renewed on different tests, so read
+the current Immigration Service Delivery page for the basis actually on the card
+rather than assuming the general case.
+
+## The cold-email path, and why CSEP is not available from here
+
+The story that circulates — "he emailed a few startups from that list and they got
+him a CSEP" — is real but it starts from a different stamp. A non-EEA graduate
+goes Stamp 1G (post-study) → Critical Skills permit → Stamp 1 → Stamp 4 after 21
+months. The permit was his entry ticket, because he had no work permission.
+
+A Critical Skills permit can be applied for from inside Ireland only by holders of
+**Stamp 1, 1G, 2, 2A or 3** (Citizens Information, checked 29 November 2026).
+Stamp 4 is absent from that list by design: it already permits any work. Applying
+from Stamp 4 would mean swapping unrestricted work permission for an
+employer-tied Stamp 1, a €1,000 fee and a nine-month lock-in with the first
+employer. It is a step backwards, not a step up.
+
+What does transfer is the mechanic underneath the story:
+
+- **The founder is the decision-maker.** No HR policy, no ATS, no "we don't
+  sponsor" default. That is the entire advantage of the small end of the file.
+- **Not every startup can actually sponsor.** The 50:50 rule blocks permits to
+  firms where fewer than half the staff are EEA nationals, and the waiver is
+  limited to companies within two years of registering as an employer with Revenue
+  *and* that are Enterprise Ireland or IDA client companies. A random unfunded
+  startup cannot waive it; an EI/IDA-backed one can, and still has to satisfy the
+  salary floor (€40,904 on the Critical Skills list, €68,911 off it) and a
+  two-year offer.
+- **The pitch is stronger from Stamp 4.** No permit fee, no labour market test, no
+  two-year commitment, no EEA-ratio exposure, no nine-month lock-in. Put that in
+  the first line, before anything about the CV.
+
+Useful when choosing who to email: the file's tail is where the reachable
+employers are, but it is also mostly care homes, contractors and agencies. Filter
+for product companies with a technical founder, and expect a low reply rate — the
+tactic works because it is cheap per email, not because it is reliable.
 
 ## Provenance
 
