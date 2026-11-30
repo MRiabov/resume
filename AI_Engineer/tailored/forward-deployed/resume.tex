@@ -1,4 +1,6 @@
 \documentclass[letterpaper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
 
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
@@ -31,7 +33,7 @@
 \setlength{\tabcolsep}{0in}
 
 \titleformat{\section}
-  {\vspace{-5pt}\scshape\raggedright\large}
+  {\vspace{-5pt}\bfseries\raggedright\large}
   {}{0em}{}[\color{black}\titlerule\vspace{-6pt}]
 
 \ifdefined\pdfgentounicode
@@ -47,7 +49,7 @@
 }
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt,label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.15em,itemsep=0pt,topsep=3pt]}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.1em,itemsep=0pt,topsep=3pt,label={\textbullet}]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
 % Forward-deployed role. Customer delivery and time-to-production lead; the
@@ -59,7 +61,7 @@
 \begin{document}
 
 \begin{center}
-  {\Huge\scshape\textbf{Maksym Riabov}}\\[-1pt]
+  {\Huge\textbf{Maksym Riabov}}\\[-1pt]
   {\large\textbf{Forward Deployed Engineer $|$ AI Agents \& Enterprise Delivery}}\\[3pt]
   \small
   Dublin, Ireland $|$
@@ -72,10 +74,10 @@
 
 \section{Summary}
 {\small
-AI Engineer who spent with 1+ years of experience building AI systems in startups delivering directly to end user, shipping numerous LLM agents, optimization systems
+AI Engineer with 1+ years of experience building AI systems in startups delivering directly to end user, shipping numerous LLM agents, optimization systems
 and data-intensive applications. At Nyle AI, built advertising optimization systems that
-generated \$90K in sales at high advertising efficiency in five months. At Run Audit, built a number of data pipelines that made
-security \& compliance audits 3x faster. Experienced in Python, LLM evaluation and orchestration, machine learning, and big-data analysis. Delivered a projects as a freelancer.}
+generated \$90K in sales at high advertising efficiency in five months. At Run Audit, built a number of strategic features that made security \& compliance
+audits faster. Experienced in Python, LLM evaluation and orchestration, machine learning, and big-data analysis. Delivered projects as a freelancer.}
 
 \section{Experience}
 \resumeSubHeadingListStart
