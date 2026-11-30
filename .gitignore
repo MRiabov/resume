@@ -10,3 +10,6 @@ __pycache__/
 # LaTeX build outputs. Keep only PDFs that are themselves build inputs.
 *.pdf
 !AI_Engineer/images/02-market-economics-stem-coding-robot.pdf
+
+# Linked worktrees are working copies, not repo content.
+.worktrees/
