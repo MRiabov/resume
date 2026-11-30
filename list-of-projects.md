@@ -98,9 +98,9 @@ This is the closest thing in the Nyle history to "build a model, validate it,
 then ship a decision surface". **Outcome:** colleagues reported roughly
 **$90K in sales at high advertising efficiency** from the missing-target
 recommendations, over the last five months of the Nyle engagement. Internally,
-that was 25% ACOS, which implies about $22.5K of ad spend. Do not put ACOS or
-the percentage on a CV: readers outside ad tech cannot tell whether 25% is
-good. The five-month period is Maksym's figure, not a PR-derived window; treat
+that implies about $22.5K of ad spend. Do not put the advertising-efficiency
+metric on a CV: readers outside ad tech cannot tell whether it is good. The
+five-month period is Maksym's figure, not a PR-derived window; treat
 the numbers as colleague-reported ballparks, not a measured attribution. Representative PRs: #175, #283, #404, #420, #507, #577,
 #578, #615, #626, #660, #692, #754.
 
@@ -301,7 +301,7 @@ confidence label with the number; do not upgrade a ballpark into a measurement.
 | Project | Reported outcome | Confidence |
 |---|---|---|
 | Nyle — ads optimisation | Former CV claim: $400K+ in budget reallocations, $160K+ incremental profit | Retired from the CVs (projected/estimated); do not reintroduce without Maksym's confirmation |
-| Nyle — missing targets | ~$90K in sales at high advertising efficiency (~$22.5K ad spend; 25% ACOS internally) over the last five months | Colleague-reported ballpark (Nov 2026); not a measured attribution |
+| Nyle — missing targets | ~$90K in sales at high advertising efficiency (~$22.5K ad spend) over the last five months | Colleague-reported ballpark (Nov 2026); not a measured attribution |
 | Nyle — product launch | Business-plan-style reports used by internal teams and delivered to customers on a paid-per-report basis | Final redo built and documented; never PR'd because the company was capital-constrained |
 | Nyle — insights | Business owners use weekly profit and waste findings to act | Qualitative; no metric |
 | RunAudit — document review | Auditors complete ISO 27001 / NIST CSF workflows ~3x faster | Stated in the CV; confirm |
