@@ -1,0 +1,170 @@
+% =====================================================================
+% Citco — Full Stack Developer (Middle Office Solutions IT)
+% Assembled, not written: every sentence below is copied verbatim from an
+% existing CV variant, except the two red [TODO] placeholders, which mark
+% evidence that exists in the repo history but has no CV sentence yet.
+%
+% Provenance:
+%   Preamble, dates, current-role bullets ... tailored/backend/resume.tex
+%   Summary sentence 1, 2 .................. AI_Engineer/resume.tex
+%   Summary sentence 3 .................... tailored/muck-rack/resume.tex
+%   Summary sentence 4 .................... tailored/backend/resume.tex
+%   Skills lines .......................... backend + Accenture + muck-rack
+%   RunAudit evidence/workpaper bullets ... tailored/Deciphex/resume.tex
+%   Nyle pipeline + AWS bullets ........... tailored/Accenture/resume.tex
+%
+% Basis for the two placeholders (do not ship red text):
+%   Frontend: runaudit #62 (Tailwind v4), #156 (Vite 8 chunking), #205
+%     (port reviewed frontend into production app), #93 (tool map in
+%     frontend and backend); RunAudit_Frontend #52 (typecheck gate),
+%     #55 (Clerk auth boundary), #71 (Excel upload UI and anchors).
+%   Bedrock: runaudit #245 (route staging Bedrock through global inference
+%     profiles), #271 (EU-hosted LLM gateway).
+%
+% Check before sending: the backend variant dates Nyle as Apr-Oct 2026 and
+% RunAudit as Jan-Apr 2026 plus Oct 2026-ongoing. AI_Engineer/resume.tex
+% still says Nyle is ongoing. Pick one and keep it consistent.
+% =====================================================================
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\ifdefined\pdfglyphtounicode
+  \input{glyphtounicode}
+\fi
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{8pt}
+
+\addtolength{\oddsidemargin}{-0.58in}
+\addtolength{\evensidemargin}{-0.58in}
+\addtolength{\textwidth}{1.16in}
+\addtolength{\topmargin}{-0.52in}
+\addtolength{\textheight}{1.18in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}
+  {\vspace{-5pt}\scshape\raggedright\large}
+  {}{0em}{}[\color{black}\titlerule\vspace{-6pt}]
+
+\ifdefined\pdfgentounicode
+  \pdfgentounicode=1
+\fi
+
+\newcommand{\resumeItem}[1]{\item\small{#1\vspace{-2pt}}}
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+    \small\textbf{#1} & \small #2 \\
+  \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.15em,itemsep=0pt,topsep=3pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+  {\Huge\scshape\textbf{Max Riabov}}\\[-1pt]
+  {\large\textbf{Full Stack Developer}}\\[3pt]
+  \small
+  Dublin, Ireland $|$
+  +353 89 948 5670 $|$
+  \href{mailto:maksymriabov2004@gmail.com}{\underline{maksymriabov2004@gmail.com}} $|$
+  \href{https://linkedin.com/in/maksym-riabov}{\underline{LinkedIn}} $|$
+  \href{https://github.com/MRiabov}{\underline{GitHub}} $|$
+  Stamp 4
+\end{center}
+
+\section{Summary}
+{\small
+AI Engineer with 1+ years of experience building production LLM agents, optimization systems
+and data-intensive applications. At Nyle AI, built advertising optimization systems that
+generated \$90K in sales at high advertising efficiency in five months. At Run Audit, built a
+number of AI and frontend tools for auditors to optimize audit work. Experienced in building
+big data systems, durable workflow orchestration, AI systems, services, CI/CD and AWS deployment.}
+
+\section{Skills}
+\begin{itemize}[leftmargin=0pt,label={}]
+  \small\item{
+    \textbf{Languages:} Python, TypeScript (React), SQL, Java \\
+    \textbf{Backend:} FastAPI, REST APIs, microservices, Pydantic, durable workflow orchestration (Hatchet, similar to Apache Airflow), observability, CI/CD \\
+    \textbf{Frontend:} TypeScript, React, Vite, Tailwind CSS \\
+    \textbf{Data:} PostgreSQL, ClickHouse (similar to Snowflake DB), Pandas/Polars, data analytics at scale \\
+    \textbf{Cloud \& DevOps:} AWS (Bedrock), Docker, Kubernetes, Serverless compute \\
+    \textbf{AI/ML:} LLM agents (context engineering, evaluation, efficiency), model evaluation, prompt optimization, tool calling, structured outputs, data extraction and analysis using LLM, classical ML \\
+    \textbf{Delivery \& Collaboration:} Stakeholder communication, requirements gathering, technical leadership, product management \\
+    \textbf{Coding agents:} Strong but thoughtful use of coding agents
+  }
+\end{itemize}\vspace{-8pt}
+
+\section{Experience}
+\resumeSubHeadingListStart
+    \resumeProjectHeading
+        {Software Engineer \& Product Designer $|$ \textit{Run Audit}}{October 2026 -- Ongoing}
+    \resumeItemListStart
+        \resumeItem{Built a software suite that saves security auditors 1--3 hours of work a day, from evidence ingestion through to signed-off workpapers.}
+        \resumeItem{\textcolor{red}{[TODO: frontend — React/TypeScript UI work, Vite/Tailwind, document and Excel evidence views; prove with PR references before shipping]}}
+        \resumeItem{\textcolor{red}{[TODO: AWS Bedrock — model invocation / prompt engineering / gateway integration; inference profiles and EU-hosted gateway]}}
+        \resumeItem{Cost-optimized and implemented durable workflows on several LLM systems while holding quality on the evaluation corpus.}
+        \resumeItem{Sped up application responsiveness from 1s to 250ms via persistence optimization.}
+        \resumeItem{Own AWS deployment and CI/CD}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- October 2026}
+  \resumeItemListStart
+  \resumeItem{Built and deployed Amazon advertising optimization systems that generated \$90K in sales at high advertising efficiency in five months.}
+  \resumeItem{Developed a product launch system combining market analysis, compliance evaluation, and financial modelling to assisting multiple sellers with commercially viable products to launch.}
+  \resumeItem{Designed cost-efficient analytics pipelines processing hundreds of gigabytes of
+  ClickHouse and PostgreSQL data.}
+  \resumeItem{Owned AI features end to end, from requirements and data pipelines through experimentation, evaluation,
+  deployment and monitoring on AWS, and iteration.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {AI Engineer $|$ \textit{Run Audit}}{January 2026 -- April 2026}
+  \resumeItemListStart
+  \resumeItem{Built a LLM pipeline and a tool for assisting security auditors speed up document and policy review in organizations, enabling higher auditor efficiency.}
+  \resumeItem{Brought PDF, Excel and Markdown evidence into one reviewable format, with every finding cited back to its source.}
+  \resumeItem{Built the evaluation dataset and quality checks used to measure how accurately the system finds compliance gaps, so model changes could be compared objectively.}
+  \resumeItem{Redesigned the application bringing appeal to users and potential investors (see https://app.runaudit.ai).}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {Software Engineer Intern $|$ \textit{Pantheon Tech}}{November 2022 -- February 2023}
+  \resumeItemListStart
+    \resumeItem{Co-developed a distributed platform for monitoring and managing on-premises data-centre infrastructure.}
+    \resumeItem{Built a high-throughput Java and PostgreSQL pipeline in a microservice architecture,
+    improving server reliability and operational visibility.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {National College of Ireland $|$ \textit{M.Sc. Artificial Intelligence (2:1 predicted)}}
+    {January 2026 -- February 2027}
+  \resumeItem{\textbf{Relevant modules:} Machine Learning, Engineering and Evaluating AI, Intelligent Agents and Process Automation.}
+  \resumeProjectHeading
+    {Matej Bel University $|$ \textit{B.Sc. Economics \& Statistics} $|$ Banska Bystrica, Slovakia}
+    {September 2021 -- May 2024}
+\resumeSubHeadingListEnd
+
+\end{document}
