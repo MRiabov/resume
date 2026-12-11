@@ -13,3 +13,4 @@ __pycache__/
 
 # Linked worktrees are working copies, not repo content.
 .worktrees/
+*.docx

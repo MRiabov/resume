@@ -1,0 +1,158 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\ifdefined\pdfglyphtounicode
+  \input{glyphtounicode}
+\fi
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{8pt}
+
+\addtolength{\oddsidemargin}{-0.58in}
+\addtolength{\evensidemargin}{-0.58in}
+\addtolength{\textwidth}{1.16in}
+\addtolength{\topmargin}{-0.52in}
+\addtolength{\textheight}{1.18in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}
+  {\vspace{-5pt}\bfseries\raggedright\large}
+  {}{0em}{}[\color{black}\titlerule\vspace{-6pt}]
+
+\ifdefined\pdfgentounicode
+  \pdfgentounicode=1
+\fi
+
+\newcommand{\resumeItem}[1]{\item\small{#1\vspace{-2pt}}}
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+    \small\textbf{#1} & \small #2 \\
+  \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.1em,itemsep=0pt,topsep=3pt,label={\textbullet}]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% Forward-deployed LLM role at a consultancy. Client delivery and time-to-production
+% lead; the LLM engineering is the proof. Almost every line is reused verbatim from
+% AI_Engineer/resume.tex, tailored/ai-llm-focused and tailored/forward-deployed
+% (the two RunAudit bullets in the current role are merged to drop the duplicated
+% "overseeing" clause). The two LLMOps bullets are Maksym's own statement (Dec 2026)
+% that he owned LLMOps at both companies, phrased with the evidence in
+% list-of-projects.md. Other claims stay bounded: the clinical POC was delivered and
+% deployed, no time saving was measured, ~$90K sales is a colleague-reported ballpark.
+
+\begin{document}
+
+\begin{center}
+  {\Huge\textbf{Max Riabov}}\\[-1pt]
+  {\large\textbf{Forward Deployed Engineer $|$ AI Agents, RAG \& Client Delivery}}\\[3pt]
+  \small
+  Dublin, Ireland $|$
+  +353 89 948 5670 $|$
+  \href{mailto:maksymriabov2004@gmail.com}{\underline{maksymriabov2004@gmail.com}} $|$
+  \href{https://linkedin.com/in/maksym-riabov}{\underline{LinkedIn}} $|$
+  \href{https://github.com/MRiabov}{\underline{GitHub}} $|$
+  Stamp 4
+\end{center}
+
+\section{Summary}
+{\small
+AI Engineer with 1+ years of experience building AI systems in startups delivering directly to end user, shipping numerous LLM agents, optimization systems
+and data-intensive applications. At Nyle AI, built advertising optimization systems that
+generated \$90K in sales at high advertising efficiency in five months. At Run Audit, built a number of strategic features that made security \& compliance
+audits faster. Experienced in Python, LLM evaluation and orchestration, machine learning, and big-data analysis. Delivered projects as a freelancer.}
+
+\section{Skills}
+\begin{itemize}[leftmargin=0pt,label={}]
+  \small\item{
+    \textbf{Delivery \& Collaboration:} customer discovery, requirements gathering, stakeholder communication, technical leadership, product management \\
+    \textbf{AI/ML:} LLM agents (context engineering, evaluation, efficiency), deep research, tool calling, document retrieval, OCR and grounded RAG, LangChain, LangGraph, data extraction and analysis using LLM, classical ML \\
+    \textbf{Evaluation \& Observability:} evaluation datasets, production monitoring (Langfuse), cost and latency optimization, CI/CD \\
+    \textbf{Data \& Infrastructure:} PostgreSQL, ClickHouse (similar to Snowflake DB), FastAPI, durable workflow orchestration (similar to Apache Airflow), event-driven workflows, microservices, typed APIs \\
+    \textbf{Cloud \& DevOps:} AWS, Docker, Kubernetes, Serverless. \\
+    \textbf{Languages:} Python, TypeScript (React), SQL, Java \\
+    \textbf{Coding agents:} Strong but thoughtful use of coding agents.
+  }
+\end{itemize}\vspace{-8pt}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+        {AI Engineer \& Product designer $|$ \textit{Run Audit}}{October 2026 -- Ongoing}
+    \resumeItemListStart
+        \resumeItem{Defining product design across numerous features; translating non-technical co-founders' requirements into designs and shipped product; overseeing and managing work of three AI/backend engineers who delivered them.}
+        \resumeItem{Deployed a number of AI features to serve auditing profession.}
+        \resumeItem{Owned LLMOps: EU-hosted LLM gateway, evaluation jobs and Langfuse tracing.}
+        \resumeItem{Managed deployment on AWS.}
+
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {Freelance AI Engineer $|$ \textit{Self-employed}}{November 2026}
+  \resumeItemListStart
+    \resumeItem{Built a system conducting exhaustive web research on licensing of clinical instrument measurement.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- October 2026}
+  \resumeItemListStart
+    \resumeItem{Built and deployed Amazon advertising optimization systems that generated \$90K in sales at high advertising efficiency in five months.}
+    \resumeItem{Developed a product launch system combining market analysis, compliance evaluation, and financial modelling to identify and assist in execution of commercially viable products to launch.}
+    \resumeItem{Deployed analytics systems helping business owners identify profit opportunities and reduce waste across advertising, pricing, and inventory.}
+    \resumeItem{Assisted other ML engineers to optimize pipelines for cost effectiveness and reliability.}
+    \resumeItem{Owned LLMOps and observability which aided other engineers in debugging LLM workflows.}
+    \resumeItem{Owned strategically important AI (LLM and ML) features end to end, from requirements and data pipelines through offline experimentation, evaluation,
+    deployment and monitoring.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {AI Engineer $|$ \textit{Run Audit}}{January 2026 -- April 2026}
+  \resumeItemListStart
+    \resumeItem{Built a LLM pipeline and a tool for assisting security auditors speed up document and policy review in organizations, enabling higher auditor efficiency.}
+    \resumeItem{Redesigned the application bringing appeal to users and potential investors (see https://app.runaudit.ai).}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {Software Engineer Intern $|$ \textit{Pantheon Tech}}{November 2022 -- February 2023}
+  \resumeItemListStart
+    \resumeItem{Co-developed a distributed platform for monitoring and managing on-premises data-centre infrastructure.}
+    \resumeItem{Built a high-throughput Java and PostgreSQL pipeline within a microservice architecture
+    to improve server reliability and operational visibility.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {National College of Ireland $|$ \textit{M.Sc. Artificial Intelligence (2:1 predicted)}}
+    {January 2026 -- February 2027}
+  \resumeItem{\textbf{Relevant modules:} Machine Learning, Engineering and Evaluating AI, Intelligent
+  Agents and Process Automation.}
+  \resumeProjectHeading
+    {Matej Bel University $|$ \textit{B.Sc. Economics \& Statistics} $|$ Banska Bystrica, Slovakia}
+    {September 2021 -- May 2024}
+\resumeSubHeadingListEnd
+
+\end{document}
