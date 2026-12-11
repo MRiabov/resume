@@ -2,16 +2,21 @@
 % Citco — Full Stack Developer (Middle Office Solutions IT)
 % Assembled, not written: every sentence below is copied verbatim from an
 % existing CV variant, except the two red [TODO] placeholders, which mark
-% evidence that exists in the repo history but has no CV sentence yet.
+% evidence that exists in the RunAudit PR history but has no CV sentence yet.
+%
+% Bases used: ai-llm-focused, ml-focused, forward-deployed,
+% forward-deployed-llm, muck-rack, Deciphex.
 %
 % Provenance:
-%   Preamble, dates, current-role bullets ... tailored/backend/resume.tex
-%   Summary sentence 1, 2 .................. AI_Engineer/resume.tex
-%   Summary sentence 3 .................... tailored/muck-rack/resume.tex
-%   Summary sentence 4 .................... tailored/backend/resume.tex
-%   Skills lines .......................... backend + Accenture + muck-rack
-%   RunAudit evidence/workpaper bullets ... tailored/Deciphex/resume.tex
-%   Nyle pipeline + AWS bullets ........... tailored/Accenture/resume.tex
+%   Preamble, AWS bullet, dates ..................... forward-deployed
+%   Current-role audit-platform bullets ............. Deciphex
+%   Summary sentences 1-2 .......................... ai-llm-focused
+%   Summary sentence 3 ............................. muck-rack
+%   Summary sentence 4 ............................. ai-llm-focused
+%   Nyle bullets ................................... forward-deployed
+%   RunAudit Jan-Apr bullets ....................... Deciphex
+%   Skills lines ................................... forward-deployed,
+%     ai-llm-focused, ml-focused, Deciphex
 %
 % Basis for the two placeholders (do not ship red text):
 %   Frontend: runaudit #62 (Tailwind v4), #156 (Vite 8 chunking), #205
@@ -21,9 +26,10 @@
 %   Bedrock: runaudit #245 (route staging Bedrock through global inference
 %     profiles), #271 (EU-hosted LLM gateway).
 %
-% Check before sending: the backend variant dates Nyle as Apr-Oct 2026 and
-% RunAudit as Jan-Apr 2026 plus Oct 2026-ongoing. AI_Engineer/resume.tex
-% still says Nyle is ongoing. Pick one and keep it consistent.
+% Check before sending: AI_Engineer/resume.tex still says Nyle is ongoing
+% and lists no Oct 2026 RunAudit role. This file follows forward-deployed
+% (Nyle Apr-Oct 2026, RunAudit Oct 2026-ongoing) and the generated
+% inventory. Pick one and keep every file consistent.
 % =====================================================================
 \documentclass[letterpaper,11pt]{article}
 
@@ -96,62 +102,59 @@
 AI Engineer with 1+ years of experience building production LLM agents, optimization systems
 and data-intensive applications. At Nyle AI, built advertising optimization systems that
 generated \$90K in sales at high advertising efficiency in five months. At Run Audit, built a
-number of AI and frontend tools for auditors to optimize audit work. Experienced in building
-big data systems, durable workflow orchestration, AI systems, services, CI/CD and AWS deployment.}
+number of AI and frontend tools for auditors to optimize audit work. Experienced in Python,
+LLM evaluation and orchestration, machine learning, and big-data analysis.}
 
 \section{Skills}
 \begin{itemize}[leftmargin=0pt,label={}]
   \small\item{
     \textbf{Languages:} Python, TypeScript (React), SQL, Java \\
-    \textbf{Backend:} FastAPI, REST APIs, microservices, Pydantic, durable workflow orchestration (Hatchet, similar to Apache Airflow), observability, CI/CD \\
+    \textbf{Backend:} FastAPI, REST APIs, microservices, typed APIs, Pydantic, durable workflow orchestration (similar to Apache Airflow), event-driven workflows, observability, testing, CI/CD \\
     \textbf{Frontend:} TypeScript, React, Vite, Tailwind CSS \\
     \textbf{Data:} PostgreSQL, ClickHouse (similar to Snowflake DB), Pandas/Polars, data analytics at scale \\
     \textbf{Cloud \& DevOps:} AWS (Bedrock), Docker, Kubernetes, Serverless compute \\
-    \textbf{AI/ML:} LLM agents (context engineering, evaluation, efficiency), model evaluation, prompt optimization, tool calling, structured outputs, data extraction and analysis using LLM, classical ML \\
-    \textbf{Delivery \& Collaboration:} Stakeholder communication, requirements gathering, technical leadership, product management \\
+    \textbf{AI/ML:} LLM agents (context engineering, evaluation, efficiency), document retrieval, OCR and grounded RAG, LangChain, LangGraph, tool calling, model evaluation, prompt optimization, data extraction and analysis using LLM, classical ML \\
     \textbf{Coding agents:} Strong but thoughtful use of coding agents
   }
 \end{itemize}\vspace{-8pt}
 
 \section{Experience}
 \resumeSubHeadingListStart
+
     \resumeProjectHeading
-        {Software Engineer \& Product Designer $|$ \textit{Run Audit}}{October 2026 -- Ongoing}
+        {AI Engineer \& Product Designer $|$ \textit{Run Audit}}{October 2026 -- Ongoing}
     \resumeItemListStart
-        \resumeItem{Built a software suite that saves security auditors 1--3 hours of work a day, from evidence ingestion through to signed-off workpapers.}
+        \resumeItem{Own product and delivery for a three-engineer team building an AI audit platform for security audit firms.}
+        \resumeItem{The platform reviews security documentation against ISO 27001, NIST CSF, SOC 2, GDPR and DORA and shows auditors where evidence is missing or non-compliant, with every finding linked to the source document.}
         \resumeItem{\textcolor{red}{[TODO: frontend — React/TypeScript UI work, Vite/Tailwind, document and Excel evidence views; prove with PR references before shipping]}}
         \resumeItem{\textcolor{red}{[TODO: AWS Bedrock — model invocation / prompt engineering / gateway integration; inference profiles and EU-hosted gateway]}}
-        \resumeItem{Cost-optimized and implemented durable workflows on several LLM systems while holding quality on the evaluation corpus.}
-        \resumeItem{Sped up application responsiveness from 1s to 250ms via persistence optimization.}
-        \resumeItem{Own AWS deployment and CI/CD}
+        \resumeItem{Managed deployment on AWS.}
     \resumeItemListEnd
 
   \resumeProjectHeading
     {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- October 2026}
   \resumeItemListStart
   \resumeItem{Built and deployed Amazon advertising optimization systems that generated \$90K in sales at high advertising efficiency in five months.}
-  \resumeItem{Developed a product launch system combining market analysis, compliance evaluation, and financial modelling to assisting multiple sellers with commercially viable products to launch.}
-  \resumeItem{Designed cost-efficient analytics pipelines processing hundreds of gigabytes of
-  ClickHouse and PostgreSQL data.}
-  \resumeItem{Owned AI features end to end, from requirements and data pipelines through experimentation, evaluation,
-  deployment and monitoring on AWS, and iteration.}
+  \resumeItem{Developed a product launch system combining market analysis, compliance evaluation, and financial modelling to identify and assist in execution of commercially viable products to launch.}
+  \resumeItem{Deployed analytics systems helping business owners identify profit opportunities and reduce waste across advertising, pricing, and inventory.}
+  \resumeItem{Owned AI features end to end, from requirements and data pipelines through offline experimentation, evaluation,
+  deployment and monitoring.}
   \resumeItemListEnd
 
   \resumeProjectHeading
     {AI Engineer $|$ \textit{Run Audit}}{January 2026 -- April 2026}
   \resumeItemListStart
-  \resumeItem{Built a LLM pipeline and a tool for assisting security auditors speed up document and policy review in organizations, enabling higher auditor efficiency.}
-  \resumeItem{Brought PDF, Excel and Markdown evidence into one reviewable format, with every finding cited back to its source.}
+  \resumeItem{Built an LLM system that reviews security policies and documents against ISO 27001 and NIST CSF, helping auditors complete reviews about three times faster.}
   \resumeItem{Built the evaluation dataset and quality checks used to measure how accurately the system finds compliance gaps, so model changes could be compared objectively.}
-  \resumeItem{Redesigned the application bringing appeal to users and potential investors (see https://app.runaudit.ai).}
+  \resumeItem{Brought PDF, Excel and Markdown evidence into one reviewable format, with every finding cited back to its source.}
   \resumeItemListEnd
 
   \resumeProjectHeading
     {Software Engineer Intern $|$ \textit{Pantheon Tech}}{November 2022 -- February 2023}
   \resumeItemListStart
     \resumeItem{Co-developed a distributed platform for monitoring and managing on-premises data-centre infrastructure.}
-    \resumeItem{Built a high-throughput Java and PostgreSQL pipeline in a microservice architecture,
-    improving server reliability and operational visibility.}
+    \resumeItem{Built a high-throughput Java and PostgreSQL pipeline within a microservice architecture
+    to improve server reliability and operational visibility.}
   \resumeItemListEnd
 
 \resumeSubHeadingListEnd
