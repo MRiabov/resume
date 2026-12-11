@@ -1,37 +1,6 @@
-% =====================================================================
-% Citco — Full Stack Developer (Middle Office Solutions IT)
-% Assembled, not written: every sentence below is copied verbatim from an
-% existing CV variant, except the two red [TODO] placeholders, which mark
-% evidence that exists in the RunAudit PR history but has no CV sentence yet.
-%
-% Bases used: ai-llm-focused, ml-focused, forward-deployed,
-% forward-deployed-llm, muck-rack, Deciphex.
-%
-% Provenance:
-%   Preamble, AWS bullet, dates ..................... forward-deployed
-%   Current-role audit-platform bullets ............. Deciphex
-%   Summary sentences 1-2 .......................... ai-llm-focused
-%   Summary sentence 3 ............................. muck-rack
-%   Summary sentence 4 ............................. ai-llm-focused
-%   Nyle bullets ................................... forward-deployed
-%   RunAudit Jan-Apr bullets ....................... Deciphex
-%   Skills lines ................................... forward-deployed,
-%     ai-llm-focused, ml-focused, Deciphex
-%
-% Basis for the two placeholders (do not ship red text):
-%   Frontend: runaudit #62 (Tailwind v4), #156 (Vite 8 chunking), #205
-%     (port reviewed frontend into production app), #93 (tool map in
-%     frontend and backend); RunAudit_Frontend #52 (typecheck gate),
-%     #55 (Clerk auth boundary), #71 (Excel upload UI and anchors).
-%   Bedrock: runaudit #245 (route staging Bedrock through global inference
-%     profiles), #271 (EU-hosted LLM gateway).
-%
-% Check before sending: AI_Engineer/resume.tex still says Nyle is ongoing
-% and lists no Oct 2026 RunAudit role. This file follows forward-deployed
-% (Nyle Apr-Oct 2026, RunAudit Oct 2026-ongoing) and the generated
-% inventory. Pick one and keep every file consistent.
-% =====================================================================
 \documentclass[letterpaper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
 
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
@@ -64,7 +33,7 @@
 \setlength{\tabcolsep}{0in}
 
 \titleformat{\section}
-  {\vspace{-5pt}\scshape\raggedright\large}
+  {\vspace{-5pt}\bfseries\raggedright\large}
   {}{0em}{}[\color{black}\titlerule\vspace{-6pt}]
 
 \ifdefined\pdfgentounicode
@@ -80,14 +49,26 @@
 }
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt,label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.15em,itemsep=0pt,topsep=3pt]}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.1em,itemsep=0pt,topsep=3pt,label={\textbullet}]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand{\portfolioImage}[2]{%
+  \begingroup
+  \setlength{\fboxsep}{0pt}%
+  \setlength{\fboxrule}{0.35pt}%
+  \fcolorbox{black!22}{white}{\includegraphics[width=#1]{#2}}%
+  \endgroup
+}
+\newcommand{\portfolioCaption}[1]{%
+  \par\raggedright
+  {\fontsize{8.3}{10.2}\selectfont\color{black!82}#1\par}%
+}
 
 \begin{document}
 
 \begin{center}
-  {\Huge\scshape\textbf{Max Riabov}}\\[-1pt]
-  {\large\textbf{Full Stack Developer}}\\[3pt]
+  {\Huge\textbf{Max Riabov}}\\[-1pt]
+  {\large\textbf{AI Engineer}}\\[3pt]
   \small
   Dublin, Ireland $|$
   +353 89 948 5670 $|$
@@ -101,52 +82,42 @@
 {\small
 AI Engineer with 1+ years of experience building production LLM agents, optimization systems
 and data-intensive applications. At Nyle AI, built advertising optimization systems that
-generated \$90K in sales at high advertising efficiency in five months. At Run Audit, built a
-number of AI and frontend tools for auditors to optimize audit work. Experienced in Python,
-LLM evaluation and orchestration, machine learning, and big-data analysis.}
+generated \$90K in sales at high advertising efficiency in five months. At Run Audit, built a number of strategic features that made security \& compliance
+audits faster. Experienced in Python, LLM evaluation and orchestration, machine learning, and big-data analysis.}
 
 \section{Skills}
 \begin{itemize}[leftmargin=0pt,label={}]
   \small\item{
-    \textbf{Languages:} Python, TypeScript (React), SQL, Java \\
-    \textbf{Backend:} FastAPI, REST APIs, microservices, typed APIs, Pydantic, durable workflow orchestration (similar to Apache Airflow), event-driven workflows, observability, testing, CI/CD \\
-    \textbf{Frontend:} TypeScript, React, Vite, Tailwind CSS \\
-    \textbf{Data:} PostgreSQL, ClickHouse (similar to Snowflake DB), Pandas/Polars, data analytics at scale \\
-    \textbf{Cloud \& DevOps:} AWS (Bedrock), Docker, Kubernetes, Serverless compute \\
-    \textbf{AI/ML:} LLM agents (context engineering, evaluation, efficiency), document retrieval, OCR and grounded RAG, LangChain, LangGraph, tool calling, model evaluation, prompt optimization, data extraction and analysis using LLM, classical ML \\
-    \textbf{Coding agents:} Strong but thoughtful use of coding agents
+    \textbf{Languages:} Python, TypeScript (React), SQL, Java  \\
+    \textbf{AI/ML:} LLM agents (context engineering, evaluation, efficiency), document retrieval, OCR and grounded RAG, LangChain, LangGraph, data extraction and analysis using LLM, classical ML \\
+    \textbf{Evaluation \& Observability:} offline evaluation datasets, production monitoring (Langfuse), cost and latency optimization \\
+    \textbf{Data \& Infrastructure:} PostgreSQL, ClickHouse (similar to Snowflake DB), FastAPI, durable workflow orchestration (similar to Apache Airflow), event-driven workflows, microservices, CI/CD \\
+    \textbf{Cloud \& DevOps:} AWS, Docker, Kubernetes, Serverless. \\
+    \textbf{Coding agents:} Strong but thoughtful use of coding agents.
   }
 \end{itemize}\vspace{-8pt}
 
 \section{Experience}
 \resumeSubHeadingListStart
 
-    \resumeProjectHeading
-        {AI Engineer \& Product Designer $|$ \textit{Run Audit}}{October 2026 -- Ongoing}
-    \resumeItemListStart
-        \resumeItem{Own product and delivery for a three-engineer team building an AI audit platform for security audit firms.}
-        \resumeItem{The platform reviews security documentation against ISO 27001, NIST CSF, SOC 2, GDPR and DORA and shows auditors where evidence is missing or non-compliant, with every finding linked to the source document.}
-        \resumeItem{\textcolor{red}{[TODO: frontend — React/TypeScript UI work, Vite/Tailwind, document and Excel evidence views; prove with PR references before shipping]}}
-        \resumeItem{\textcolor{red}{[TODO: AWS Bedrock — model invocation / prompt engineering / gateway integration; inference profiles and EU-hosted gateway]}}
-        \resumeItem{Managed deployment on AWS.}
-    \resumeItemListEnd
-
-  \resumeProjectHeading
-    {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- October 2026}
-  \resumeItemListStart
+\resumeProjectHeading
+  {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- Ongoing}
+\resumeItemListStart
   \resumeItem{Built and deployed Amazon advertising optimization systems that generated \$90K in sales at high advertising efficiency in five months.}
-  \resumeItem{Developed a product launch system combining market analysis, compliance evaluation, and financial modelling to identify and assist in execution of commercially viable products to launch.}
   \resumeItem{Deployed analytics systems helping business owners identify profit opportunities and reduce waste across advertising, pricing, and inventory.}
-  \resumeItem{Owned AI features end to end, from requirements and data pipelines through offline experimentation, evaluation,
+  \resumeItem{Developed a market analysis system assisting in discovery and execution of commercially viable products to launch.}
+  \resumeItem{Assisted other ML engineers to optimize pipelines for cost effectiveness and reliability.}
+  \resumeItem{Owned strategically important AI (LLM and ML) features end to end, from requirements and data pipelines through offline experimentation, evaluation,
   deployment and monitoring.}
-  \resumeItemListEnd
+\resumeItemListEnd
 
   \resumeProjectHeading
-    {AI Engineer $|$ \textit{Run Audit}}{January 2026 -- April 2026}
+    {AI Engineer \& Product designer $|$ \textit{Run Audit}}{January 2026 -- April 2026}
   \resumeItemListStart
-  \resumeItem{Built an LLM system that reviews security policies and documents against ISO 27001 and NIST CSF, helping auditors complete reviews about three times faster.}
-  \resumeItem{Built the evaluation dataset and quality checks used to measure how accurately the system finds compliance gaps, so model changes could be compared objectively.}
-  \resumeItem{Brought PDF, Excel and Markdown evidence into one reviewable format, with every finding cited back to its source.}
+    \resumeItem{Built a tool for assisting security auditors speed up document and policy review in organizations, enabling higher auditor efficiency.}
+    \resumeItem{Defined product design across numerous features; translating non-technical co-founders' requirements into designs and shipped product; overseen a team that delivered them.}
+    \resumeItem{Managed deployment on AWS.}
+    \resumeItem{Redesigned the application bringing appeal to users and potential investors (see https://demo.runaudit.ai).}
   \resumeItemListEnd
 
   \resumeProjectHeading
@@ -164,7 +135,7 @@ LLM evaluation and orchestration, machine learning, and big-data analysis.}
   \resumeProjectHeading
     {National College of Ireland $|$ \textit{M.Sc. Artificial Intelligence (2:1 predicted)}}
     {January 2026 -- February 2027}
-  \resumeItem{\textbf{Relevant modules:} Machine Learning, Engineering and Evaluating AI, Intelligent Agents and Process Automation.}
+  \resumeItem{\textbf{Relevant modules:} Engineering and Evaluating AI, Intelligent Agents and Process Automation.}
   \resumeProjectHeading
     {Matej Bel University $|$ \textit{B.Sc. Economics \& Statistics} $|$ Banska Bystrica, Slovakia}
     {September 2021 -- May 2024}
