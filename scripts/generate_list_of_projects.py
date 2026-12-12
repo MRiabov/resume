@@ -54,13 +54,13 @@ COMPANIES: tuple[Company, ...] = (
         name="RunAudit",
         role="AI Engineer (Jan-Apr 2026) and Tech & Product Lead (Oct 2026 - ongoing)",
         repos=(
-            "abartasec/runaudit",
-            "abartasec/runaudit-backend",
-            "abartasec/RunAudit_Frontend",
-            "abartasec/data-handler",
-            "abartasec/gap-analysis-engine",
-            "abartasec/runaudit-preload",
-            "abartasec/runaudit-infrastructure",
+            "RunAudit/runaudit",
+            "RunAudit/runaudit-backend",
+            "RunAudit/RunAudit_Frontend",
+            "RunAudit/data-handler",
+            "RunAudit/gap-analysis-engine",
+            "RunAudit/runaudit-preload",
+            "RunAudit/runaudit-infrastructure",
             "MRiabov/runaudit-specs",
             "MRiabov/runaudit-devtools",
         ),
@@ -257,7 +257,7 @@ def main() -> int:
                 f"{output} exists but is missing the generated markers. "
                 f"Add {BEGIN_MARKER} and {END_MARKER} around the generated section."
             )
-        text = text[:start] + generated + text[end + len(END_MARKER) :]
+        text = text[:start] + generated.rstrip("\n") + text[end + len(END_MARKER) :]
     else:
         text = TEMPLATE.replace(
             f"{BEGIN_MARKER}\n{END_MARKER}",
