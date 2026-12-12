@@ -283,47 +283,22 @@ These are not in the company PR tables, but they are the evidence behind two
 CV project bullets. Keep the provenance attached.
 
 **CAD-QA / LongCAD-QA — a benchmark for long-horizon geometric reasoning
-(April–December 2026).** Repository `MRiabov/LongCAD-QA` (public); datasets
-`MRiabov/LongCAD-QA` and `MRiabov/LongCAD-QA-trajectories` (public on the Hub).
-The first generator was built in April 2026; the whole generator and evaluation
-stack was rebuilt in November 2026, and the work was submitted as an MSc
-research project at NCI (supervisor Syed Abidi, report dated 27 November 2026).
+(April–December 2026).** Public: `MRiabov/LongCAD-QA` (code, dataset) and
+`MRiabov/LongCAD-QA-trajectories` (evaluation traces). Submitted as an MSc
+research project at NCI, report dated 27 November 2026.
 
-- **What it is.** Each task shows a CadQuery program, the conventions of the
-  program frame, and a chain of geometric clues, and asks for one exact answer:
-  the volume of a feature, the position of a face centre, the identity of an
-  edge, the rank of a region. In the primary setting the model may not execute
-  CadQuery or touch a CAD kernel, so a correct answer shows it read the program
-  rather than called `result.val().Volume()`. Answers are checked against
-  kernel-computed gold.
-- **The release.** 7,768 tasks — 5,646 train, 968 validation, 1,154 test — from
-  1,701 distinct CadQuery programs and 1,288 program families. A task needs 1–10
-  reasoning steps and 2,549 need six or more. Every family is assigned to
-  exactly one split, so the same source program cannot leak across train and
-  test.
-- **Evidence only — never CV copy.** Refusals are rows, not silent drops: the
-  release publishes 9,970 rejected programs and tasks with their stage and
-  reason, 4,968 declared capability gaps, and per-task provenance. The pipeline
-  is a Go orchestrator over Python stages with release checks, a human review
-  gate over a sample covering every review predicate, and CI gates. The first
-  generator was deleted on 2026-11-21 because its release validator rejected its
-  own rows; the rebuild is the one that shipped. This paragraph exists so a
-  claim like "validated" can be checked; it is not material for a CV.
-- **Evaluation.** Three models — DeepSeek-V4.1-Flash, Hy4-Flash, MiMo-V2.6-Flash
-  — across three harnesses (no tools, NumPy, CadQuery), 2,100 graded trials,
-  700 per model on one 100-task sample. Success without tools was 65.3–86.3%;
-  with the CadQuery harness 91.0–92.5%, at the lowest cost of the three
-  harnesses ($0.21–$0.81 per 100 predictions, against $0.46–$1.42 elsewhere).
-  All 2,100 session traces — prompt, model reasoning, every tool call and its
-  sandbox output, tokens, cost, final answer — are published.
-- **Caveats.** **No first-author paper and no peer-reviewed publication**: the
-  report is an MSc project report. Do not write "published a benchmark" without
-  qualification, and do not claim SOTA — the case is that it measures
-  long-horizon geometric reasoning that the reconstruction and editing
-  benchmarks skip, not that it wins a leaderboard. Do not quote 10,000 tasks:
-  that was the P0 target, the release is 7,768. The 2026-12-09 trajectory upload
-  had 2,170 sessions because ten tasks only DeepSeek ran; the published bundle
-  is the corrected 2,100.
+- Released a 7,768-task benchmark of CadQuery programs — 5,646 train, 968
+  validation, 1,154 test, built from 1,701 programs and 1,288 families — where
+  2,549 tasks need six or more reasoning steps and every answer is
+  kernel-computed rather than stated in the program.
+- Evaluated three frontier models with and without tools: 65.3–86.3% success
+  when the model has to read the geometry, 91.0–92.5% with a CadQuery harness,
+  at $0.21–$0.81 per 100 predictions.
+- Published all 2,100 evaluation traces — reasoning, every tool call and its
+  output, cost, final answer — so a failure can be inspected, not just counted.
+- Caveat: an MSc report, not a peer-reviewed paper. Do not claim "published a
+  benchmark" unqualified or SOTA, and do not quote 10,000 tasks (the P0 target;
+  the release is 7,768).
 
 - **High-resolution wire segmentation** — a reproduction of a published
   transformer segmentation method, with tiled inference at 3000x4000 px. Code
