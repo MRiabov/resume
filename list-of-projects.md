@@ -301,13 +301,14 @@ research project at NCI (supervisor Syed Abidi, report dated 27 November 2026).
   reasoning steps and 2,549 need six or more. Every family is assigned to
   exactly one split, so the same source program cannot leak across train and
   test.
-- **Why the numbers are checkable.** Refusals are rows, not silent drops: the
+- **Evidence only — never CV copy.** Refusals are rows, not silent drops: the
   release publishes 9,970 rejected programs and tasks with their stage and
   reason, 4,968 declared capability gaps, and per-task provenance. The pipeline
   is a Go orchestrator over Python stages with release checks, a human review
   gate over a sample covering every review predicate, and CI gates. The first
   generator was deleted on 2026-11-21 because its release validator rejected its
-  own rows; the rebuild is the one that shipped.
+  own rows; the rebuild is the one that shipped. This paragraph exists so a
+  claim like "validated" can be checked; it is not material for a CV.
 - **Evaluation.** Three models — DeepSeek-V4.1-Flash, Hy4-Flash, MiMo-V2.6-Flash
   — across three harnesses (no tools, NumPy, CadQuery), 2,100 graded trials,
   700 per model on one 100-task sample. Success without tools was 65.3–86.3%;
