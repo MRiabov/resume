@@ -282,12 +282,48 @@ choice of customer segment — is the constraint on freelance income.
 These are not in the company PR tables, but they are the evidence behind two
 CV project bullets. Keep the provenance attached.
 
-- **CAD-QA** — a domain-specific dataset for evaluating language models on CAD
-  and spatial reasoning. The dataset was released publicly; there is **no
-  first-author paper and no peer-reviewed publication**, and it is **not
-  current SOTA**. The defensible contribution is dataset construction,
-  validation, documentation and the evaluation pipeline. Do not write
-  "published a benchmark" without qualification.
+**CAD-QA / LongCAD-QA — a benchmark for long-horizon geometric reasoning
+(April–December 2026).** Repository `MRiabov/LongCAD-QA` (public); datasets
+`MRiabov/LongCAD-QA` and `MRiabov/LongCAD-QA-trajectories` (public on the Hub).
+The first generator was built in April 2026; the whole generator and evaluation
+stack was rebuilt in November 2026, and the work was submitted as an MSc
+research project at NCI (supervisor Syed Abidi, report dated 27 November 2026).
+
+- **What it is.** Each task shows a CadQuery program, the conventions of the
+  program frame, and a chain of geometric clues, and asks for one exact answer:
+  the volume of a feature, the position of a face centre, the identity of an
+  edge, the rank of a region. In the primary setting the model may not execute
+  CadQuery or touch a CAD kernel, so a correct answer shows it read the program
+  rather than called `result.val().Volume()`. Answers are checked against
+  kernel-computed gold.
+- **The release.** 7,768 tasks — 5,646 train, 968 validation, 1,154 test — from
+  1,701 distinct CadQuery programs and 1,288 program families. A task needs 1–10
+  reasoning steps and 2,549 need six or more. Every family is assigned to
+  exactly one split, so the same source program cannot leak across train and
+  test.
+- **Why the numbers are checkable.** Refusals are rows, not silent drops: the
+  release publishes 9,970 rejected programs and tasks with their stage and
+  reason, 4,968 declared capability gaps, and per-task provenance. The pipeline
+  is a Go orchestrator over Python stages with release checks, a human review
+  gate over a sample covering every review predicate, and CI gates. The first
+  generator was deleted on 2026-11-21 because its release validator rejected its
+  own rows; the rebuild is the one that shipped.
+- **Evaluation.** Three models — DeepSeek-V4.1-Flash, Hy4-Flash, MiMo-V2.6-Flash
+  — across three harnesses (no tools, NumPy, CadQuery), 2,100 graded trials,
+  700 per model on one 100-task sample. Success without tools was 65.3–86.3%;
+  with the CadQuery harness 91.0–92.5%, at the lowest cost of the three
+  harnesses ($0.21–$0.81 per 100 predictions, against $0.46–$1.42 elsewhere).
+  All 2,100 session traces — prompt, model reasoning, every tool call and its
+  sandbox output, tokens, cost, final answer — are published.
+- **Caveats.** **No first-author paper and no peer-reviewed publication**: the
+  report is an MSc project report. Do not write "published a benchmark" without
+  qualification, and do not claim SOTA — the case is that it measures
+  long-horizon geometric reasoning that the reconstruction and editing
+  benchmarks skip, not that it wins a leaderboard. Do not quote 10,000 tasks:
+  that was the P0 target, the release is 7,768. The 2026-12-09 trajectory upload
+  had 2,170 sessions because ten tasks only DeepSeek ran; the published bundle
+  is the corrected 2,100.
+
 - **High-resolution wire segmentation** — a reproduction of a published
   transformer segmentation method, with tiled inference at 3000x4000 px. Code
   and weights were released. The speed and memory figures belong to the paper,
@@ -307,6 +343,7 @@ confidence label with the number; do not upgrade a ballpark into a measurement.
 | RunAudit — document review | Auditors complete ISO 27001 / NIST CSF workflows ~3x faster | Stated in the CV; confirm |
 | RunAudit — evidence and workpapers | Auditors review source-anchored evidence and sign off workpapers | Product capability; no external metric |
 | Client — clinical-trial licensing POC | Nine instruments: 619/619 evidence quotes verified against source, licence holder 13/13 against a hand-curated baseline, 0 false positives, $1.256 model and search spend | Measured by Maksym's own harness, November 2026; the baseline is hand-curated, not ground truth; 30 of 98 corpus statements were never read |
+| Personal — LongCAD-QA | 7,768-task benchmark; three frontier models scored 65.3–86.3% without tools and 91.0–92.5% with a CadQuery harness; 2,100 evaluation traces published | Measured on the released dataset, November–December 2026, on one 100-task sample; MSc project report, not a peer-reviewed result |
 | Personal — wire segmentation | Reproduced a published transformer segmentation method and released code and weights | Reproduction; the speed and memory figures belong to the paper, not an independent result |
 
 CV-ready phrasing for the missing-targets result:
@@ -320,7 +357,7 @@ CV-ready phrasing for the missing-targets result:
 | Claim used in the CV | Where the evidence is |
 |---|---|
 | Curated evaluation dataset and harness | `runaudit-backend` #42, `runaudit-devtools` #5/#8, `runaudit` #128/#133/#163 |
-| Released dataset and evaluation pipeline | personal CAD-QA (dataset release; no first-author paper, not current SOTA) |
+| Released dataset and evaluation pipeline | `MRiabov/LongCAD-QA` (7,768 tasks) and `MRiabov/LongCAD-QA-trajectories` (2,100 traces); MSc project report, no peer-reviewed paper |
 | Model evaluation, failure analysis, backtests | Nyle #420, #456, #507, #660; RunAudit `gap-analysis-engine` #17 |
 | Missing-target recommendations produced real sales | Nyle #283, #420, #578, #626, #660, #692; `~$90K sales at high advertising efficiency` is colleague-reported (ballpark) |
 | Reproducible big-data analytics | Nyle #248, #462, #785–#787, #921 |
@@ -428,8 +465,8 @@ any single euro figure as an estimate.
 - **Company repos are private.** Links only resolve for accounts with access.
 - **Client work and personal projects have their own sections above.** The
   clinical-trial POC is paid client work with a commercial price and its own
-  claim boundaries — read those before quoting it. CAD-QA and
-  `wire-seg-hr-impl` are summarised with their provenance. `RepairsComponents-v0`,
+  claim boundaries — read those before quoting it. LongCAD-QA (formerly
+  CAD-QA) and `wire-seg-hr-impl` are summarised with their provenance. `RepairsComponents-v0`,
   HereCRM, and CodeContext are not listed; add them only if an application
   needs them.
 - Regenerate before relying on the totals; the file is a snapshot, not a live
