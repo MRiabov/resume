@@ -450,23 +450,23 @@ any single euro figure as an estimate.
 
 <!-- BEGIN GENERATED: PR INVENTORY -->
 
-_Generated 2026-11-08 12:46 UTC from GitHub PRs authored by `MRiabov`. Regenerate with `python3 scripts/generate_list_of_projects.py`._
+_Generated 2026-12-12 16:31 UTC from GitHub PRs authored by `MRiabov`. Regenerate with `python3 scripts/generate_list_of_projects.py`._
 
 ## PR totals
 
-- **Nyle AI** — 498 PRs across 2 repos (386 merged, 37 open, 75 closed); activity 2026-05-01 → 2026-10-03. AI/ML Engineer, April 2026 - October 2026.
-- **RunAudit** — 342 PRs across 9 repos (292 merged, 28 open, 22 closed); activity 2026-04-13 → 2026-11-08. AI Engineer (Jan-Apr 2026) and Tech & Product Lead (Oct 2026 - ongoing).
+- **Nyle AI** — 501 PRs across 2 repos (388 merged, 38 open, 75 closed); activity 2026-05-01 → 2026-11-27. AI/ML Engineer, April 2026 - October 2026.
+- **RunAudit** — 393 PRs across 9 repos (342 merged, 28 open, 23 closed); activity 2026-04-13 → 2026-12-02. AI Engineer (Jan-Apr 2026) and Tech & Product Lead (Oct 2026 - ongoing).
 
-**Total: 840 PRs, 678 merged.** Only PRs are counted; direct pushes and commits without a PR are not listed.
+**Total: 894 PRs, 730 merged.** Only PRs are counted; direct pushes and commits without a PR are not listed.
 
 ## PR index
 
 ### Nyle AI
 
-498 PRs. Repositories are listed in the order they are configured in the generator.
+501 PRs. Repositories are listed in the order they are configured in the generator.
 
 <details>
-<summary><b>Nyle-ai/math.nyle.ai</b> — 486 PRs (384 merged, 37 open, 65 closed), 2026-05-01 → 2026-10-03</summary>
+<summary><b>Nyle-ai/math.nyle.ai</b> — 489 PRs (386 merged, 38 open, 65 closed), 2026-05-01 → 2026-11-27</summary>
 
 | PR | Created | State | Title |
 |---:|---|---|---|
@@ -956,6 +956,9 @@ _Generated 2026-11-08 12:46 UTC from GitHub PRs authored by `MRiabov`. Regenerat
 | [#1059](https://github.com/Nyle-ai/math.nyle.ai/pull/1059) | 2026-09-29 | merged | feat(product-launch): serve PD parent / PVD child families in the products list |
 | [#1060](https://github.com/Nyle-ai/math.nyle.ai/pull/1060) | 2026-09-29 | merged | release: staging → master (product-launch serving path #1059) |
 | [#1073](https://github.com/Nyle-ai/math.nyle.ai/pull/1073) | 2026-10-03 | open | chore(dev): make the forecasting (ds) stack opt-in locally |
+| [#1758](https://github.com/Nyle-ai/math.nyle.ai/pull/1758) | 2026-11-23 | merged | fix(products): read launch review bases from the unified grain |
+| [#1810](https://github.com/Nyle-ai/math.nyle.ai/pull/1810) | 2026-11-27 | merged | Product Launch: redo docs and manual workbook |
+| [#1812](https://github.com/Nyle-ai/math.nyle.ai/pull/1812) | 2026-11-27 | open | Product Launch: production transfer |
 
 </details>
 
@@ -983,187 +986,238 @@ _Generated 2026-11-08 12:46 UTC from GitHub PRs authored by `MRiabov`. Regenerat
 
 ### RunAudit
 
-342 PRs. Repositories are listed in the order they are configured in the generator.
+393 PRs. Repositories are listed in the order they are configured in the generator.
 
 <details>
-<summary><b>abartasec/runaudit</b> — 174 PRs (167 merged, 4 open, 3 closed), 2026-09-17 → 2026-11-08</summary>
+<summary><b>abartasec/runaudit</b> — 225 PRs (217 merged, 4 open, 4 closed), 2026-09-17 → 2026-12-02</summary>
 
 | PR | Created | State | Title |
 |---:|---|---|---|
-| [#50](https://github.com/abartasec/runaudit/pull/50) | 2026-09-17 | merged | Add generated ISACA glossary reference corpus |
-| [#51](https://github.com/abartasec/runaudit/pull/51) | 2026-09-17 | merged | ci: path-gate docker-build and OWASP so docs-only PRs skip them |
-| [#52](https://github.com/abartasec/runaudit/pull/52) | 2026-09-17 | merged | Phase 1: glossary from the IIA and ISACA corpora; founder pack out of docs/ |
-| [#62](https://github.com/abartasec/runaudit/pull/62) | 2026-10-06 | merged | Migrate apps/frontend to Tailwind CSS v4 |
-| [#64](https://github.com/abartasec/runaudit/pull/64) | 2026-10-06 | merged | Fieldwork hub demo: header nav, formatting, and terminology |
-| [#65](https://github.com/abartasec/runaudit/pull/65) | 2026-10-07 | merged | Tidy docs into the Placis model: feature-nested docs + code, glossary renames, docs gates |
-| [#66](https://github.com/abartasec/runaudit/pull/66) | 2026-10-07 | merged | Audit navigation redesign: cloud review page and fieldwork nav |
-| [#67](https://github.com/abartasec/runaudit/pull/67) | 2026-10-07 | merged | Fix docs links broken by the feature-tree restructure |
-| [#68](https://github.com/abartasec/runaudit/pull/68) | 2026-10-07 | merged | Deploy the demo shell to S3 + CloudFront on push |
-| [#69](https://github.com/abartasec/runaudit/pull/69) | 2026-10-10 | closed | Add a project-scoped Linear MCP config |
-| [#70](https://github.com/abartasec/runaudit/pull/70) | 2026-10-11 | merged | Add a develop to staging pipeline (single-host staging on staging.runaudit.dev) |
-| [#71](https://github.com/abartasec/runaudit/pull/71) | 2026-10-11 | merged | Make Python lint/format blocking; clear the ruff autofix backlog |
-| [#72](https://github.com/abartasec/runaudit/pull/72) | 2026-10-11 | merged | Persist timestamps as timezone-aware UTC (timestamptz) |
-| [#73](https://github.com/abartasec/runaudit/pull/73) | 2026-10-11 | merged | Publish the demo from develop instead of main |
-| [#74](https://github.com/abartasec/runaudit/pull/74) | 2026-10-12 | merged | Add storage-shape rules to persistence conventions |
-| [#75](https://github.com/abartasec/runaudit/pull/75) | 2026-10-12 | merged | Fix demo workbench width jump and status badge position |
-| [#76](https://github.com/abartasec/runaudit/pull/76) | 2026-10-12 | merged | Keep the demo deploy in sync by owning the OIDC role from develop |
-| [#77](https://github.com/abartasec/runaudit/pull/77) | 2026-10-12 | merged | Fix StagingStack ingress rule description rejected by EC2 |
-| [#78](https://github.com/abartasec/runaudit/pull/78) | 2026-10-12 | merged | Fix staging: MinIO AIStor object store and the api image entrypoint |
-| [#79](https://github.com/abartasec/runaudit/pull/79) | 2026-10-12 | merged | Retire document editing (the mislabelled remediation feature) |
-| [#80](https://github.com/abartasec/runaudit/pull/80) | 2026-10-14 | merged | Scope CI and CD to the images and stacks a change affects |
-| [#81](https://github.com/abartasec/runaudit/pull/81) | 2026-10-14 | merged | Require the full feature-init doc set in the docs gate |
-| [#82](https://github.com/abartasec/runaudit/pull/82) | 2026-10-14 | merged | Record the feature delivery sequence in the development principles |
-| [#83](https://github.com/abartasec/runaudit/pull/83) | 2026-10-14 | merged | Treat feature containers as README-only in the docs gate |
-| [#84](https://github.com/abartasec/runaudit/pull/84) | 2026-10-14 | merged | Audit navigation: read contract, objective feature, single-screen creation |
-| [#85](https://github.com/abartasec/runaudit/pull/85) | 2026-10-14 | merged | Give the audit objective its ADR (drop the ratchet key) |
-| [#86](https://github.com/abartasec/runaudit/pull/86) | 2026-10-14 | merged | Give audit navigation its ADR and file-trees |
-| [#87](https://github.com/abartasec/runaudit/pull/87) | 2026-10-14 | merged | Unify the demo's typography onto one closed text scale |
-| [#88](https://github.com/abartasec/runaudit/pull/88) | 2026-10-14 | merged | Base deploy change detection on the pushed branch, not the default branch |
-| [#89](https://github.com/abartasec/runaudit/pull/89) | 2026-10-14 | merged | Model auditee contacts on the audit and use them as evidence-request recipients |
-| [#90](https://github.com/abartasec/runaudit/pull/90) | 2026-10-14 | merged | Workbench observation model: docs and demo prototype (incomplete) |
-| [#91](https://github.com/abartasec/runaudit/pull/91) | 2026-10-14 | merged | Observations: the demo findings view becomes the read-only observations view |
-| [#93](https://github.com/abartasec/runaudit/pull/93) | 2026-10-15 | merged | Audit navigation: port the tool map into the frontend and backend |
-| [#94](https://github.com/abartasec/runaudit/pull/94) | 2026-10-15 | merged | Docs gates: a persistence-shape ratchet so no new payload or freeform dict debt lands |
-| [#95](https://github.com/abartasec/runaudit/pull/95) | 2026-10-15 | merged | Audit forms: Save and Save &amp; continue at the foot of every form |
-| [#96](https://github.com/abartasec/runaudit/pull/96) | 2026-10-15 | merged | Never say bare hub; say fieldwork hub |
-| [#98](https://github.com/abartasec/runaudit/pull/98) | 2026-10-15 | merged | Reset demo state on each build and gate the demo in CI |
-| [#99](https://github.com/abartasec/runaudit/pull/99) | 2026-10-15 | merged | Workbench: per-control run/re-run and field-level apply |
-| [#100](https://github.com/abartasec/runaudit/pull/100) | 2026-10-15 | merged | New audit: merge defaults into stale drafts on restore |
-| [#101](https://github.com/abartasec/runaudit/pull/101) | 2026-10-15 | merged | docs: turn on the pytest side of the testing contract |
-| [#102](https://github.com/abartasec/runaudit/pull/102) | 2026-10-15 | merged | docs+code: the preparer signs off a work paper; review is the reviewer's optional act |
-| [#103](https://github.com/abartasec/runaudit/pull/103) | 2026-10-16 | merged | tests: implement 57 missing route HappyPaths and shrink the test ratchet |
-| [#104](https://github.com/abartasec/runaudit/pull/104) | 2026-10-16 | merged | Remove embeddings, pgvector, and the legacy gap-analysis reader |
-| [#105](https://github.com/abartasec/runaudit/pull/105) | 2026-10-16 | merged | Fieldwork: manual work papers, the AI observation layer, the workbench, and observations |
-| [#106](https://github.com/abartasec/runaudit/pull/106) | 2026-10-16 | merged | Audit navigation: stop the guard flashing "locked" while the map refetches |
-| [#107](https://github.com/abartasec/runaudit/pull/107) | 2026-10-16 | merged | Fix CI worker package name after the rename |
-| [#108](https://github.com/abartasec/runaudit/pull/108) | 2026-10-16 | merged | Skip controls-only preload when the seed is already present |
-| [#109](https://github.com/abartasec/runaudit/pull/109) | 2026-10-16 | merged | Administration: the feature spec, technical audit, and the demo screens |
-| [#110](https://github.com/abartasec/runaudit/pull/110) | 2026-10-16 | merged | Preload applies the Alembic revisions on every run |
-| [#111](https://github.com/abartasec/runaudit/pull/111) | 2026-10-16 | merged | Clerk: verify session tokens through the vendor SDK |
-| [#112](https://github.com/abartasec/runaudit/pull/112) | 2026-10-16 | merged | Evidence: a testing stage per document (upload zones, classified supplies, moves) |
-| [#113](https://github.com/abartasec/runaudit/pull/113) | 2026-10-16 | merged | Administration: firm directory, audit access, and dashboard archive |
-| [#115](https://github.com/abartasec/runaudit/pull/115) | 2026-10-17 | merged | Follow-up: manual evidence-request workflow |
-| [#118](https://github.com/abartasec/runaudit/pull/118) | 2026-10-19 | merged | Release: develop -&gt; main (2026-10-19) |
-| [#119](https://github.com/abartasec/runaudit/pull/119) | 2026-10-19 | merged | Skip the staging smoke test until DNS resolves |
-| [#123](https://github.com/abartasec/runaudit/pull/123) | 2026-10-22 | merged | Name the icon-only controls and check them in CI |
-| [#124](https://github.com/abartasec/runaudit/pull/124) | 2026-10-23 | merged | Keep the people list stable and refresh the stale browser specs |
-| [#125](https://github.com/abartasec/runaudit/pull/125) | 2026-10-23 | merged | Add demo-first and typed-code rules to AGENTS.md |
-| [#126](https://github.com/abartasec/runaudit/pull/126) | 2026-10-23 | merged | Stop control-test polling when an audit has no active runs |
-| [#127](https://github.com/abartasec/runaudit/pull/127) | 2026-10-23 | merged | Migrate orchestration to Hatchet |
-| [#128](https://github.com/abartasec/runaudit/pull/128) | 2026-10-23 | merged | Restore the silver eval corpus generator |
-| [#129](https://github.com/abartasec/runaudit/pull/129) | 2026-10-23 | merged | Drop the CI aggregator job |
-| [#130](https://github.com/abartasec/runaudit/pull/130) | 2026-10-23 | merged | Collapse the Python test matrix into one job |
-| [#131](https://github.com/abartasec/runaudit/pull/131) | 2026-10-23 | merged | Keep the evidence-wait unit tests off Postgres |
-| [#132](https://github.com/abartasec/runaudit/pull/132) | 2026-10-23 | merged | Give the accessibility route walks separate budgets |
-| [#133](https://github.com/abartasec/runaudit/pull/133) | 2026-10-23 | merged | Restore the silver eval corpus generator |
-| [#134](https://github.com/abartasec/runaudit/pull/134) | 2026-10-23 | merged | Bound the backend CI package install and drop Tesseract |
-| [#135](https://github.com/abartasec/runaudit/pull/135) | 2026-10-23 | merged | Make the LibreOffice CI install best-effort |
-| [#136](https://github.com/abartasec/runaudit/pull/136) | 2026-10-23 | merged | Port evidence requests and consolidate the Evidence page |
-| [#137](https://github.com/abartasec/runaudit/pull/137) | 2026-10-23 | merged | Record CI speed and flakiness as an action point |
-| [#138](https://github.com/abartasec/runaudit/pull/138) | 2026-10-23 | merged | Skip the PDF export tests when LibreOffice is absent |
-| [#139](https://github.com/abartasec/runaudit/pull/139) | 2026-10-23 | merged | Cache CI packages and browsers, pin the runner image |
-| [#140](https://github.com/abartasec/runaudit/pull/140) | 2026-10-23 | merged | Fold static checks into change detection; trim demo E2E |
-| [#141](https://github.com/abartasec/runaudit/pull/141) | 2026-10-23 | merged | Cache the pinned actionlint binary |
-| [#142](https://github.com/abartasec/runaudit/pull/142) | 2026-10-23 | merged | Generate criteria for the seven restored ISO controls |
-| [#143](https://github.com/abartasec/runaudit/pull/143) | 2026-10-23 | merged | Cut the audit read path's per-query schema work |
-| [#144](https://github.com/abartasec/runaudit/pull/144) | 2026-10-23 | merged | Gate integration tests on the members they exercise |
-| [#145](https://github.com/abartasec/runaudit/pull/145) | 2026-10-23 | merged | Reuse the resolved audit access on navigation reads |
-| [#146](https://github.com/abartasec/runaudit/pull/146) | 2026-10-23 | merged | Move the Trivy scan off PRs to a weekly image scan |
-| [#147](https://github.com/abartasec/runaudit/pull/147) | 2026-10-23 | merged | Remove the manual-QA browser shards |
-| [#148](https://github.com/abartasec/runaudit/pull/148) | 2026-10-23 | merged | Retire the redundant Swagger UI service |
-| [#149](https://github.com/abartasec/runaudit/pull/149) | 2026-10-23 | merged | Tighten CI permissions, secrets, and shell |
-| [#150](https://github.com/abartasec/runaudit/pull/150) | 2026-10-23 | merged | Resolve the docker matrix from the plan; share the LibreOffice install |
-| [#151](https://github.com/abartasec/runaudit/pull/151) | 2026-10-23 | merged | Show two-stage coverage on the dashboard audit card |
-| [#152](https://github.com/abartasec/runaudit/pull/152) | 2026-10-23 | merged | Make env_up work from any worktree, with safe reload |
-| [#153](https://github.com/abartasec/runaudit/pull/153) | 2026-10-23 | merged | Upgrade runtimes and dependencies to current releases |
-| [#154](https://github.com/abartasec/runaudit/pull/154) | 2026-10-23 | merged | Replace mdformat with rumdl |
-| [#155](https://github.com/abartasec/runaudit/pull/155) | 2026-10-24 | merged | Fix env doctor sync check and stale venv error |
-| [#156](https://github.com/abartasec/runaudit/pull/156) | 2026-10-24 | merged | Fix frontend chunking regression under Vite 8 |
-| [#157](https://github.com/abartasec/runaudit/pull/157) | 2026-10-24 | merged | Rename the integration stack profile to integration-test |
-| [#158](https://github.com/abartasec/runaudit/pull/158) | 2026-10-24 | merged | Make worktree env_up resolve shared venv and node_modules safely |
-| [#159](https://github.com/abartasec/runaudit/pull/159) | 2026-10-24 | merged | Fix evidence refresh, PDF ingestion crash, and failed-run visibility |
-| [#160](https://github.com/abartasec/runaudit/pull/160) | 2026-10-24 | merged | Scope uv caches by sync set and seed develop/main |
-| [#161](https://github.com/abartasec/runaudit/pull/161) | 2026-10-24 | merged | Fix evidences, fieldwork, and reports: uploads, AI output, work-paper conclusions, sign-off, presentation |
-| [#162](https://github.com/abartasec/runaudit/pull/162) | 2026-10-24 | merged | Fall back to the develop node_modules when the checkout tree is incomplete |
-| [#163](https://github.com/abartasec/runaudit/pull/163) | 2026-10-24 | merged | Retire the fast/standard control-test choice and run every test on the whole corpus |
-| [#164](https://github.com/abartasec/runaudit/pull/164) | 2026-10-24 | merged | Audit details: land creation on the overview, not the objective |
-| [#165](https://github.com/abartasec/runaudit/pull/165) | 2026-10-24 | merged | Show and download the supplied file, not its Markdown reading copy |
-| [#166](https://github.com/abartasec/runaudit/pull/166) | 2026-10-24 | merged | Reload once when a stale chunk fails to load |
-| [#167](https://github.com/abartasec/runaudit/pull/167) | 2026-10-25 | closed | Reviewer functionality: production implementation |
-| [#168](https://github.com/abartasec/runaudit/pull/168) | 2026-10-25 | merged | Build images on PRs only when the image definition changes |
-| [#169](https://github.com/abartasec/runaudit/pull/169) | 2026-10-25 | merged | Follow-up: keep queue due and overdue marks inside their field |
-| [#192](https://github.com/abartasec/runaudit/pull/192) | 2026-10-26 | merged | Dependabot: open dependency PRs against develop, not main |
-| [#193](https://github.com/abartasec/runaudit/pull/193) | 2026-10-26 | merged | Frontend: Biome for formatting, import order, and lint |
-| [#194](https://github.com/abartasec/runaudit/pull/194) | 2026-10-26 | merged | Add startup checks for model provider credentials |
-| [#195](https://github.com/abartasec/runaudit/pull/195) | 2026-10-26 | merged | Skip the Biome reformat in git blame |
-| [#196](https://github.com/abartasec/runaudit/pull/196) | 2026-10-26 | merged | Demo: Biome for formatting and import order |
-| [#197](https://github.com/abartasec/runaudit/pull/197) | 2026-10-26 | merged | Evidences: keep run action in sync with evidence changes |
-| [#198](https://github.com/abartasec/runaudit/pull/198) | 2026-10-26 | merged | Remove redundant counters from the audit UI |
-| [#199](https://github.com/abartasec/runaudit/pull/199) | 2026-10-26 | merged | Pin the CDK CLI to a release that reads the current cloud assembly |
-| [#201](https://github.com/abartasec/runaudit/pull/201) | 2026-10-26 | merged | One tooltip style; explain the greyed-out follow-up Request evidence |
-| [#202](https://github.com/abartasec/runaudit/pull/202) | 2026-10-26 | merged | Follow-up: evidence requests need a complete definition; Request evidence dialog fixes |
-| [#203](https://github.com/abartasec/runaudit/pull/203) | 2026-10-26 | merged | Disabled controls: offer the fix in the one tooltip |
-| [#204](https://github.com/abartasec/runaudit/pull/204) | 2026-10-26 | merged | Disabled controls: explain review and workbench actions |
-| [#205](https://github.com/abartasec/runaudit/pull/205) | 2026-10-26 | merged | Follow-up: port the reviewed frontend into the production app |
-| [#206](https://github.com/abartasec/runaudit/pull/206) | 2026-10-26 | merged | Evidences and fieldwork debug round: run-state fixes and bounded agent loops |
-| [#207](https://github.com/abartasec/runaudit/pull/207) | 2026-10-26 | merged | Reviewer functionality: production implementation |
-| [#208](https://github.com/abartasec/runaudit/pull/208) | 2026-10-27 | merged | Release: develop -&gt; main (2026-10-27) |
-| [#223](https://github.com/abartasec/runaudit/pull/223) | 2026-10-27 | merged | CI: a merge to main deploys production without a reviewer gate |
-| [#226](https://github.com/abartasec/runaudit/pull/226) | 2026-10-27 | merged | CI: a merge to main deploys production without a reviewer gate |
-| [#227](https://github.com/abartasec/runaudit/pull/227) | 2026-10-27 | merged | Frontend: keep reviewer skeletons while reads are pending |
-| [#228](https://github.com/abartasec/runaudit/pull/228) | 2026-10-27 | merged | Preparers and Reviewers: profile pictures for everyone on the audit |
-| [#229](https://github.com/abartasec/runaudit/pull/229) | 2026-10-27 | merged | Reject env_up --reload from another checkout |
-| [#230](https://github.com/abartasec/runaudit/pull/230) | 2026-10-27 | merged | Demo: enforce accessible names in CI |
-| [#231](https://github.com/abartasec/runaudit/pull/231) | 2026-10-27 | merged | Let env_up --reload move the stack to another checkout |
-| [#232](https://github.com/abartasec/runaudit/pull/232) | 2026-10-28 | merged | RFI: group the control picker by framework and stop showing article ids |
-| [#233](https://github.com/abartasec/runaudit/pull/233) | 2026-10-28 | merged | Sync main into develop: restore the ancestry the 2026-10-27 squash broke |
-| [#234](https://github.com/abartasec/runaudit/pull/234) | 2026-10-28 | merged | Infrastructure: stop emitting the retired frontend log group (unbreaks every CDK deploy) |
-| [#235](https://github.com/abartasec/runaudit/pull/235) | 2026-10-28 | merged | Release: develop -&gt; main (2026-10-28) |
-| [#236](https://github.com/abartasec/runaudit/pull/236) | 2026-10-28 | merged | Serve the app, marketing, and portal on their own runaudit.ai hosts |
-| [#237](https://github.com/abartasec/runaudit/pull/237) | 2026-10-28 | merged | Fieldwork: count one work paper per control in the hub |
-| [#238](https://github.com/abartasec/runaudit/pull/238) | 2026-10-29 | merged | CI: remove Dependabot configuration |
-| [#239](https://github.com/abartasec/runaudit/pull/239) | 2026-10-29 | merged | Release: develop -&gt; main (2026-10-29) |
-| [#240](https://github.com/abartasec/runaudit/pull/240) | 2026-10-29 | merged | Merge main into develop after the 2026-10-28 release |
-| [#241](https://github.com/abartasec/runaudit/pull/241) | 2026-10-29 | merged | Browser notifications: send the audit-completion alert from a Hatchet task |
-| [#242](https://github.com/abartasec/runaudit/pull/242) | 2026-10-29 | merged | Treat concurrent organization provisioning as the existing row |
-| [#243](https://github.com/abartasec/runaudit/pull/243) | 2026-10-30 | merged | Docs: record the verified Resend records for runaudit.ai |
-| [#244](https://github.com/abartasec/runaudit/pull/244) | 2026-10-30 | merged | Write rows with one atomic upsert instead of delete-then-insert |
-| [#245](https://github.com/abartasec/runaudit/pull/245) | 2026-10-30 | merged | Route staging Bedrock through global inference profiles |
-| [#246](https://github.com/abartasec/runaudit/pull/246) | 2026-10-30 | merged | Docs: make production sign-up invite-only |
-| [#247](https://github.com/abartasec/runaudit/pull/247) | 2026-10-30 | merged | Avatars: keep Clerk's generated default out of the app |
-| [#248](https://github.com/abartasec/runaudit/pull/248) | 2026-10-30 | merged | Evidence request modal: fix long-name overflow and show per-field validation |
-| [#249](https://github.com/abartasec/runaudit/pull/249) | 2026-10-30 | merged | Evidence requests: look up the IS auditor and stop reporting failed emails as sent |
-| [#250](https://github.com/abartasec/runaudit/pull/250) | 2026-10-30 | merged | Control review: fix the running hatch's squares and broken stripes |
-| [#251](https://github.com/abartasec/runaudit/pull/251) | 2026-10-30 | merged | Copy: replace leaked control_test identifiers in user-facing text |
-| [#252](https://github.com/abartasec/runaudit/pull/252) | 2026-10-30 | merged | Demo: make the empty dashboard collaborative |
-| [#253](https://github.com/abartasec/runaudit/pull/253) | 2026-10-30 | merged | Docs: close finished action points in docs/todo |
-| [#254](https://github.com/abartasec/runaudit/pull/254) | 2026-10-30 | merged | Review: the footer's Next never opens a locked stage |
-| [#255](https://github.com/abartasec/runaudit/pull/255) | 2026-10-30 | merged | Header: show the user's name from 1280px outside fieldwork |
-| [#256](https://github.com/abartasec/runaudit/pull/256) | 2026-10-30 | merged | Infra: move the production database to db.t4g.medium |
-| [#257](https://github.com/abartasec/runaudit/pull/257) | 2026-10-30 | merged | Release: develop -&gt; main (2026-10-30) |
-| [#258](https://github.com/abartasec/runaudit/pull/258) | 2026-10-30 | merged | Merge main into develop after the 2026-10-29 release |
-| [#259](https://github.com/abartasec/runaudit/pull/259) | 2026-10-30 | merged | Grant the worker Textract access and let failed evidence be unlinked |
-| [#260](https://github.com/abartasec/runaudit/pull/260) | 2026-10-30 | merged | Preload: batch the seed, drop the per-row sleep, skip unchanged seeds |
-| [#261](https://github.com/abartasec/runaudit/pull/261) | 2026-10-30 | merged | Offer the reading copy on a cited scan, once a day |
-| [#262](https://github.com/abartasec/runaudit/pull/262) | 2026-10-30 | merged | Release: develop -&gt; main (2026-10-30) |
-| [#264](https://github.com/abartasec/runaudit/pull/264) | 2026-10-30 | merged | Merge main into develop after the 2026-10-30 release |
-| [#265](https://github.com/abartasec/runaudit/pull/265) | 2026-10-30 | merged | Merge main into develop after the 2026-10-30 release (merge commit) |
-| [#269](https://github.com/abartasec/runaudit/pull/269) | 2026-11-04 | open | Move the web apps to one pnpm workspace on Vite+ |
-| [#270](https://github.com/abartasec/runaudit/pull/270) | 2026-11-06 | open | Specify the test suite's performance baseline and how to improve it |
-| [#271](https://github.com/abartasec/runaudit/pull/271) | 2026-11-06 | merged | Route production LLM calls through the EU-hosted Opper gateway |
-| [#272](https://github.com/abartasec/runaudit/pull/272) | 2026-11-06 | merged | Staging: give the host the Merge model key on every roll |
-| [#273](https://github.com/abartasec/runaudit/pull/273) | 2026-11-06 | merged | Release: develop -&gt; main (2026-11-06) |
-| [#274](https://github.com/abartasec/runaudit/pull/274) | 2026-11-07 | merged | Browser notifications: fix the first opt-in and wire staging keys |
-| [#275](https://github.com/abartasec/runaudit/pull/275) | 2026-11-07 | merged | Release: develop -&gt; main (2026-11-07) |
-| [#276](https://github.com/abartasec/runaudit/pull/276) | 2026-11-07 | closed | Async control-test runtime: per-call records, 402 surfacing, and partial jobs |
-| [#277](https://github.com/abartasec/runaudit/pull/277) | 2026-11-07 | merged | Notification centre: docs and demo |
-| [#278](https://github.com/abartasec/runaudit/pull/278) | 2026-11-07 | merged | Async control-test runtime: per-call records, 402 surfacing, and partial jobs |
-| [#279](https://github.com/abartasec/runaudit/pull/279) | 2026-11-07 | merged | Control test: retire the criterion read tool |
-| [#280](https://github.com/abartasec/runaudit/pull/280) | 2026-11-07 | merged | Control test: bound the fan-out and share the prompt corpus |
-| [#281](https://github.com/abartasec/runaudit/pull/281) | 2026-11-07 | merged | Control test: re-run failed checks at criterion granularity |
-| [#282](https://github.com/abartasec/runaudit/pull/282) | 2026-11-08 | open | Notification centre: dispatcher, preferences, push, and email |
-| [#283](https://github.com/abartasec/runaudit/pull/283) | 2026-11-08 | open | Fieldwork: stop re-testing signed-off controls and surface failed runs |
-| [#284](https://github.com/abartasec/runaudit/pull/284) | 2026-11-08 | merged | Persistence: replace every payload JSONB with typed columns and child tables |
+| [#50](https://github.com/RunAudit/runaudit/pull/50) | 2026-09-17 | merged | Add generated ISACA glossary reference corpus |
+| [#51](https://github.com/RunAudit/runaudit/pull/51) | 2026-09-17 | merged | ci: path-gate docker-build and OWASP so docs-only PRs skip them |
+| [#52](https://github.com/RunAudit/runaudit/pull/52) | 2026-09-17 | merged | Phase 1: glossary from the IIA and ISACA corpora; founder pack out of docs/ |
+| [#62](https://github.com/RunAudit/runaudit/pull/62) | 2026-10-06 | merged | Migrate apps/frontend to Tailwind CSS v4 |
+| [#64](https://github.com/RunAudit/runaudit/pull/64) | 2026-10-06 | merged | Fieldwork hub demo: header nav, formatting, and terminology |
+| [#65](https://github.com/RunAudit/runaudit/pull/65) | 2026-10-07 | merged | Tidy docs into the Placis model: feature-nested docs + code, glossary renames, docs gates |
+| [#66](https://github.com/RunAudit/runaudit/pull/66) | 2026-10-07 | merged | Audit navigation redesign: cloud review page and fieldwork nav |
+| [#67](https://github.com/RunAudit/runaudit/pull/67) | 2026-10-07 | merged | Fix docs links broken by the feature-tree restructure |
+| [#68](https://github.com/RunAudit/runaudit/pull/68) | 2026-10-07 | merged | Deploy the demo shell to S3 + CloudFront on push |
+| [#69](https://github.com/RunAudit/runaudit/pull/69) | 2026-10-10 | closed | Add a project-scoped Linear MCP config |
+| [#70](https://github.com/RunAudit/runaudit/pull/70) | 2026-10-11 | merged | Add a develop to staging pipeline (single-host staging on staging.runaudit.dev) |
+| [#71](https://github.com/RunAudit/runaudit/pull/71) | 2026-10-11 | merged | Make Python lint/format blocking; clear the ruff autofix backlog |
+| [#72](https://github.com/RunAudit/runaudit/pull/72) | 2026-10-11 | merged | Persist timestamps as timezone-aware UTC (timestamptz) |
+| [#73](https://github.com/RunAudit/runaudit/pull/73) | 2026-10-11 | merged | Publish the demo from develop instead of main |
+| [#74](https://github.com/RunAudit/runaudit/pull/74) | 2026-10-12 | merged | Add storage-shape rules to persistence conventions |
+| [#75](https://github.com/RunAudit/runaudit/pull/75) | 2026-10-12 | merged | Fix demo workbench width jump and status badge position |
+| [#76](https://github.com/RunAudit/runaudit/pull/76) | 2026-10-12 | merged | Keep the demo deploy in sync by owning the OIDC role from develop |
+| [#77](https://github.com/RunAudit/runaudit/pull/77) | 2026-10-12 | merged | Fix StagingStack ingress rule description rejected by EC2 |
+| [#78](https://github.com/RunAudit/runaudit/pull/78) | 2026-10-12 | merged | Fix staging: MinIO AIStor object store and the api image entrypoint |
+| [#79](https://github.com/RunAudit/runaudit/pull/79) | 2026-10-12 | merged | Retire document editing (the mislabelled remediation feature) |
+| [#80](https://github.com/RunAudit/runaudit/pull/80) | 2026-10-14 | merged | Scope CI and CD to the images and stacks a change affects |
+| [#81](https://github.com/RunAudit/runaudit/pull/81) | 2026-10-14 | merged | Require the full feature-init doc set in the docs gate |
+| [#82](https://github.com/RunAudit/runaudit/pull/82) | 2026-10-14 | merged | Record the feature delivery sequence in the development principles |
+| [#83](https://github.com/RunAudit/runaudit/pull/83) | 2026-10-14 | merged | Treat feature containers as README-only in the docs gate |
+| [#84](https://github.com/RunAudit/runaudit/pull/84) | 2026-10-14 | merged | Audit navigation: read contract, objective feature, single-screen creation |
+| [#85](https://github.com/RunAudit/runaudit/pull/85) | 2026-10-14 | merged | Give the audit objective its ADR (drop the ratchet key) |
+| [#86](https://github.com/RunAudit/runaudit/pull/86) | 2026-10-14 | merged | Give audit navigation its ADR and file-trees |
+| [#87](https://github.com/RunAudit/runaudit/pull/87) | 2026-10-14 | merged | Unify the demo's typography onto one closed text scale |
+| [#88](https://github.com/RunAudit/runaudit/pull/88) | 2026-10-14 | merged | Base deploy change detection on the pushed branch, not the default branch |
+| [#89](https://github.com/RunAudit/runaudit/pull/89) | 2026-10-14 | merged | Model auditee contacts on the audit and use them as evidence-request recipients |
+| [#90](https://github.com/RunAudit/runaudit/pull/90) | 2026-10-14 | merged | Workbench observation model: docs and demo prototype (incomplete) |
+| [#91](https://github.com/RunAudit/runaudit/pull/91) | 2026-10-14 | merged | Observations: the demo findings view becomes the read-only observations view |
+| [#93](https://github.com/RunAudit/runaudit/pull/93) | 2026-10-15 | merged | Audit navigation: port the tool map into the frontend and backend |
+| [#94](https://github.com/RunAudit/runaudit/pull/94) | 2026-10-15 | merged | Docs gates: a persistence-shape ratchet so no new payload or freeform dict debt lands |
+| [#95](https://github.com/RunAudit/runaudit/pull/95) | 2026-10-15 | merged | Audit forms: Save and Save &amp; continue at the foot of every form |
+| [#96](https://github.com/RunAudit/runaudit/pull/96) | 2026-10-15 | merged | Never say bare hub; say fieldwork hub |
+| [#98](https://github.com/RunAudit/runaudit/pull/98) | 2026-10-15 | merged | Reset demo state on each build and gate the demo in CI |
+| [#99](https://github.com/RunAudit/runaudit/pull/99) | 2026-10-15 | merged | Workbench: per-control run/re-run and field-level apply |
+| [#100](https://github.com/RunAudit/runaudit/pull/100) | 2026-10-15 | merged | New audit: merge defaults into stale drafts on restore |
+| [#101](https://github.com/RunAudit/runaudit/pull/101) | 2026-10-15 | merged | docs: turn on the pytest side of the testing contract |
+| [#102](https://github.com/RunAudit/runaudit/pull/102) | 2026-10-15 | merged | docs+code: the preparer signs off a work paper; review is the reviewer's optional act |
+| [#103](https://github.com/RunAudit/runaudit/pull/103) | 2026-10-16 | merged | tests: implement 57 missing route HappyPaths and shrink the test ratchet |
+| [#104](https://github.com/RunAudit/runaudit/pull/104) | 2026-10-16 | merged | Remove embeddings, pgvector, and the legacy gap-analysis reader |
+| [#105](https://github.com/RunAudit/runaudit/pull/105) | 2026-10-16 | merged | Fieldwork: manual work papers, the AI observation layer, the workbench, and observations |
+| [#106](https://github.com/RunAudit/runaudit/pull/106) | 2026-10-16 | merged | Audit navigation: stop the guard flashing "locked" while the map refetches |
+| [#107](https://github.com/RunAudit/runaudit/pull/107) | 2026-10-16 | merged | Fix CI worker package name after the rename |
+| [#108](https://github.com/RunAudit/runaudit/pull/108) | 2026-10-16 | merged | Skip controls-only preload when the seed is already present |
+| [#109](https://github.com/RunAudit/runaudit/pull/109) | 2026-10-16 | merged | Administration: the feature spec, technical audit, and the demo screens |
+| [#110](https://github.com/RunAudit/runaudit/pull/110) | 2026-10-16 | merged | Preload applies the Alembic revisions on every run |
+| [#111](https://github.com/RunAudit/runaudit/pull/111) | 2026-10-16 | merged | Clerk: verify session tokens through the vendor SDK |
+| [#112](https://github.com/RunAudit/runaudit/pull/112) | 2026-10-16 | merged | Evidence: a testing stage per document (upload zones, classified supplies, moves) |
+| [#113](https://github.com/RunAudit/runaudit/pull/113) | 2026-10-16 | merged | Administration: firm directory, audit access, and dashboard archive |
+| [#115](https://github.com/RunAudit/runaudit/pull/115) | 2026-10-17 | merged | Follow-up: manual evidence-request workflow |
+| [#118](https://github.com/RunAudit/runaudit/pull/118) | 2026-10-19 | merged | Release: develop -&gt; main (2026-10-19) |
+| [#119](https://github.com/RunAudit/runaudit/pull/119) | 2026-10-19 | merged | Skip the staging smoke test until DNS resolves |
+| [#123](https://github.com/RunAudit/runaudit/pull/123) | 2026-10-22 | merged | Name the icon-only controls and check them in CI |
+| [#124](https://github.com/RunAudit/runaudit/pull/124) | 2026-10-23 | merged | Keep the people list stable and refresh the stale browser specs |
+| [#125](https://github.com/RunAudit/runaudit/pull/125) | 2026-10-23 | merged | Add demo-first and typed-code rules to AGENTS.md |
+| [#126](https://github.com/RunAudit/runaudit/pull/126) | 2026-10-23 | merged | Stop control-test polling when an audit has no active runs |
+| [#127](https://github.com/RunAudit/runaudit/pull/127) | 2026-10-23 | merged | Migrate orchestration to Hatchet |
+| [#128](https://github.com/RunAudit/runaudit/pull/128) | 2026-10-23 | merged | Restore the silver eval corpus generator |
+| [#129](https://github.com/RunAudit/runaudit/pull/129) | 2026-10-23 | merged | Drop the CI aggregator job |
+| [#130](https://github.com/RunAudit/runaudit/pull/130) | 2026-10-23 | merged | Collapse the Python test matrix into one job |
+| [#131](https://github.com/RunAudit/runaudit/pull/131) | 2026-10-23 | merged | Keep the evidence-wait unit tests off Postgres |
+| [#132](https://github.com/RunAudit/runaudit/pull/132) | 2026-10-23 | merged | Give the accessibility route walks separate budgets |
+| [#133](https://github.com/RunAudit/runaudit/pull/133) | 2026-10-23 | merged | Restore the silver eval corpus generator |
+| [#134](https://github.com/RunAudit/runaudit/pull/134) | 2026-10-23 | merged | Bound the backend CI package install and drop Tesseract |
+| [#135](https://github.com/RunAudit/runaudit/pull/135) | 2026-10-23 | merged | Make the LibreOffice CI install best-effort |
+| [#136](https://github.com/RunAudit/runaudit/pull/136) | 2026-10-23 | merged | Port evidence requests and consolidate the Evidence page |
+| [#137](https://github.com/RunAudit/runaudit/pull/137) | 2026-10-23 | merged | Record CI speed and flakiness as an action point |
+| [#138](https://github.com/RunAudit/runaudit/pull/138) | 2026-10-23 | merged | Skip the PDF export tests when LibreOffice is absent |
+| [#139](https://github.com/RunAudit/runaudit/pull/139) | 2026-10-23 | merged | Cache CI packages and browsers, pin the runner image |
+| [#140](https://github.com/RunAudit/runaudit/pull/140) | 2026-10-23 | merged | Fold static checks into change detection; trim demo E2E |
+| [#141](https://github.com/RunAudit/runaudit/pull/141) | 2026-10-23 | merged | Cache the pinned actionlint binary |
+| [#142](https://github.com/RunAudit/runaudit/pull/142) | 2026-10-23 | merged | Generate criteria for the seven restored ISO controls |
+| [#143](https://github.com/RunAudit/runaudit/pull/143) | 2026-10-23 | merged | Cut the audit read path's per-query schema work |
+| [#144](https://github.com/RunAudit/runaudit/pull/144) | 2026-10-23 | merged | Gate integration tests on the members they exercise |
+| [#145](https://github.com/RunAudit/runaudit/pull/145) | 2026-10-23 | merged | Reuse the resolved audit access on navigation reads |
+| [#146](https://github.com/RunAudit/runaudit/pull/146) | 2026-10-23 | merged | Move the Trivy scan off PRs to a weekly image scan |
+| [#147](https://github.com/RunAudit/runaudit/pull/147) | 2026-10-23 | merged | Remove the manual-QA browser shards |
+| [#148](https://github.com/RunAudit/runaudit/pull/148) | 2026-10-23 | merged | Retire the redundant Swagger UI service |
+| [#149](https://github.com/RunAudit/runaudit/pull/149) | 2026-10-23 | merged | Tighten CI permissions, secrets, and shell |
+| [#150](https://github.com/RunAudit/runaudit/pull/150) | 2026-10-23 | merged | Resolve the docker matrix from the plan; share the LibreOffice install |
+| [#151](https://github.com/RunAudit/runaudit/pull/151) | 2026-10-23 | merged | Show two-stage coverage on the dashboard audit card |
+| [#152](https://github.com/RunAudit/runaudit/pull/152) | 2026-10-23 | merged | Make env_up work from any worktree, with safe reload |
+| [#153](https://github.com/RunAudit/runaudit/pull/153) | 2026-10-23 | merged | Upgrade runtimes and dependencies to current releases |
+| [#154](https://github.com/RunAudit/runaudit/pull/154) | 2026-10-23 | merged | Replace mdformat with rumdl |
+| [#155](https://github.com/RunAudit/runaudit/pull/155) | 2026-10-24 | merged | Fix env doctor sync check and stale venv error |
+| [#156](https://github.com/RunAudit/runaudit/pull/156) | 2026-10-24 | merged | Fix frontend chunking regression under Vite 8 |
+| [#157](https://github.com/RunAudit/runaudit/pull/157) | 2026-10-24 | merged | Rename the integration stack profile to integration-test |
+| [#158](https://github.com/RunAudit/runaudit/pull/158) | 2026-10-24 | merged | Make worktree env_up resolve shared venv and node_modules safely |
+| [#159](https://github.com/RunAudit/runaudit/pull/159) | 2026-10-24 | merged | Fix evidence refresh, PDF ingestion crash, and failed-run visibility |
+| [#160](https://github.com/RunAudit/runaudit/pull/160) | 2026-10-24 | merged | Scope uv caches by sync set and seed develop/main |
+| [#161](https://github.com/RunAudit/runaudit/pull/161) | 2026-10-24 | merged | Fix evidences, fieldwork, and reports: uploads, AI output, work-paper conclusions, sign-off, presentation |
+| [#162](https://github.com/RunAudit/runaudit/pull/162) | 2026-10-24 | merged | Fall back to the develop node_modules when the checkout tree is incomplete |
+| [#163](https://github.com/RunAudit/runaudit/pull/163) | 2026-10-24 | merged | Retire the fast/standard control-test choice and run every test on the whole corpus |
+| [#164](https://github.com/RunAudit/runaudit/pull/164) | 2026-10-24 | merged | Audit details: land creation on the overview, not the objective |
+| [#165](https://github.com/RunAudit/runaudit/pull/165) | 2026-10-24 | merged | Show and download the supplied file, not its Markdown reading copy |
+| [#166](https://github.com/RunAudit/runaudit/pull/166) | 2026-10-24 | merged | Reload once when a stale chunk fails to load |
+| [#167](https://github.com/RunAudit/runaudit/pull/167) | 2026-10-25 | closed | Reviewer functionality: production implementation |
+| [#168](https://github.com/RunAudit/runaudit/pull/168) | 2026-10-25 | merged | Build images on PRs only when the image definition changes |
+| [#169](https://github.com/RunAudit/runaudit/pull/169) | 2026-10-25 | merged | Follow-up: keep queue due and overdue marks inside their field |
+| [#192](https://github.com/RunAudit/runaudit/pull/192) | 2026-10-26 | merged | Dependabot: open dependency PRs against develop, not main |
+| [#193](https://github.com/RunAudit/runaudit/pull/193) | 2026-10-26 | merged | Frontend: Biome for formatting, import order, and lint |
+| [#194](https://github.com/RunAudit/runaudit/pull/194) | 2026-10-26 | merged | Add startup checks for model provider credentials |
+| [#195](https://github.com/RunAudit/runaudit/pull/195) | 2026-10-26 | merged | Skip the Biome reformat in git blame |
+| [#196](https://github.com/RunAudit/runaudit/pull/196) | 2026-10-26 | merged | Demo: Biome for formatting and import order |
+| [#197](https://github.com/RunAudit/runaudit/pull/197) | 2026-10-26 | merged | Evidences: keep run action in sync with evidence changes |
+| [#198](https://github.com/RunAudit/runaudit/pull/198) | 2026-10-26 | merged | Remove redundant counters from the audit UI |
+| [#199](https://github.com/RunAudit/runaudit/pull/199) | 2026-10-26 | merged | Pin the CDK CLI to a release that reads the current cloud assembly |
+| [#201](https://github.com/RunAudit/runaudit/pull/201) | 2026-10-26 | merged | One tooltip style; explain the greyed-out follow-up Request evidence |
+| [#202](https://github.com/RunAudit/runaudit/pull/202) | 2026-10-26 | merged | Follow-up: evidence requests need a complete definition; Request evidence dialog fixes |
+| [#203](https://github.com/RunAudit/runaudit/pull/203) | 2026-10-26 | merged | Disabled controls: offer the fix in the one tooltip |
+| [#204](https://github.com/RunAudit/runaudit/pull/204) | 2026-10-26 | merged | Disabled controls: explain review and workbench actions |
+| [#205](https://github.com/RunAudit/runaudit/pull/205) | 2026-10-26 | merged | Follow-up: port the reviewed frontend into the production app |
+| [#206](https://github.com/RunAudit/runaudit/pull/206) | 2026-10-26 | merged | Evidences and fieldwork debug round: run-state fixes and bounded agent loops |
+| [#207](https://github.com/RunAudit/runaudit/pull/207) | 2026-10-26 | merged | Reviewer functionality: production implementation |
+| [#208](https://github.com/RunAudit/runaudit/pull/208) | 2026-10-27 | merged | Release: develop -&gt; main (2026-10-27) |
+| [#223](https://github.com/RunAudit/runaudit/pull/223) | 2026-10-27 | merged | CI: a merge to main deploys production without a reviewer gate |
+| [#226](https://github.com/RunAudit/runaudit/pull/226) | 2026-10-27 | merged | CI: a merge to main deploys production without a reviewer gate |
+| [#227](https://github.com/RunAudit/runaudit/pull/227) | 2026-10-27 | merged | Frontend: keep reviewer skeletons while reads are pending |
+| [#228](https://github.com/RunAudit/runaudit/pull/228) | 2026-10-27 | merged | Preparers and Reviewers: profile pictures for everyone on the audit |
+| [#229](https://github.com/RunAudit/runaudit/pull/229) | 2026-10-27 | merged | Reject env_up --reload from another checkout |
+| [#230](https://github.com/RunAudit/runaudit/pull/230) | 2026-10-27 | merged | Demo: enforce accessible names in CI |
+| [#231](https://github.com/RunAudit/runaudit/pull/231) | 2026-10-27 | merged | Let env_up --reload move the stack to another checkout |
+| [#232](https://github.com/RunAudit/runaudit/pull/232) | 2026-10-28 | merged | RFI: group the control picker by framework and stop showing article ids |
+| [#233](https://github.com/RunAudit/runaudit/pull/233) | 2026-10-28 | merged | Sync main into develop: restore the ancestry the 2026-10-27 squash broke |
+| [#234](https://github.com/RunAudit/runaudit/pull/234) | 2026-10-28 | merged | Infrastructure: stop emitting the retired frontend log group (unbreaks every CDK deploy) |
+| [#235](https://github.com/RunAudit/runaudit/pull/235) | 2026-10-28 | merged | Release: develop -&gt; main (2026-10-28) |
+| [#236](https://github.com/RunAudit/runaudit/pull/236) | 2026-10-28 | merged | Serve the app, marketing, and portal on their own runaudit.ai hosts |
+| [#237](https://github.com/RunAudit/runaudit/pull/237) | 2026-10-28 | merged | Fieldwork: count one work paper per control in the hub |
+| [#238](https://github.com/RunAudit/runaudit/pull/238) | 2026-10-29 | merged | CI: remove Dependabot configuration |
+| [#239](https://github.com/RunAudit/runaudit/pull/239) | 2026-10-29 | merged | Release: develop -&gt; main (2026-10-29) |
+| [#240](https://github.com/RunAudit/runaudit/pull/240) | 2026-10-29 | merged | Merge main into develop after the 2026-10-28 release |
+| [#241](https://github.com/RunAudit/runaudit/pull/241) | 2026-10-29 | merged | Browser notifications: send the audit-completion alert from a Hatchet task |
+| [#242](https://github.com/RunAudit/runaudit/pull/242) | 2026-10-29 | merged | Treat concurrent organization provisioning as the existing row |
+| [#243](https://github.com/RunAudit/runaudit/pull/243) | 2026-10-30 | merged | Docs: record the verified Resend records for runaudit.ai |
+| [#244](https://github.com/RunAudit/runaudit/pull/244) | 2026-10-30 | merged | Write rows with one atomic upsert instead of delete-then-insert |
+| [#245](https://github.com/RunAudit/runaudit/pull/245) | 2026-10-30 | merged | Route staging Bedrock through global inference profiles |
+| [#246](https://github.com/RunAudit/runaudit/pull/246) | 2026-10-30 | merged | Docs: make production sign-up invite-only |
+| [#247](https://github.com/RunAudit/runaudit/pull/247) | 2026-10-30 | merged | Avatars: keep Clerk's generated default out of the app |
+| [#248](https://github.com/RunAudit/runaudit/pull/248) | 2026-10-30 | merged | Evidence request modal: fix long-name overflow and show per-field validation |
+| [#249](https://github.com/RunAudit/runaudit/pull/249) | 2026-10-30 | merged | Evidence requests: look up the IS auditor and stop reporting failed emails as sent |
+| [#250](https://github.com/RunAudit/runaudit/pull/250) | 2026-10-30 | merged | Control review: fix the running hatch's squares and broken stripes |
+| [#251](https://github.com/RunAudit/runaudit/pull/251) | 2026-10-30 | merged | Copy: replace leaked control_test identifiers in user-facing text |
+| [#252](https://github.com/RunAudit/runaudit/pull/252) | 2026-10-30 | merged | Demo: make the empty dashboard collaborative |
+| [#253](https://github.com/RunAudit/runaudit/pull/253) | 2026-10-30 | merged | Docs: close finished action points in docs/todo |
+| [#254](https://github.com/RunAudit/runaudit/pull/254) | 2026-10-30 | merged | Review: the footer's Next never opens a locked stage |
+| [#255](https://github.com/RunAudit/runaudit/pull/255) | 2026-10-30 | merged | Header: show the user's name from 1280px outside fieldwork |
+| [#256](https://github.com/RunAudit/runaudit/pull/256) | 2026-10-30 | merged | Infra: move the production database to db.t4g.medium |
+| [#257](https://github.com/RunAudit/runaudit/pull/257) | 2026-10-30 | merged | Release: develop -&gt; main (2026-10-30) |
+| [#258](https://github.com/RunAudit/runaudit/pull/258) | 2026-10-30 | merged | Merge main into develop after the 2026-10-29 release |
+| [#259](https://github.com/RunAudit/runaudit/pull/259) | 2026-10-30 | merged | Grant the worker Textract access and let failed evidence be unlinked |
+| [#260](https://github.com/RunAudit/runaudit/pull/260) | 2026-10-30 | merged | Preload: batch the seed, drop the per-row sleep, skip unchanged seeds |
+| [#261](https://github.com/RunAudit/runaudit/pull/261) | 2026-10-30 | merged | Offer the reading copy on a cited scan, once a day |
+| [#262](https://github.com/RunAudit/runaudit/pull/262) | 2026-10-30 | merged | Release: develop -&gt; main (2026-10-30) |
+| [#264](https://github.com/RunAudit/runaudit/pull/264) | 2026-10-30 | merged | Merge main into develop after the 2026-10-30 release |
+| [#265](https://github.com/RunAudit/runaudit/pull/265) | 2026-10-30 | merged | Merge main into develop after the 2026-10-30 release (merge commit) |
+| [#269](https://github.com/RunAudit/runaudit/pull/269) | 2026-11-04 | open | Move the web apps to one pnpm workspace on Vite+ |
+| [#270](https://github.com/RunAudit/runaudit/pull/270) | 2026-11-06 | open | Specify the test suite's performance baseline and how to improve it |
+| [#271](https://github.com/RunAudit/runaudit/pull/271) | 2026-11-06 | merged | Route production LLM calls through the EU-hosted Opper gateway |
+| [#272](https://github.com/RunAudit/runaudit/pull/272) | 2026-11-06 | merged | Staging: give the host the Merge model key on every roll |
+| [#273](https://github.com/RunAudit/runaudit/pull/273) | 2026-11-06 | merged | Release: develop -&gt; main (2026-11-06) |
+| [#274](https://github.com/RunAudit/runaudit/pull/274) | 2026-11-07 | merged | Browser notifications: fix the first opt-in and wire staging keys |
+| [#275](https://github.com/RunAudit/runaudit/pull/275) | 2026-11-07 | merged | Release: develop -&gt; main (2026-11-07) |
+| [#276](https://github.com/RunAudit/runaudit/pull/276) | 2026-11-07 | closed | Async control-test runtime: per-call records, 402 surfacing, and partial jobs |
+| [#277](https://github.com/RunAudit/runaudit/pull/277) | 2026-11-07 | merged | Notification centre: docs and demo |
+| [#278](https://github.com/RunAudit/runaudit/pull/278) | 2026-11-07 | merged | Async control-test runtime: per-call records, 402 surfacing, and partial jobs |
+| [#279](https://github.com/RunAudit/runaudit/pull/279) | 2026-11-07 | merged | Control test: retire the criterion read tool |
+| [#280](https://github.com/RunAudit/runaudit/pull/280) | 2026-11-07 | merged | Control test: bound the fan-out and share the prompt corpus |
+| [#281](https://github.com/RunAudit/runaudit/pull/281) | 2026-11-07 | merged | Control test: re-run failed checks at criterion granularity |
+| [#282](https://github.com/RunAudit/runaudit/pull/282) | 2026-11-08 | merged | Notification centre: dispatcher, preferences, push, and email |
+| [#283](https://github.com/RunAudit/runaudit/pull/283) | 2026-11-08 | merged | Fieldwork: stop re-testing signed-off controls and surface failed runs |
+| [#284](https://github.com/RunAudit/runaudit/pull/284) | 2026-11-08 | merged | Persistence: replace every payload JSONB with typed columns and child tables |
+| [#285](https://github.com/RunAudit/runaudit/pull/285) | 2026-11-08 | merged | refactor(persistence): split the handler SQL into per-area modules |
+| [#286](https://github.com/RunAudit/runaudit/pull/286) | 2026-11-08 | closed | Docs: record the feature-owned SQL migration as an action point |
+| [#287](https://github.com/RunAudit/runaudit/pull/287) | 2026-11-08 | merged | Fix staging auth DB resolution and the branched Alembic head |
+| [#288](https://github.com/RunAudit/runaudit/pull/288) | 2026-11-08 | merged | Fieldwork hub: read only control-test jobs for the run strip |
+| [#289](https://github.com/RunAudit/runaudit/pull/289) | 2026-11-08 | merged | Demo: stop toasting synchronous saves |
+| [#290](https://github.com/RunAudit/runaudit/pull/290) | 2026-11-08 | merged | Deploy: require the internal service token and the upload-signing key |
+| [#291](https://github.com/RunAudit/runaudit/pull/291) | 2026-11-08 | merged | Docs: match the notification copy rule to the shipped kinds |
+| [#292](https://github.com/RunAudit/runaudit/pull/292) | 2026-11-08 | merged | fix(ui): keep typed text when clicking off a dialog |
+| [#293](https://github.com/RunAudit/runaudit/pull/293) | 2026-11-08 | merged | Notification copy: end report notices with the company |
+| [#294](https://github.com/RunAudit/runaudit/pull/294) | 2026-11-08 | merged | Release: develop -&gt; main (2026-11-08) |
+| [#295](https://github.com/RunAudit/runaudit/pull/295) | 2026-11-08 | merged | Staging: deploy the host IAM surface without replacing the instance |
+| [#296](https://github.com/RunAudit/runaudit/pull/296) | 2026-11-08 | merged | Hotfix: preload resolves the database URL from the RDS secret |
+| [#297](https://github.com/RunAudit/runaudit/pull/297) | 2026-11-08 | merged | Hotfix: keep the database password when Alembic runs |
+| [#298](https://github.com/RunAudit/runaudit/pull/298) | 2026-11-08 | merged | Hotfix: tolerate legacy date formats in the de-JSONB backfill |
+| [#299](https://github.com/RunAudit/runaudit/pull/299) | 2026-11-08 | merged | Merge main into develop (2026-11-08 release) |
+| [#300](https://github.com/RunAudit/runaudit/pull/300) | 2026-11-08 | merged | Audit creation: one capacity per person on Preparers and Reviewers |
+| [#301](https://github.com/RunAudit/runaudit/pull/301) | 2026-11-08 | merged | Fieldwork: contain provider failures, pace retries, paint a partial run failed |
+| [#302](https://github.com/RunAudit/runaudit/pull/302) | 2026-11-09 | merged | Release: fieldwork provider containment and retry policy |
+| [#303](https://github.com/RunAudit/runaudit/pull/303) | 2026-11-09 | merged | Fieldwork: one failed unit never blocks the run |
+| [#304](https://github.com/RunAudit/runaudit/pull/304) | 2026-11-09 | merged | Fieldwork: complete each control as one unit (ADR 22) |
+| [#305](https://github.com/RunAudit/runaudit/pull/305) | 2026-11-09 | merged | Release: complete each control as one unit |
+| [#306](https://github.com/RunAudit/runaudit/pull/306) | 2026-11-09 | merged | Fieldwork: give observation summaries an explicit stage |
+| [#307](https://github.com/RunAudit/runaudit/pull/307) | 2026-11-09 | merged | Notifications: announce a run without waiting for its deck |
+| [#308](https://github.com/RunAudit/runaudit/pull/308) | 2026-11-09 | merged | Fieldwork: fresh stage scans and a rerun confirmation past half the scope |
+| [#309](https://github.com/RunAudit/runaudit/pull/309) | 2026-11-12 | merged | Report export: name the report provider on the worker |
+| [#310](https://github.com/RunAudit/runaudit/pull/310) | 2026-11-13 | merged | Fieldwork: read a design criterion as a design requirement |
+| [#311](https://github.com/RunAudit/runaudit/pull/311) | 2026-11-13 | merged | Evidence: repair a mis-encoded ti/tt glyph from its width |
+| [#312](https://github.com/RunAudit/runaudit/pull/312) | 2026-11-13 | merged | Audit scope: keep the stored scope visible and name the run a save queues |
+| [#313](https://github.com/RunAudit/runaudit/pull/313) | 2026-11-13 | merged | Fieldwork: name the control-test job input, not its payload |
+| [#314](https://github.com/RunAudit/runaudit/pull/314) | 2026-11-13 | merged | Presentation: read work-paper conclusions and generate on request |
+| [#315](https://github.com/RunAudit/runaudit/pull/315) | 2026-11-13 | merged | Audit access: an administrator keeps the assignment control in reviewer mode |
+| [#316](https://github.com/RunAudit/runaudit/pull/316) | 2026-11-13 | merged | Dashboard: stop the audit card flickering between bars and the run progress |
+| [#317](https://github.com/RunAudit/runaudit/pull/317) | 2026-11-13 | merged | Assignments: tell two people with the same name apart in the person pickers |
+| [#318](https://github.com/RunAudit/runaudit/pull/318) | 2026-11-13 | merged | Fix report output: readable filename, auditor name, factual snapshot |
+| [#319](https://github.com/RunAudit/runaudit/pull/319) | 2026-11-13 | merged | Release: develop -&gt; main (2026-11-13) |
+| [#320](https://github.com/RunAudit/runaudit/pull/320) | 2026-11-13 | open | Reporting: director-facing narrative contract and typed report facts |
+| [#321](https://github.com/RunAudit/runaudit/pull/321) | 2026-11-13 | open | Marketing: build the walkthrough from the product's own components |
+| [#323](https://github.com/RunAudit/runaudit/pull/323) | 2026-11-16 | merged | Fieldwork: abstract control-test evidence and add the compliance test batch |
+| [#324](https://github.com/RunAudit/runaudit/pull/324) | 2026-11-16 | merged | Criterion prompts: reviewed generation pass and complete criteria decomposition |
+| [#325](https://github.com/RunAudit/runaudit/pull/325) | 2026-11-18 | merged | Cloud review: criterion cloud predicates and the cloud reading model |
+| [#326](https://github.com/RunAudit/runaudit/pull/326) | 2026-11-18 | merged | Cloud review demo: the cloud reading becomes criterion evidence (design review) |
+| [#327](https://github.com/RunAudit/runaudit/pull/327) | 2026-11-18 | merged | Interview evidence: transcripts are evidence for both testing stages (docs + demo) |
+| [#328](https://github.com/RunAudit/runaudit/pull/328) | 2026-11-18 | merged | Demo vocabulary: gate rendered copy and demo identifiers on the glossary |
+| [#329](https://github.com/RunAudit/runaudit/pull/329) | 2026-11-18 | merged | Cloud review: the terminal agent is v1, alongside the predicate engine |
+| [#330](https://github.com/RunAudit/runaudit/pull/330) | 2026-11-18 | merged | Cloud review demo: one observations list, the criteria bar, and a progressive run |
+| [#331](https://github.com/RunAudit/runaudit/pull/331) | 2026-11-19 | merged | Workbench: read the AI observation in the work paper's field order |
+| [#332](https://github.com/RunAudit/runaudit/pull/332) | 2026-11-19 | merged | Fieldwork: give the control test the work paper and prior result |
+| [#333](https://github.com/RunAudit/runaudit/pull/333) | 2026-11-19 | merged | Evidence requests and cloud review: read-only tokens through the portal |
+| [#334](https://github.com/RunAudit/runaudit/pull/334) | 2026-11-19 | merged | Fieldwork: name the re-run action for incomplete controls |
+| [#335](https://github.com/RunAudit/runaudit/pull/335) | 2026-11-19 | merged | Data handler: split the modules over 750 lines |
+| [#338](https://github.com/RunAudit/runaudit/pull/338) | 2026-12-02 | merged | Release: blog author LinkedIn bylines |
 
 </details>
 
@@ -1172,43 +1226,43 @@ _Generated 2026-11-08 12:46 UTC from GitHub PRs authored by `MRiabov`. Regenerat
 
 | PR | Created | State | Title |
 |---:|---|---|---|
-| [#21](https://github.com/abartasec/runaudit-backend/pull/21) | 2026-04-13 | open | [codex] Add ISO 27001 control audit experiment |
-| [#22](https://github.com/abartasec/runaudit-backend/pull/22) | 2026-04-26 | merged | Integration test guard: runaudit-backend |
-| [#23](https://github.com/abartasec/runaudit-backend/pull/23) | 2026-04-26 | merged | Analytics worker CLI evaluation: backend payload emission |
-| [#24](https://github.com/abartasec/runaudit-backend/pull/24) | 2026-04-26 | open | [codex] Railway runtime simplification: backend API |
-| [#25](https://github.com/abartasec/runaudit-backend/pull/25) | 2026-04-26 | merged | Repository quality gates: backend Ruff pre-commit |
-| [#26](https://github.com/abartasec/runaudit-backend/pull/26) | 2026-04-26 | open | [codex] Generate FastAPI OpenAPI contracts |
-| [#27](https://github.com/abartasec/runaudit-backend/pull/27) | 2026-04-26 | merged | Markdown-first document normalization: backend |
-| [#28](https://github.com/abartasec/runaudit-backend/pull/28) | 2026-04-26 | merged | Clerk auth boundary: backend verification |
-| [#29](https://github.com/abartasec/runaudit-backend/pull/29) | 2026-04-27 | closed | Clean stack integration: backend |
-| [#30](https://github.com/abartasec/runaudit-backend/pull/30) | 2026-04-28 | merged | Runtime settings centralization: backend API |
-| [#31](https://github.com/abartasec/runaudit-backend/pull/31) | 2026-04-28 | merged | Own evaluation job submission in backend |
-| [#32](https://github.com/abartasec/runaudit-backend/pull/32) | 2026-04-28 | merged | Clean stack integration: backend jobs, uploads, gates, and remediation APIs |
-| [#33](https://github.com/abartasec/runaudit-backend/pull/33) | 2026-06-07 | merged | Admin control gates: backend API |
-| [#34](https://github.com/abartasec/runaudit-backend/pull/34) | 2026-06-07 | closed | Audit report PDF and draft autosave backend |
-| [#35](https://github.com/abartasec/runaudit-backend/pull/35) | 2026-06-13 | merged | Document editing remediation: revisioned backend API and publish flow |
-| [#36](https://github.com/abartasec/runaudit-backend/pull/36) | 2026-06-13 | merged | Durable document storage: backend |
-| [#37](https://github.com/abartasec/runaudit-backend/pull/37) | 2026-06-13 | merged | Adopt structlog for backend logging |
-| [#38](https://github.com/abartasec/runaudit-backend/pull/38) | 2026-06-13 | merged | Fast mode one-shot: backend payload |
-| [#39](https://github.com/abartasec/runaudit-backend/pull/39) | 2026-06-13 | merged | Document remediation completion: grouped publish and affected reruns |
-| [#40](https://github.com/abartasec/runaudit-backend/pull/40) | 2026-06-14 | merged | CSF support: add framework reference profiles |
-| [#41](https://github.com/abartasec/runaudit-backend/pull/41) | 2026-06-14 | merged | Framework support: backend API contract updates |
-| [#42](https://github.com/abartasec/runaudit-backend/pull/42) | 2026-06-15 | open | Silver eval dataset system: eval runner auth lane |
-| [#43](https://github.com/abartasec/runaudit-backend/pull/43) | 2026-06-17 | open | Migrate backend orchestration to Hatchet workflows |
-| [#44](https://github.com/abartasec/runaudit-backend/pull/44) | 2026-06-17 | merged | Sort SOC 2 control tree by criteria order |
-| [#45](https://github.com/abartasec/runaudit-backend/pull/45) | 2026-06-20 | merged | Document source viewer: backend artifacts and PDF anchors |
-| [#46](https://github.com/abartasec/runaudit-backend/pull/46) | 2026-06-20 | merged | Browser push subscription API |
-| [#47](https://github.com/abartasec/runaudit-backend/pull/47) | 2026-06-20 | merged | Add LLM-backed audit report generation |
-| [#48](https://github.com/abartasec/runaudit-backend/pull/48) | 2026-06-21 | merged | Excel audit evidence: backend normalization and anchors |
-| [#49](https://github.com/abartasec/runaudit-backend/pull/49) | 2026-06-21 | merged | Backend spreadsheet viewer mode contract |
-| [#50](https://github.com/abartasec/runaudit-backend/pull/50) | 2026-06-21 | merged | Refresh backend data-handler lock |
-| [#51](https://github.com/abartasec/runaudit-backend/pull/51) | 2026-06-22 | merged | Document audit list evaluation lifecycle fields |
-| [#52](https://github.com/abartasec/runaudit-backend/pull/52) | 2026-06-23 | merged | Split audit dashboard and preload list endpoints |
-| [#53](https://github.com/abartasec/runaudit-backend/pull/53) | 2026-06-24 | merged | Centralize audit evaluation job submission |
-| [#54](https://github.com/abartasec/runaudit-backend/pull/54) | 2026-06-26 | open | Fix audit timeline display labels |
-| [#55](https://github.com/abartasec/runaudit-backend/pull/55) | 2026-07-04 | merged | Synthesize terminal job timeline events |
-| [#56](https://github.com/abartasec/runaudit-backend/pull/56) | 2026-07-05 | merged | Bump data-handler dashboard lifecycle fix |
-| [#57](https://github.com/abartasec/runaudit-backend/pull/57) | 2026-08-02 | merged | Audit workbench: typed API and report authority |
+| [#21](https://github.com/RunAudit/runaudit-backend/pull/21) | 2026-04-13 | open | [codex] Add ISO 27001 control audit experiment |
+| [#22](https://github.com/RunAudit/runaudit-backend/pull/22) | 2026-04-26 | merged | Integration test guard: runaudit-backend |
+| [#23](https://github.com/RunAudit/runaudit-backend/pull/23) | 2026-04-26 | merged | Analytics worker CLI evaluation: backend payload emission |
+| [#24](https://github.com/RunAudit/runaudit-backend/pull/24) | 2026-04-26 | open | [codex] Railway runtime simplification: backend API |
+| [#25](https://github.com/RunAudit/runaudit-backend/pull/25) | 2026-04-26 | merged | Repository quality gates: backend Ruff pre-commit |
+| [#26](https://github.com/RunAudit/runaudit-backend/pull/26) | 2026-04-26 | open | [codex] Generate FastAPI OpenAPI contracts |
+| [#27](https://github.com/RunAudit/runaudit-backend/pull/27) | 2026-04-26 | merged | Markdown-first document normalization: backend |
+| [#28](https://github.com/RunAudit/runaudit-backend/pull/28) | 2026-04-26 | merged | Clerk auth boundary: backend verification |
+| [#29](https://github.com/RunAudit/runaudit-backend/pull/29) | 2026-04-27 | closed | Clean stack integration: backend |
+| [#30](https://github.com/RunAudit/runaudit-backend/pull/30) | 2026-04-28 | merged | Runtime settings centralization: backend API |
+| [#31](https://github.com/RunAudit/runaudit-backend/pull/31) | 2026-04-28 | merged | Own evaluation job submission in backend |
+| [#32](https://github.com/RunAudit/runaudit-backend/pull/32) | 2026-04-28 | merged | Clean stack integration: backend jobs, uploads, gates, and remediation APIs |
+| [#33](https://github.com/RunAudit/runaudit-backend/pull/33) | 2026-06-07 | merged | Admin control gates: backend API |
+| [#34](https://github.com/RunAudit/runaudit-backend/pull/34) | 2026-06-07 | closed | Audit report PDF and draft autosave backend |
+| [#35](https://github.com/RunAudit/runaudit-backend/pull/35) | 2026-06-13 | merged | Document editing remediation: revisioned backend API and publish flow |
+| [#36](https://github.com/RunAudit/runaudit-backend/pull/36) | 2026-06-13 | merged | Durable document storage: backend |
+| [#37](https://github.com/RunAudit/runaudit-backend/pull/37) | 2026-06-13 | merged | Adopt structlog for backend logging |
+| [#38](https://github.com/RunAudit/runaudit-backend/pull/38) | 2026-06-13 | merged | Fast mode one-shot: backend payload |
+| [#39](https://github.com/RunAudit/runaudit-backend/pull/39) | 2026-06-13 | merged | Document remediation completion: grouped publish and affected reruns |
+| [#40](https://github.com/RunAudit/runaudit-backend/pull/40) | 2026-06-14 | merged | CSF support: add framework reference profiles |
+| [#41](https://github.com/RunAudit/runaudit-backend/pull/41) | 2026-06-14 | merged | Framework support: backend API contract updates |
+| [#42](https://github.com/RunAudit/runaudit-backend/pull/42) | 2026-06-15 | open | Silver eval dataset system: eval runner auth lane |
+| [#43](https://github.com/RunAudit/runaudit-backend/pull/43) | 2026-06-17 | open | Migrate backend orchestration to Hatchet workflows |
+| [#44](https://github.com/RunAudit/runaudit-backend/pull/44) | 2026-06-17 | merged | Sort SOC 2 control tree by criteria order |
+| [#45](https://github.com/RunAudit/runaudit-backend/pull/45) | 2026-06-20 | merged | Document source viewer: backend artifacts and PDF anchors |
+| [#46](https://github.com/RunAudit/runaudit-backend/pull/46) | 2026-06-20 | merged | Browser push subscription API |
+| [#47](https://github.com/RunAudit/runaudit-backend/pull/47) | 2026-06-20 | merged | Add LLM-backed audit report generation |
+| [#48](https://github.com/RunAudit/runaudit-backend/pull/48) | 2026-06-21 | merged | Excel audit evidence: backend normalization and anchors |
+| [#49](https://github.com/RunAudit/runaudit-backend/pull/49) | 2026-06-21 | merged | Backend spreadsheet viewer mode contract |
+| [#50](https://github.com/RunAudit/runaudit-backend/pull/50) | 2026-06-21 | merged | Refresh backend data-handler lock |
+| [#51](https://github.com/RunAudit/runaudit-backend/pull/51) | 2026-06-22 | merged | Document audit list evaluation lifecycle fields |
+| [#52](https://github.com/RunAudit/runaudit-backend/pull/52) | 2026-06-23 | merged | Split audit dashboard and preload list endpoints |
+| [#53](https://github.com/RunAudit/runaudit-backend/pull/53) | 2026-06-24 | merged | Centralize audit evaluation job submission |
+| [#54](https://github.com/RunAudit/runaudit-backend/pull/54) | 2026-06-26 | open | Fix audit timeline display labels |
+| [#55](https://github.com/RunAudit/runaudit-backend/pull/55) | 2026-07-04 | merged | Synthesize terminal job timeline events |
+| [#56](https://github.com/RunAudit/runaudit-backend/pull/56) | 2026-07-05 | merged | Bump data-handler dashboard lifecycle fix |
+| [#57](https://github.com/RunAudit/runaudit-backend/pull/57) | 2026-08-02 | merged | Audit workbench: typed API and report authority |
 
 </details>
 
@@ -1217,46 +1271,46 @@ _Generated 2026-11-08 12:46 UTC from GitHub PRs authored by `MRiabov`. Regenerat
 
 | PR | Created | State | Title |
 |---:|---|---|---|
-| [#49](https://github.com/abartasec/RunAudit_Frontend/pull/49) | 2026-04-20 | open | [codex] Add Clerk auth migration |
-| [#50](https://github.com/abartasec/RunAudit_Frontend/pull/50) | 2026-04-26 | open | Refresh frontend lockfile |
-| [#51](https://github.com/abartasec/RunAudit_Frontend/pull/51) | 2026-04-26 | closed | [codex] Railway runtime simplification: frontend |
-| [#52](https://github.com/abartasec/RunAudit_Frontend/pull/52) | 2026-04-26 | merged | Repository quality gates: frontend typecheck script |
-| [#53](https://github.com/abartasec/RunAudit_Frontend/pull/53) | 2026-04-26 | open | [codex] Generate OpenAPI frontend client |
-| [#54](https://github.com/abartasec/RunAudit_Frontend/pull/54) | 2026-04-26 | merged | Markdown-first document normalization: frontend |
-| [#55](https://github.com/abartasec/RunAudit_Frontend/pull/55) | 2026-04-26 | merged | Clerk auth boundary: frontend integration |
-| [#56](https://github.com/abartasec/RunAudit_Frontend/pull/56) | 2026-04-27 | closed | Clean stack integration: frontend |
-| [#57](https://github.com/abartasec/RunAudit_Frontend/pull/57) | 2026-04-28 | merged | Clean up frontend Portuguese copy |
-| [#58](https://github.com/abartasec/RunAudit_Frontend/pull/58) | 2026-04-28 | merged | Clean stack integration: Vite app, auditable evaluation UI, and document remediation |
-| [#59](https://github.com/abartasec/RunAudit_Frontend/pull/59) | 2026-06-07 | merged | Auditable gates pipeline: frontend |
-| [#60](https://github.com/abartasec/RunAudit_Frontend/pull/60) | 2026-06-07 | merged | Fix markdown evidence rendering and line numbers |
-| [#61](https://github.com/abartasec/RunAudit_Frontend/pull/61) | 2026-06-07 | merged | Admin control gates and draft autosave UI |
-| [#62](https://github.com/abartasec/RunAudit_Frontend/pull/62) | 2026-06-13 | merged | Document editing remediation: inline findings UI and patch review |
-| [#63](https://github.com/abartasec/RunAudit_Frontend/pull/63) | 2026-06-13 | merged | Frontend Vite TanStack migration |
-| [#64](https://github.com/abartasec/RunAudit_Frontend/pull/64) | 2026-06-13 | merged | Fast mode one-shot: frontend guard |
-| [#65](https://github.com/abartasec/RunAudit_Frontend/pull/65) | 2026-06-13 | merged | Document remediation completion: progress UI and affected reruns |
-| [#66](https://github.com/abartasec/RunAudit_Frontend/pull/66) | 2026-06-14 | merged | Kibo UI migration, AI chat, and audit workflow polish |
-| [#67](https://github.com/abartasec/RunAudit_Frontend/pull/67) | 2026-06-20 | merged | Document source viewer: original markdown switch and PDF overlays |
-| [#68](https://github.com/abartasec/RunAudit_Frontend/pull/68) | 2026-06-20 | merged | Browser push audit completion opt-in |
-| [#69](https://github.com/abartasec/RunAudit_Frontend/pull/69) | 2026-06-20 | merged | Fix detailed report quick action |
-| [#70](https://github.com/abartasec/RunAudit_Frontend/pull/70) | 2026-06-20 | open | Website v0.1 |
-| [#71](https://github.com/abartasec/RunAudit_Frontend/pull/71) | 2026-06-21 | merged | Excel audit evidence: frontend upload and anchors |
-| [#72](https://github.com/abartasec/RunAudit_Frontend/pull/72) | 2026-06-21 | merged | Frontend spreadsheet evidence rendering |
-| [#73](https://github.com/abartasec/RunAudit_Frontend/pull/73) | 2026-06-22 | merged | Retry transient frontend network failures |
-| [#74](https://github.com/abartasec/RunAudit_Frontend/pull/74) | 2026-06-22 | merged | Default new audit type selection |
-| [#75](https://github.com/abartasec/RunAudit_Frontend/pull/75) | 2026-06-22 | merged | Reveal invalid new audit fields on continue |
-| [#76](https://github.com/abartasec/RunAudit_Frontend/pull/76) | 2026-06-22 | merged | Stabilize dashboard processing status |
-| [#77](https://github.com/abartasec/RunAudit_Frontend/pull/77) | 2026-06-22 | merged | Fix wizard navigation history |
-| [#78](https://github.com/abartasec/RunAudit_Frontend/pull/78) | 2026-06-22 | open | Use Clerk testing setup for e2e auth |
-| [#79](https://github.com/abartasec/RunAudit_Frontend/pull/79) | 2026-06-22 | merged | Render audit lifecycle from audit list response |
-| [#80](https://github.com/abartasec/RunAudit_Frontend/pull/80) | 2026-06-23 | merged | Use dashboard audit list endpoint |
-| [#81](https://github.com/abartasec/RunAudit_Frontend/pull/81) | 2026-06-24 | merged | Enable Playwright worker parallelism in CI |
-| [#82](https://github.com/abartasec/RunAudit_Frontend/pull/82) | 2026-06-24 | merged | Rely on backend-owned audit evaluation jobs |
-| [#83](https://github.com/abartasec/RunAudit_Frontend/pull/83) | 2026-07-04 | merged | Fix current evaluation job status display |
-| [#84](https://github.com/abartasec/RunAudit_Frontend/pull/84) | 2026-07-04 | merged | Fix Railway frontend cache mount |
-| [#85](https://github.com/abartasec/RunAudit_Frontend/pull/85) | 2026-07-04 | merged | Use Railway cache key prefix for frontend build |
-| [#86](https://github.com/abartasec/RunAudit_Frontend/pull/86) | 2026-07-04 | merged | Remove frontend Docker cache mount |
-| [#87](https://github.com/abartasec/RunAudit_Frontend/pull/87) | 2026-07-05 | merged | Fix spreadsheet staging viewer latency and highlights |
-| [#88](https://github.com/abartasec/RunAudit_Frontend/pull/88) | 2026-08-02 | merged | Audit workbench: switchable auditor review surface |
+| [#49](https://github.com/RunAudit/RunAudit_Frontend/pull/49) | 2026-04-20 | open | [codex] Add Clerk auth migration |
+| [#50](https://github.com/RunAudit/RunAudit_Frontend/pull/50) | 2026-04-26 | open | Refresh frontend lockfile |
+| [#51](https://github.com/RunAudit/RunAudit_Frontend/pull/51) | 2026-04-26 | closed | [codex] Railway runtime simplification: frontend |
+| [#52](https://github.com/RunAudit/RunAudit_Frontend/pull/52) | 2026-04-26 | merged | Repository quality gates: frontend typecheck script |
+| [#53](https://github.com/RunAudit/RunAudit_Frontend/pull/53) | 2026-04-26 | open | [codex] Generate OpenAPI frontend client |
+| [#54](https://github.com/RunAudit/RunAudit_Frontend/pull/54) | 2026-04-26 | merged | Markdown-first document normalization: frontend |
+| [#55](https://github.com/RunAudit/RunAudit_Frontend/pull/55) | 2026-04-26 | merged | Clerk auth boundary: frontend integration |
+| [#56](https://github.com/RunAudit/RunAudit_Frontend/pull/56) | 2026-04-27 | closed | Clean stack integration: frontend |
+| [#57](https://github.com/RunAudit/RunAudit_Frontend/pull/57) | 2026-04-28 | merged | Clean up frontend Portuguese copy |
+| [#58](https://github.com/RunAudit/RunAudit_Frontend/pull/58) | 2026-04-28 | merged | Clean stack integration: Vite app, auditable evaluation UI, and document remediation |
+| [#59](https://github.com/RunAudit/RunAudit_Frontend/pull/59) | 2026-06-07 | merged | Auditable gates pipeline: frontend |
+| [#60](https://github.com/RunAudit/RunAudit_Frontend/pull/60) | 2026-06-07 | merged | Fix markdown evidence rendering and line numbers |
+| [#61](https://github.com/RunAudit/RunAudit_Frontend/pull/61) | 2026-06-07 | merged | Admin control gates and draft autosave UI |
+| [#62](https://github.com/RunAudit/RunAudit_Frontend/pull/62) | 2026-06-13 | merged | Document editing remediation: inline findings UI and patch review |
+| [#63](https://github.com/RunAudit/RunAudit_Frontend/pull/63) | 2026-06-13 | merged | Frontend Vite TanStack migration |
+| [#64](https://github.com/RunAudit/RunAudit_Frontend/pull/64) | 2026-06-13 | merged | Fast mode one-shot: frontend guard |
+| [#65](https://github.com/RunAudit/RunAudit_Frontend/pull/65) | 2026-06-13 | merged | Document remediation completion: progress UI and affected reruns |
+| [#66](https://github.com/RunAudit/RunAudit_Frontend/pull/66) | 2026-06-14 | merged | Kibo UI migration, AI chat, and audit workflow polish |
+| [#67](https://github.com/RunAudit/RunAudit_Frontend/pull/67) | 2026-06-20 | merged | Document source viewer: original markdown switch and PDF overlays |
+| [#68](https://github.com/RunAudit/RunAudit_Frontend/pull/68) | 2026-06-20 | merged | Browser push audit completion opt-in |
+| [#69](https://github.com/RunAudit/RunAudit_Frontend/pull/69) | 2026-06-20 | merged | Fix detailed report quick action |
+| [#70](https://github.com/RunAudit/RunAudit_Frontend/pull/70) | 2026-06-20 | open | Website v0.1 |
+| [#71](https://github.com/RunAudit/RunAudit_Frontend/pull/71) | 2026-06-21 | merged | Excel audit evidence: frontend upload and anchors |
+| [#72](https://github.com/RunAudit/RunAudit_Frontend/pull/72) | 2026-06-21 | merged | Frontend spreadsheet evidence rendering |
+| [#73](https://github.com/RunAudit/RunAudit_Frontend/pull/73) | 2026-06-22 | merged | Retry transient frontend network failures |
+| [#74](https://github.com/RunAudit/RunAudit_Frontend/pull/74) | 2026-06-22 | merged | Default new audit type selection |
+| [#75](https://github.com/RunAudit/RunAudit_Frontend/pull/75) | 2026-06-22 | merged | Reveal invalid new audit fields on continue |
+| [#76](https://github.com/RunAudit/RunAudit_Frontend/pull/76) | 2026-06-22 | merged | Stabilize dashboard processing status |
+| [#77](https://github.com/RunAudit/RunAudit_Frontend/pull/77) | 2026-06-22 | merged | Fix wizard navigation history |
+| [#78](https://github.com/RunAudit/RunAudit_Frontend/pull/78) | 2026-06-22 | open | Use Clerk testing setup for e2e auth |
+| [#79](https://github.com/RunAudit/RunAudit_Frontend/pull/79) | 2026-06-22 | merged | Render audit lifecycle from audit list response |
+| [#80](https://github.com/RunAudit/RunAudit_Frontend/pull/80) | 2026-06-23 | merged | Use dashboard audit list endpoint |
+| [#81](https://github.com/RunAudit/RunAudit_Frontend/pull/81) | 2026-06-24 | merged | Enable Playwright worker parallelism in CI |
+| [#82](https://github.com/RunAudit/RunAudit_Frontend/pull/82) | 2026-06-24 | merged | Rely on backend-owned audit evaluation jobs |
+| [#83](https://github.com/RunAudit/RunAudit_Frontend/pull/83) | 2026-07-04 | merged | Fix current evaluation job status display |
+| [#84](https://github.com/RunAudit/RunAudit_Frontend/pull/84) | 2026-07-04 | merged | Fix Railway frontend cache mount |
+| [#85](https://github.com/RunAudit/RunAudit_Frontend/pull/85) | 2026-07-04 | merged | Use Railway cache key prefix for frontend build |
+| [#86](https://github.com/RunAudit/RunAudit_Frontend/pull/86) | 2026-07-04 | merged | Remove frontend Docker cache mount |
+| [#87](https://github.com/RunAudit/RunAudit_Frontend/pull/87) | 2026-07-05 | merged | Fix spreadsheet staging viewer latency and highlights |
+| [#88](https://github.com/RunAudit/RunAudit_Frontend/pull/88) | 2026-08-02 | merged | Audit workbench: switchable auditor review surface |
 
 </details>
 
@@ -1265,24 +1319,24 @@ _Generated 2026-11-08 12:46 UTC from GitHub PRs authored by `MRiabov`. Regenerat
 
 | PR | Created | State | Title |
 |---:|---|---|---|
-| [#11](https://github.com/abartasec/data-handler/pull/11) | 2026-04-26 | merged | Integration test guard: data-handler |
-| [#12](https://github.com/abartasec/data-handler/pull/12) | 2026-04-26 | merged | Analytics worker CLI evaluation: data-handler payload contract |
-| [#13](https://github.com/abartasec/data-handler/pull/13) | 2026-04-26 | merged | Repository quality gates: data-handler Ruff pre-commit |
-| [#14](https://github.com/abartasec/data-handler/pull/14) | 2026-04-26 | merged | Markdown-first document normalization: data contract |
-| [#15](https://github.com/abartasec/data-handler/pull/15) | 2026-04-27 | closed | Clean stack integration: data handler |
-| [#16](https://github.com/abartasec/data-handler/pull/16) | 2026-04-28 | merged | Runtime settings centralization: data handler |
-| [#17](https://github.com/abartasec/data-handler/pull/17) | 2026-04-28 | merged | Clean stack integration: revision, proposal, comment, and gate persistence |
-| [#18](https://github.com/abartasec/data-handler/pull/18) | 2026-06-07 | merged | Auditable gates pipeline: data model |
-| [#19](https://github.com/abartasec/data-handler/pull/19) | 2026-06-07 | merged | Persisted gates and audit draft state storage |
-| [#20](https://github.com/abartasec/data-handler/pull/20) | 2026-06-13 | merged | Document editing remediation: revision, proposal, and comment persistence |
-| [#21](https://github.com/abartasec/data-handler/pull/21) | 2026-06-13 | merged | Adopt structlog for data handler logging |
-| [#22](https://github.com/abartasec/data-handler/pull/22) | 2026-06-14 | merged | Framework support: display name registry |
-| [#23](https://github.com/abartasec/data-handler/pull/23) | 2026-06-20 | merged | Document source viewer: artifact descriptors |
-| [#24](https://github.com/abartasec/data-handler/pull/24) | 2026-06-20 | merged | Browser push subscription persistence |
-| [#25](https://github.com/abartasec/data-handler/pull/25) | 2026-06-22 | merged | Fix audit list evaluation lifecycle source of truth |
-| [#26](https://github.com/abartasec/data-handler/pull/26) | 2026-06-23 | merged | Add audit dashboard projection |
-| [#27](https://github.com/abartasec/data-handler/pull/27) | 2026-07-05 | merged | Use current evaluation attempts for audit lifecycle |
-| [#28](https://github.com/abartasec/data-handler/pull/28) | 2026-08-02 | merged | Audit workbench: durable control workpapers |
+| [#11](https://github.com/RunAudit/data-handler/pull/11) | 2026-04-26 | merged | Integration test guard: data-handler |
+| [#12](https://github.com/RunAudit/data-handler/pull/12) | 2026-04-26 | merged | Analytics worker CLI evaluation: data-handler payload contract |
+| [#13](https://github.com/RunAudit/data-handler/pull/13) | 2026-04-26 | merged | Repository quality gates: data-handler Ruff pre-commit |
+| [#14](https://github.com/RunAudit/data-handler/pull/14) | 2026-04-26 | merged | Markdown-first document normalization: data contract |
+| [#15](https://github.com/RunAudit/data-handler/pull/15) | 2026-04-27 | closed | Clean stack integration: data handler |
+| [#16](https://github.com/RunAudit/data-handler/pull/16) | 2026-04-28 | merged | Runtime settings centralization: data handler |
+| [#17](https://github.com/RunAudit/data-handler/pull/17) | 2026-04-28 | merged | Clean stack integration: revision, proposal, comment, and gate persistence |
+| [#18](https://github.com/RunAudit/data-handler/pull/18) | 2026-06-07 | merged | Auditable gates pipeline: data model |
+| [#19](https://github.com/RunAudit/data-handler/pull/19) | 2026-06-07 | merged | Persisted gates and audit draft state storage |
+| [#20](https://github.com/RunAudit/data-handler/pull/20) | 2026-06-13 | merged | Document editing remediation: revision, proposal, and comment persistence |
+| [#21](https://github.com/RunAudit/data-handler/pull/21) | 2026-06-13 | merged | Adopt structlog for data handler logging |
+| [#22](https://github.com/RunAudit/data-handler/pull/22) | 2026-06-14 | merged | Framework support: display name registry |
+| [#23](https://github.com/RunAudit/data-handler/pull/23) | 2026-06-20 | merged | Document source viewer: artifact descriptors |
+| [#24](https://github.com/RunAudit/data-handler/pull/24) | 2026-06-20 | merged | Browser push subscription persistence |
+| [#25](https://github.com/RunAudit/data-handler/pull/25) | 2026-06-22 | merged | Fix audit list evaluation lifecycle source of truth |
+| [#26](https://github.com/RunAudit/data-handler/pull/26) | 2026-06-23 | merged | Add audit dashboard projection |
+| [#27](https://github.com/RunAudit/data-handler/pull/27) | 2026-07-05 | merged | Use current evaluation attempts for audit lifecycle |
+| [#28](https://github.com/RunAudit/data-handler/pull/28) | 2026-08-02 | merged | Audit workbench: durable control workpapers |
 
 </details>
 
@@ -1291,28 +1345,28 @@ _Generated 2026-11-08 12:46 UTC from GitHub PRs authored by `MRiabov`. Regenerat
 
 | PR | Created | State | Title |
 |---:|---|---|---|
-| [#12](https://github.com/abartasec/gap-analysis-engine/pull/12) | 2026-04-26 | merged | Agent workspace materialization and CLI evaluation: gap-analysis-engine |
-| [#13](https://github.com/abartasec/gap-analysis-engine/pull/13) | 2026-04-26 | merged | Analytics worker CLI evaluation: provider execution adapter |
-| [#14](https://github.com/abartasec/gap-analysis-engine/pull/14) | 2026-04-26 | open | [codex] Railway runtime simplification: analytics worker |
-| [#15](https://github.com/abartasec/gap-analysis-engine/pull/15) | 2026-04-26 | merged | Repository quality gates: worker Ruff pre-commit |
-| [#16](https://github.com/abartasec/gap-analysis-engine/pull/16) | 2026-04-26 | open | [codex] Remove Swagger UI compose service |
-| [#17](https://github.com/abartasec/gap-analysis-engine/pull/17) | 2026-04-26 | open | Langfuse LLM observability: worker CLI evaluation tracing |
-| [#18](https://github.com/abartasec/gap-analysis-engine/pull/18) | 2026-04-27 | closed | Clean stack integration: gap analysis engine |
-| [#19](https://github.com/abartasec/gap-analysis-engine/pull/19) | 2026-04-28 | merged | Runtime settings centralization: analytics worker |
-| [#20](https://github.com/abartasec/gap-analysis-engine/pull/20) | 2026-04-28 | merged | Clean stack integration: tool-call evaluation, fast mode, and remediation worker |
-| [#21](https://github.com/abartasec/gap-analysis-engine/pull/21) | 2026-06-07 | merged | Auditable gates pipeline: worker |
-| [#22](https://github.com/abartasec/gap-analysis-engine/pull/22) | 2026-06-07 | merged | Classify compliant evidence ranges |
-| [#23](https://github.com/abartasec/gap-analysis-engine/pull/23) | 2026-06-07 | merged | Admin control gates: scoring override |
-| [#24](https://github.com/abartasec/gap-analysis-engine/pull/24) | 2026-06-13 | merged | Document editing remediation: worker patch proposals and hunk provenance |
-| [#25](https://github.com/abartasec/gap-analysis-engine/pull/25) | 2026-06-13 | merged | Adopt structlog for analytics worker logging |
-| [#26](https://github.com/abartasec/gap-analysis-engine/pull/26) | 2026-06-13 | merged | Fast mode one-shot: worker runtime |
-| [#27](https://github.com/abartasec/gap-analysis-engine/pull/27) | 2026-06-13 | merged | Document remediation completion: worker progress checkpoints |
-| [#28](https://github.com/abartasec/gap-analysis-engine/pull/28) | 2026-06-14 | merged | CSF support: add worker reference profiles |
-| [#29](https://github.com/abartasec/gap-analysis-engine/pull/29) | 2026-06-14 | merged | Framework support: worker prompt registry |
-| [#30](https://github.com/abartasec/gap-analysis-engine/pull/30) | 2026-06-17 | open | Run analytics jobs with Hatchet workflows |
-| [#31](https://github.com/abartasec/gap-analysis-engine/pull/31) | 2026-06-20 | merged | Send browser push audit completion alerts |
-| [#32](https://github.com/abartasec/gap-analysis-engine/pull/32) | 2026-06-21 | merged | Excel audit evidence: worker canonical markdown support |
-| [#33](https://github.com/abartasec/gap-analysis-engine/pull/33) | 2026-07-04 | merged | Log CLI evaluation terminal audit events |
+| [#12](https://github.com/RunAudit/gap-analysis-engine/pull/12) | 2026-04-26 | merged | Agent workspace materialization and CLI evaluation: gap-analysis-engine |
+| [#13](https://github.com/RunAudit/gap-analysis-engine/pull/13) | 2026-04-26 | merged | Analytics worker CLI evaluation: provider execution adapter |
+| [#14](https://github.com/RunAudit/gap-analysis-engine/pull/14) | 2026-04-26 | open | [codex] Railway runtime simplification: analytics worker |
+| [#15](https://github.com/RunAudit/gap-analysis-engine/pull/15) | 2026-04-26 | merged | Repository quality gates: worker Ruff pre-commit |
+| [#16](https://github.com/RunAudit/gap-analysis-engine/pull/16) | 2026-04-26 | open | [codex] Remove Swagger UI compose service |
+| [#17](https://github.com/RunAudit/gap-analysis-engine/pull/17) | 2026-04-26 | open | Langfuse LLM observability: worker CLI evaluation tracing |
+| [#18](https://github.com/RunAudit/gap-analysis-engine/pull/18) | 2026-04-27 | closed | Clean stack integration: gap analysis engine |
+| [#19](https://github.com/RunAudit/gap-analysis-engine/pull/19) | 2026-04-28 | merged | Runtime settings centralization: analytics worker |
+| [#20](https://github.com/RunAudit/gap-analysis-engine/pull/20) | 2026-04-28 | merged | Clean stack integration: tool-call evaluation, fast mode, and remediation worker |
+| [#21](https://github.com/RunAudit/gap-analysis-engine/pull/21) | 2026-06-07 | merged | Auditable gates pipeline: worker |
+| [#22](https://github.com/RunAudit/gap-analysis-engine/pull/22) | 2026-06-07 | merged | Classify compliant evidence ranges |
+| [#23](https://github.com/RunAudit/gap-analysis-engine/pull/23) | 2026-06-07 | merged | Admin control gates: scoring override |
+| [#24](https://github.com/RunAudit/gap-analysis-engine/pull/24) | 2026-06-13 | merged | Document editing remediation: worker patch proposals and hunk provenance |
+| [#25](https://github.com/RunAudit/gap-analysis-engine/pull/25) | 2026-06-13 | merged | Adopt structlog for analytics worker logging |
+| [#26](https://github.com/RunAudit/gap-analysis-engine/pull/26) | 2026-06-13 | merged | Fast mode one-shot: worker runtime |
+| [#27](https://github.com/RunAudit/gap-analysis-engine/pull/27) | 2026-06-13 | merged | Document remediation completion: worker progress checkpoints |
+| [#28](https://github.com/RunAudit/gap-analysis-engine/pull/28) | 2026-06-14 | merged | CSF support: add worker reference profiles |
+| [#29](https://github.com/RunAudit/gap-analysis-engine/pull/29) | 2026-06-14 | merged | Framework support: worker prompt registry |
+| [#30](https://github.com/RunAudit/gap-analysis-engine/pull/30) | 2026-06-17 | open | Run analytics jobs with Hatchet workflows |
+| [#31](https://github.com/RunAudit/gap-analysis-engine/pull/31) | 2026-06-20 | merged | Send browser push audit completion alerts |
+| [#32](https://github.com/RunAudit/gap-analysis-engine/pull/32) | 2026-06-21 | merged | Excel audit evidence: worker canonical markdown support |
+| [#33](https://github.com/RunAudit/gap-analysis-engine/pull/33) | 2026-07-04 | merged | Log CLI evaluation terminal audit events |
 
 </details>
 
@@ -1321,18 +1375,18 @@ _Generated 2026-11-08 12:46 UTC from GitHub PRs authored by `MRiabov`. Regenerat
 
 | PR | Created | State | Title |
 |---:|---|---|---|
-| [#13](https://github.com/abartasec/runaudit-preload/pull/13) | 2026-04-26 | open | [codex] Railway runtime simplification: preload job |
-| [#14](https://github.com/abartasec/runaudit-preload/pull/14) | 2026-04-26 | merged | Repository quality gates: preload Ruff pre-commit |
-| [#15](https://github.com/abartasec/runaudit-preload/pull/15) | 2026-04-26 | merged | Markdown-first document normalization: preload |
-| [#16](https://github.com/abartasec/runaudit-preload/pull/16) | 2026-04-27 | closed | Clean stack integration: preload |
-| [#17](https://github.com/abartasec/runaudit-preload/pull/17) | 2026-04-28 | merged | Runtime settings centralization: preload |
-| [#18](https://github.com/abartasec/runaudit-preload/pull/18) | 2026-04-28 | merged | Clean stack integration: ISO gate preload and human-edit protection |
-| [#19](https://github.com/abartasec/runaudit-preload/pull/19) | 2026-06-07 | merged | Admin control gates preload: seeded ISO gates and human-edit protection |
-| [#20](https://github.com/abartasec/runaudit-preload/pull/20) | 2026-06-13 | merged | Adopt structlog for preload logging |
-| [#21](https://github.com/abartasec/runaudit-preload/pull/21) | 2026-06-14 | merged | CSF support: seed framework control gates |
-| [#22](https://github.com/abartasec/runaudit-preload/pull/22) | 2026-06-14 | merged | DORA/GDPR support: add EUR-Lex source texts |
-| [#23](https://github.com/abartasec/runaudit-preload/pull/23) | 2026-06-17 | merged | Align CSF controls with gate seed |
-| [#24](https://github.com/abartasec/runaudit-preload/pull/24) | 2026-06-17 | open | Use readable PCI DSS and SOC 2 control labels |
+| [#13](https://github.com/RunAudit/runaudit-preload/pull/13) | 2026-04-26 | open | [codex] Railway runtime simplification: preload job |
+| [#14](https://github.com/RunAudit/runaudit-preload/pull/14) | 2026-04-26 | merged | Repository quality gates: preload Ruff pre-commit |
+| [#15](https://github.com/RunAudit/runaudit-preload/pull/15) | 2026-04-26 | merged | Markdown-first document normalization: preload |
+| [#16](https://github.com/RunAudit/runaudit-preload/pull/16) | 2026-04-27 | closed | Clean stack integration: preload |
+| [#17](https://github.com/RunAudit/runaudit-preload/pull/17) | 2026-04-28 | merged | Runtime settings centralization: preload |
+| [#18](https://github.com/RunAudit/runaudit-preload/pull/18) | 2026-04-28 | merged | Clean stack integration: ISO gate preload and human-edit protection |
+| [#19](https://github.com/RunAudit/runaudit-preload/pull/19) | 2026-06-07 | merged | Admin control gates preload: seeded ISO gates and human-edit protection |
+| [#20](https://github.com/RunAudit/runaudit-preload/pull/20) | 2026-06-13 | merged | Adopt structlog for preload logging |
+| [#21](https://github.com/RunAudit/runaudit-preload/pull/21) | 2026-06-14 | merged | CSF support: seed framework control gates |
+| [#22](https://github.com/RunAudit/runaudit-preload/pull/22) | 2026-06-14 | merged | DORA/GDPR support: add EUR-Lex source texts |
+| [#23](https://github.com/RunAudit/runaudit-preload/pull/23) | 2026-06-17 | merged | Align CSF controls with gate seed |
+| [#24](https://github.com/RunAudit/runaudit-preload/pull/24) | 2026-06-17 | open | Use readable PCI DSS and SOC 2 control labels |
 
 </details>
 
@@ -1341,11 +1395,11 @@ _Generated 2026-11-08 12:46 UTC from GitHub PRs authored by `MRiabov`. Regenerat
 
 | PR | Created | State | Title |
 |---:|---|---|---|
-| [#1](https://github.com/abartasec/runaudit-infrastructure/pull/1) | 2026-04-26 | open | [codex] Railway runtime simplification: infrastructure ownership docs |
-| [#2](https://github.com/abartasec/runaudit-infrastructure/pull/2) | 2026-04-26 | merged | Repository quality gates: infrastructure Ruff pre-commit |
-| [#3](https://github.com/abartasec/runaudit-infrastructure/pull/3) | 2026-04-26 | open | [codex] Remove Swagger UI runtime stack |
-| [#4](https://github.com/abartasec/runaudit-infrastructure/pull/4) | 2026-04-27 | closed | Clean stack integration: infrastructure |
-| [#5](https://github.com/abartasec/runaudit-infrastructure/pull/5) | 2026-04-28 | merged | Clean stack integration: Railway runtime and evaluation configuration |
+| [#1](https://github.com/RunAudit/runaudit-infrastructure/pull/1) | 2026-04-26 | open | [codex] Railway runtime simplification: infrastructure ownership docs |
+| [#2](https://github.com/RunAudit/runaudit-infrastructure/pull/2) | 2026-04-26 | merged | Repository quality gates: infrastructure Ruff pre-commit |
+| [#3](https://github.com/RunAudit/runaudit-infrastructure/pull/3) | 2026-04-26 | open | [codex] Remove Swagger UI runtime stack |
+| [#4](https://github.com/RunAudit/runaudit-infrastructure/pull/4) | 2026-04-27 | closed | Clean stack integration: infrastructure |
+| [#5](https://github.com/RunAudit/runaudit-infrastructure/pull/5) | 2026-04-28 | merged | Clean stack integration: Railway runtime and evaluation configuration |
 
 </details>
 
@@ -1400,5 +1454,6 @@ _Generated 2026-11-08 12:46 UTC from GitHub PRs authored by `MRiabov`. Regenerat
 </details>
 
 <!-- END GENERATED: PR INVENTORY -->
+
 
 
