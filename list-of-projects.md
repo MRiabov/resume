@@ -42,7 +42,7 @@ it is the strongest single piece of evidence in this file for freelance or
 contract positioning. It also sits in the same niche as RunAudit — both are
 document-heavy, regulated review work where a wrong answer is expensive.
 
-### Nyle AI — `math.nyle.ai` (486 PRs) and `Nyle_Frontend` (12)
+### Nyle AI — `math.nyle.ai` (489 PRs) and `Nyle_Frontend` (12)
 
 A Python analytics and ML platform for Amazon sellers, worked on from May to
 October 2026. The PR titles are unusually descriptive, so the index is a
@@ -57,12 +57,16 @@ intent expansion, and agent-to-agent handoffs. Representative PRs: #268,
 #390, #415, #421, #448, #501, #519, #551, #622, #695, #721, #808, #813, #837.
 
 The v1 weekly research shipped (#388, #390, #421, #422, #424). The final redo
-was never PR'd; the code and docs are at
-`/home/maksym/Work/job/worktrees/math.nyle.ai/redo-product-launch/math.nyle.ai`.
-Read `docs/current/product-launch-opportunities.md` (PRD),
-`docs/current/product-launch-opportunities-implementation.md` (technical
-design) and `docs/current/product-launch-executive-summary.md` (customer
-summary). The redo is substantially larger than the shipped v1:
+was built off-PR and its documentation was then merged on its own
+(#1810, 2026-11-27: the PRD/PLAN/ADR design of record, pipeline specs,
+production-transfer plans, and the manual workbook with its run evidence).
+The production-transfer half is PR #1812: a draft, 100 commits, open since
+2026-11-27, which replaces the old `product_launch_opportunities` engine, the
+scraper client and the buffer. Read `docs/plans/product-launch/**` on the
+default branch for the design, and
+`docs/current/product-launch-opportunities.md` in
+`/home/maksym/Work/job/worktrees/math.nyle.ai/redo-product-launch/math.nyle.ai`
+for the earlier tree. The redo is substantially larger than the shipped v1:
 
 - two-stage workflow: cheap weekly discovery across all sellers, then bounded
   deep research only for shortlisted opportunities;
@@ -77,12 +81,15 @@ summary). The redo is substantially larger than the shipped v1:
   deterministic fallback, scraper-verified evidence, audit metadata and PDF
   rendering.
 
-**Why there is no PR:** the company was capital-constrained, so the redo was
-not merged. Instead, Maksym delivered the reports to customers on a
-paid-per-report basis. That is a commercial outcome, not an abandoned branch.
-Keep the capital context in this inventory; do not put the company's financial
-situation on a CV. The defensible CV claim is that the reports were delivered
-to customers for a per-report fee.
+**How it shipped:** the company was capital-constrained, so the redo never ran
+as a merged production pipeline in the engagement window. The documentation and
+manual workbook are merged (#1810) and the production transfer is a ready draft
+(#1812), while Maksym delivered the reports to customers on a paid-per-report
+basis. That is a commercial outcome plus an open handover branch, not an
+abandoned project. Keep the capital context in this inventory; do not put the
+company's financial situation on a CV. The defensible CV claim is that the
+reports were delivered to customers for a per-report fee, with the design of
+record merged into the repository.
 
 **Insights engine.** Deterministic, precomputed "non-obvious facts" about an
 account, channelled into structured dashboard responses, then rendered into
@@ -135,26 +142,40 @@ sponsored display, listing media, Subscribe & Save, B2B pricing). Ten were
 closed rather than merged, so treat them as prototypes and API foundations,
 not shipped features.
 
-### RunAudit — monorepo (174 PRs) plus the split-service stack (~168 PRs)
+### RunAudit — monorepo (225 PRs) plus the split-service stack (~168 PRs)
 
 There are two distinct eras, and they support different CV claims.
 
-**Current monorepo, September–November 2026 (`abartasec/runaudit`).** An
+**Current monorepo, September–December 2026 (`RunAudit/runaudit`).** An
 audit workbench for security firms: audit navigation, fieldwork hubs, control
 tests, observations, workpapers, reviewer workflows, evidence requests,
 notification centre, and administration. Strong evidence for regulated data
 handling:
 
 - evidence ingestion, classification, and per-document testing stages (#112,
-  #136, #159, #165, #261, #284);
-- workpapers and sign-off (#102, #105, #161, #237);
-- control-test runtime and failure surfacing (#276, #280, #281, #283);
+  #136, #159, #165, #261, #284), including interview transcripts as evidence
+  for both testing stages (#327);
+- workpapers and sign-off (#102, #105, #161, #237), and AI observations read
+  in the workpaper's own field order (#331);
+- control-test runtime and failure surfacing (#276, #280, #281, #283), where
+  each control now completes as one unit so a single failed unit never blocks
+  the run (#303, #304, #305), and provider failures are contained and retried
+  instead of dropped (#301, #302);
+- cloud review as a second evidence path: criterion-level cloud predicates, a
+  cloud reading model, and a terminal agent v1 running alongside the
+  deterministic predicate engine (#325, #326, #329, #330, #331);
 - typed persistence replacing payload JSONB (#284), timestamptz (#72), and a
   persistence-shape ratchet that blocks new freeform-dict debt (#74, #94);
-- EU-hosted LLM gateway (#271) and provider credential checks (#194);
+- EU-hosted LLM gateway (#271), provider credential checks (#194), and
+  read-only portal tokens for evidence requests and cloud review (#333);
 - Hatchet orchestration (#127) and an evaluation corpus generator (#128, #133);
+- reporting: a director-facing narrative contract over typed report facts
+  (#314; the contract itself is #320, open) and the report provider named on
+  the worker (#309);
+- notification centre with a dispatcher, preferences, push and email (#282),
+  where a run announcement does not wait for the report deck (#307);
 - CI/CD, staging, accessibility, and infrastructure hardening (#70, #103,
-  #139, #149, #223).
+  #139, #149, #223), on a regular develop → main release cadence (#319, #338).
 
 **Split-service stack, April–August 2026.** Backend, frontend, data-handler,
 gap-analysis engine, preload, infrastructure, specs, and devtools. This era
@@ -314,7 +335,7 @@ confidence label with the number; do not upgrade a ballpark into a measurement.
 |---|---|---|
 | Nyle — ads optimisation | Former CV claim: $400K+ in budget reallocations, $160K+ incremental profit | Retired from the CVs (projected/estimated); do not reintroduce without Maksym's confirmation |
 | Nyle — missing targets | ~$90K in sales at high advertising efficiency (~$22.5K ad spend) over the last five months | Colleague-reported ballpark (Nov 2026); not a measured attribution |
-| Nyle — product launch | Business-plan-style reports used by internal teams and delivered to customers on a paid-per-report basis | Final redo built and documented; never PR'd because the company was capital-constrained |
+| Nyle — product launch | Business-plan-style reports used by internal teams and delivered to customers on a paid-per-report basis | Design of record and manual workbook merged (#1810); production transfer is an open draft with 100 commits (#1812) |
 | Nyle — insights | Business owners use weekly profit and waste findings to act | Qualitative; no metric |
 | RunAudit — document review | Auditors complete ISO 27001 / NIST CSF workflows ~3x faster | Stated in the CV; confirm |
 | RunAudit — evidence and workpapers | Auditors review source-anchored evidence and sign off workpapers | Product capability; no external metric |
@@ -338,6 +359,7 @@ CV-ready phrasing for the missing-targets result:
 | Missing-target recommendations produced real sales | Nyle #283, #420, #578, #626, #660, #692; `~$90K sales at high advertising efficiency` is colleague-reported (ballpark) |
 | Reproducible big-data analytics | Nyle #248, #462, #785–#787, #921 |
 | Evidence traceability and audit-grade documentation | RunAudit #102, #112, #161, #165, #261, #284 |
+| Criterion-level cloud review with a deterministic predicate engine | RunAudit #325, #326, #329, #330, #331 (terminal agent v1 is #329) |
 | LLM document review, ~3x faster audits | RunAudit #27, #35, #48; metric comes from resume history, not a PR |
 | Imaging at whole-slide-like scale | personal `wire-seg-hr-impl` / `WireSegHR` (a paper reproduction); not in the company repos |
 | Delivered an auditable deep-research agent for a paying client | client clinical-trial POC: `backend/eval/` harness, `docs/features/licensing_profile/eval-knowledge-base.md`, `docs/reference/client-requirements/` |
@@ -437,7 +459,10 @@ any single euro figure as an estimate.
   session.** It is still Maksym's work; do not treat it as a different author.
 - **PR dates are not employment dates.** Nyle's first PR is 2026-05-01 while
   the CV says April 2026; RunAudit split-repo activity (April–August) overlaps
-  the Nyle period. Use the CV's employment dates in applications.
+  the Nyle period. Use the CV's employment dates in applications. Nyle's last
+  three PRs (#1758, #1810, #1812) are dated 2026-11-23 → 11-27, after the
+  October end date the CV uses; they are product-launch documentation and the
+  production-transfer draft, not a second employment period.
 - **Company repos are private.** Links only resolve for accounts with access.
 - **Client work and personal projects have their own sections above.** The
   clinical-trial POC is paid client work with a commercial price and its own
@@ -450,7 +475,7 @@ any single euro figure as an estimate.
 
 <!-- BEGIN GENERATED: PR INVENTORY -->
 
-_Generated 2026-12-12 16:31 UTC from GitHub PRs authored by `MRiabov`. Regenerate with `python3 scripts/generate_list_of_projects.py`._
+_Generated 2026-12-12 16:34 UTC from GitHub PRs authored by `MRiabov`. Regenerate with `python3 scripts/generate_list_of_projects.py`._
 
 ## PR totals
 
@@ -989,7 +1014,7 @@ _Generated 2026-12-12 16:31 UTC from GitHub PRs authored by `MRiabov`. Regenerat
 393 PRs. Repositories are listed in the order they are configured in the generator.
 
 <details>
-<summary><b>abartasec/runaudit</b> — 225 PRs (217 merged, 4 open, 4 closed), 2026-09-17 → 2026-12-02</summary>
+<summary><b>RunAudit/runaudit</b> — 225 PRs (217 merged, 4 open, 4 closed), 2026-09-17 → 2026-12-02</summary>
 
 | PR | Created | State | Title |
 |---:|---|---|---|
@@ -1222,7 +1247,7 @@ _Generated 2026-12-12 16:31 UTC from GitHub PRs authored by `MRiabov`. Regenerat
 </details>
 
 <details>
-<summary><b>abartasec/runaudit-backend</b> — 37 PRs (29 merged, 6 open, 2 closed), 2026-04-13 → 2026-08-02</summary>
+<summary><b>RunAudit/runaudit-backend</b> — 37 PRs (29 merged, 6 open, 2 closed), 2026-04-13 → 2026-08-02</summary>
 
 | PR | Created | State | Title |
 |---:|---|---|---|
@@ -1267,7 +1292,7 @@ _Generated 2026-12-12 16:31 UTC from GitHub PRs authored by `MRiabov`. Regenerat
 </details>
 
 <details>
-<summary><b>abartasec/RunAudit_Frontend</b> — 40 PRs (33 merged, 5 open, 2 closed), 2026-04-20 → 2026-08-02</summary>
+<summary><b>RunAudit/RunAudit_Frontend</b> — 40 PRs (33 merged, 5 open, 2 closed), 2026-04-20 → 2026-08-02</summary>
 
 | PR | Created | State | Title |
 |---:|---|---|---|
@@ -1315,7 +1340,7 @@ _Generated 2026-12-12 16:31 UTC from GitHub PRs authored by `MRiabov`. Regenerat
 </details>
 
 <details>
-<summary><b>abartasec/data-handler</b> — 18 PRs (17 merged, 1 closed), 2026-04-26 → 2026-08-02</summary>
+<summary><b>RunAudit/data-handler</b> — 18 PRs (17 merged, 1 closed), 2026-04-26 → 2026-08-02</summary>
 
 | PR | Created | State | Title |
 |---:|---|---|---|
@@ -1341,7 +1366,7 @@ _Generated 2026-12-12 16:31 UTC from GitHub PRs authored by `MRiabov`. Regenerat
 </details>
 
 <details>
-<summary><b>abartasec/gap-analysis-engine</b> — 22 PRs (17 merged, 4 open, 1 closed), 2026-04-26 → 2026-07-04</summary>
+<summary><b>RunAudit/gap-analysis-engine</b> — 22 PRs (17 merged, 4 open, 1 closed), 2026-04-26 → 2026-07-04</summary>
 
 | PR | Created | State | Title |
 |---:|---|---|---|
@@ -1371,7 +1396,7 @@ _Generated 2026-12-12 16:31 UTC from GitHub PRs authored by `MRiabov`. Regenerat
 </details>
 
 <details>
-<summary><b>abartasec/runaudit-preload</b> — 12 PRs (9 merged, 2 open, 1 closed), 2026-04-26 → 2026-06-17</summary>
+<summary><b>RunAudit/runaudit-preload</b> — 12 PRs (9 merged, 2 open, 1 closed), 2026-04-26 → 2026-06-17</summary>
 
 | PR | Created | State | Title |
 |---:|---|---|---|
@@ -1391,7 +1416,7 @@ _Generated 2026-12-12 16:31 UTC from GitHub PRs authored by `MRiabov`. Regenerat
 </details>
 
 <details>
-<summary><b>abartasec/runaudit-infrastructure</b> — 5 PRs (2 merged, 2 open, 1 closed), 2026-04-26 → 2026-04-28</summary>
+<summary><b>RunAudit/runaudit-infrastructure</b> — 5 PRs (2 merged, 2 open, 1 closed), 2026-04-26 → 2026-04-28</summary>
 
 | PR | Created | State | Title |
 |---:|---|---|---|
@@ -1454,6 +1479,3 @@ _Generated 2026-12-12 16:31 UTC from GitHub PRs authored by `MRiabov`. Regenerat
 </details>
 
 <!-- END GENERATED: PR INVENTORY -->
-
-
-
