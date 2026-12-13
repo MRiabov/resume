@@ -34,6 +34,9 @@
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \usepackage{graphicx}
+% Portfolio screenshots live in AI_Engineer/images; resolve from this directory
+% and from AI_Engineer/ (the Makefile's build cwd).
+\graphicspath{{../../images/}{images/}}
 \ifdefined\pdfglyphtounicode
   \input{glyphtounicode}
 \fi
@@ -243,13 +246,13 @@ learning, and analytics pipelines processing hundreds of gigabytes of data.
 \begin{minipage}[t]{0.42\textwidth}
   \vspace{0pt}
   \centering
-  \portfolioImage{0.78\linewidth}{images/Insights-redacted.png}
+  \portfolioImage{0.78\linewidth}{Insights-redacted.png}
   \vspace{0.10in}
   \portfolioCaption{An analytics tool that helps business owners gain insight into underperforming and loss-making areas of their business and helps them take action that will lead them to profit.}
 
   \vspace{0.34in}
   \centering
-  \portfolioImage{0.82\linewidth}{images/Run Audit window.png}
+  \portfolioImage{0.82\linewidth}{Run Audit window.png}
   \vspace{0.10in}
   \portfolioCaption{\textbf{Run Audit:} An AI-assisted compliance workspace that evaluates security documentation against frameworks including CSF, ISO 27001, GDPR, and DORA. It identifies missing or non-compliant evidence, helping auditors complete workflows three times faster and uncover issues previously missed.}
 \end{minipage}%
@@ -257,13 +260,13 @@ learning, and analytics pipelines processing hundreds of gigabytes of data.
 \begin{minipage}[t]{0.53\textwidth}
   \vspace{0pt}
   \centering
-  \portfolioImage{0.97\linewidth}{images/missing targets.png}
+  \portfolioImage{0.97\linewidth}{missing targets.png}
   \vspace{0.10in}
   \portfolioCaption{\textbf{Missing targets:} I've built a system to find advertising opportunities on Amazon and Google. The image shows the keywords and competitor products (asin="...") to advertise on as well as expected sales from the advertising placement (missing target). There are hundreds of high-quality missing targets, in this case for a top-ranked cushion seller.}
 
   \vspace{0.34in}
   \centering
-  \portfolioImage{0.78\linewidth}{images/02-market-economics-stem-coding-robot.pdf}
+  \portfolioImage{0.78\linewidth}{02-market-economics-stem-coding-robot.pdf}
   \vspace{0.10in}
   \portfolioCaption{\textbf{Product launch:} A research system that evaluates market demand, competitors, unit economics, compliance requirements, and technical constraints to recommend viable products for launch on Amazon. The image shows an excerpt from a 14-page report produced for customers expanding their product portfolios.}
 \end{minipage}
