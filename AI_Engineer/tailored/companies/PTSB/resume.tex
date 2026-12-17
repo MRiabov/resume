@@ -1,0 +1,247 @@
+% CV-NAME: Maksym Riabov - Data and AI Engineer (PTSB)
+% =====================================================================
+% PTSB — Technology, Data & Analytics Graduate Programmes 2027
+% Copy of AI_Engineer/resume.tex. Comments only; resume text unchanged.
+%
+% Facts from the 2027 role profile:
+%   - Deadline 18/10/2026. Start 01/09/2027. 24-month fixed-term contract.
+%   - Based St. Stephen's Green (or Cork Airport Business Park), hybrid.
+%   - Three streams: Technology & Digital Innovation; Risk Data Analytics
+%     & Modelling; Data & Analytics (Central Data Office).
+%   - CDO stream covers analytics/AI, data engineering, data governance,
+%     data architecture and enterprise-wide data capabilities.
+%   - Requirements: graduating 2027 / graduated 2026; 2:1 (60-69%) Level 8
+%     or on track; unrestricted right to work in ROI for Sep 2027-Sep 2029.
+%   - Values: Customer Focus, United, Straightforward, Courageous, Open.
+%   - Application tip from PTSB: say why PTSB and why this programme.
+%
+% Positioning recommendation:
+%   Primary stream = Data & Analytics (CDO): closest to your actual work
+%   (AI/analytics on ClickHouse/PostgreSQL, evaluation, deployment).
+%   Secondary = Risk Data Analytics & Modelling: viable because of the
+%   audit/compliance work (CSF, ISO 27001, GDPR, DORA) plus the
+%   Economics & Statistics degree, but it needs different emphasis.
+% =====================================================================
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\ifdefined\pdfglyphtounicode
+  \input{glyphtounicode}
+\fi
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{8pt}
+
+\addtolength{\oddsidemargin}{-0.58in}
+\addtolength{\evensidemargin}{-0.58in}
+\addtolength{\textwidth}{1.16in}
+\addtolength{\topmargin}{-0.52in}
+\addtolength{\textheight}{1.18in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}
+  {\vspace{-5pt}\scshape\raggedright\large}
+  {}{0em}{}[\color{black}\titlerule\vspace{-6pt}]
+
+\ifdefined\pdfgentounicode
+  \pdfgentounicode=1
+\fi
+
+\newcommand{\resumeItem}[1]{\item\small{#1\vspace{-2pt}}}
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+    \small\textbf{#1} & \small #2 \\
+  \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.15em,itemsep=0pt,topsep=3pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+  {\Huge\scshape\textbf{Maksym Riabov}}\\[-1pt]
+  {\large\textbf{AI Engineer}}\\[3pt]
+  \small
+  Dublin, Ireland $|$
+  +353 89 948 5670 $|$
+  \href{mailto:max@maxriabov.com}{\underline{max@maxriabov.com}} $|$
+  \href{https://linkedin.com/in/maksym-riabov}{\underline{LinkedIn}} $|$
+  \href{https://maxriabov.com}{\underline{maxriabov.com}} $|$
+  Stamp 4
+  % PTSB: "Stamp 4" already meets their "no sponsorship" rule, but a
+  % screener may not decode it. Consider "Stamp 4 - full work rights"
+  % (verify wording) so the eligibility box is unambiguous.
+\end{center}
+
+\section{Summary}
+% PTSB: this is the highest-leverage section and it currently reads like
+% an ad-tech/AI startup CV. PTSB is a regulated retail/SME bank; the
+% summary should lead with data/analytics + AI used for business
+% decisions, and add one line on how you work (customer focus, clear
+% communication, owning delivery). Suggested shape (do not copy
+% verbatim, keep it true to you):
+%   1) who you are: AI/Data Engineer finishing an MSc in AI at NCI;
+%   2) what you have done: production analytics and AI in data-heavy
+%      environments (ClickHouse/PostgreSQL, Python, SQL) and evaluation;
+%   3) business outcome: insights that changed decisions (keep the
+%      $90K-in-five-months proof point - it is rare for a graduate);
+%   4) why PTSB: customer-focused, regulated, data/AI transformation.
+% Drop or compress "Amazon advertising" in the opening sentence; mention
+% it later as the domain, not the identity. Avoid over-claiming "2+
+% years" if the programme expects 2026/2027 graduates - it is fine, but
+% frame it as experience alongside study.
+{\small
+AI Engineer with 1 year of experience building production LLM agents, optimization systems,
+and working with Big Data applications. Currently developing Amazon advertising and product optimization
+systems at Nyle AI; recommendations generated \$90K in sales at high advertising efficiency in
+five months. Experienced in Python, LLM evaluation and orchestration, machine
+learning, and analytics pipelines. Engineered systems that evaluate banking, compliance and data governance standards such as ISA 315, GDPR, and DORA.
+}
+
+\section{Skills}
+\begin{itemize}[leftmargin=0pt,label={}]
+  \small\item{
+    \textbf{Languages:} Python, TypeScript, SQL, Java \\
+    \textbf{AI/ML:} Data analytics, Machine learning, LLM systems, ML models evaluation \\
+    \textbf{Data \& Infrastructure:} PostgreSQL, Pandas/Polars, ClickHouse (similar to Snowflake DB), FastAPI, Docker,
+    Kubernetes, durable workflow orchestration (similar to Apache Airflow), microservices, observability, CI/CD \\
+    \textbf{Soft Skills:} Project management, product management, product design \\
+    \textbf{Coding agents:} Strong but thoughtful use of coding agents (used since 2023).
+    % PTSB: the role profile names data engineering, governance, data
+    % architecture and enterprise data, and "data-driven decision-making".
+    % Add only skills you genuinely have, e.g. data modelling/dimensional
+    % modelling, ETL/ELT, data quality, data governance, metadata, lineage,
+    % Power BI/Tableau, Azure/Snowflake/Databricks, SQL Server. Do not pad.
+    % Also consider moving SQL and data engineering up: for a bank they are
+    % more relevant than TypeScript/web scraping. "Responsible AI" /
+    % model evaluation / model risk is worth naming if you can defend it.
+  }
+\end{itemize}\vspace{-8pt}
+
+\section{Experience}
+\resumeSubHeadingListStart
+    \resumeProjectHeading
+        {AI Engineer \& Product lead $|$ \textit{Run Audit}}{October 2026 -- Ongoing}
+    % PTSB: strong evidence for "United" (leading three engineers) and
+    % "Courageous" (owning product decisions with non-technical founders).
+    % Make the stakeholder/business language explicit: "translating
+    % requirements across technical and non-technical stakeholders" is
+    % already there - keep it, it matches the job's "establish and
+    % maintain professional relationships with a wide range of
+    % stakeholders". Consider adding scale (users/clients) if real.
+    \resumeItemListStart
+        \resumeItem{Building a full suite for security auditing profession to conduct audit faster.}
+        \resumeItem{Defining product design across numerous features; translating non-technical co-founders' requirements into designs and shipped product.}
+        \resumeItem{Overseeing, managing work of three AI/backend engineers (experienced and interns).}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {AI/ML, Data Engineer $|$ \textit{Nyle AI}}{April 2026 -- October 2026}
+  % PTSB: this is your most substantial data role, but every bullet is
+  % framed as profit. Keep the numbers, then add the banking-relevant
+  % angle: data quality/validation, decision support for non-technical
+  % users, stakeholder communication, production monitoring, and working
+  % within business constraints. The "deployed analytics agents helping
+  % business owners identify profit opportunities" bullet is close to
+  % PTSB's "data-driven insights" language; lead with that idea.
+  \resumeItemListStart
+    \resumeItem{Built and deployed Amazon advertising optimization systems that generated \$90K in
+    sales at high advertising efficiency in five months.}
+    \resumeItem{Developed a market research forecasting system combining market analysis, compliance evaluation, and financial modelling to identify and disprove commercially viable products to launch. The products were found viable by sellers and were launched.}
+    \resumeItem{Deployed systems including SQL and LLM agents helping business owners identify weekly profit opportunities and reduce waste across advertising, pricing, and inventory.}
+    \resumeItem{Designed cost-efficient analytics pipelines processing hundreds of gigabytes of
+    SQL data.}
+    \resumeItem{Owned AI features end to end, from requirements and data pipelines through experimentation, evaluation,
+    deployment, monitoring, and iteration.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {AI Engineer $|$ \textit{Run Audit}}{January 2026 -- April 2026}
+  % PTSB: this is your best direct bridge to a bank. Name the frameworks
+  % here (CSF, ISO 27001, GDPR, DORA) because regulatory compliance is
+  % core to PTSB. Rewrite
+  % "bringing appeal to users and potential investors" as user/stakeholder
+  % outcomes; as written it sounds like visual design, not engineering.
+  % This role is also the strongest evidence for the Risk Data Analytics &
+  % Modelling stream - quantify accuracy/coverage/false positives if known.
+  \resumeItemListStart
+    \resumeItem{Built a LLM pipeline and a tool for assisting security auditors speed up document and policy review in organizations, enabling higher auditor efficiency.}
+    \resumeItem{Enabled faster audit across frameworks of CSF, ISO 27001, GDPR and DORA for security auditors.}
+
+    \resumeItem{Redesigned the application bringing appeal to users and potential investors (see https://runaudit.dev).}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {Software Engineer Intern $|$ \textit{Pantheon Tech}}{November 2022 -- February 2023}
+  % PTSB: keep this - microservices, PostgreSQL and reliability/operational
+  % visibility are relevant to a bank's technology estate. It also shows
+  % you can work in an established engineering team, not only startups.
+  \resumeItemListStart
+    \resumeItem{Co-developed a distributed platform for monitoring and managing on-premises data-centre infrastructure.}
+    \resumeItem{Built a high-throughput Java and PostgreSQL pipeline within a microservice architecture
+    to improve server reliability and operational visibility.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {National College of Ireland $|$ \textit{M.Sc. Artificial Intelligence (First-Class predicted)}}
+    {January 2026 -- February 2027}
+  \resumeItem{\textbf{Relevant modules:} Data Analytics for AI, Data Governance and Ethics, Engineering and Evaluating AI, Machine Learning.}
+  % PTSB: this satisfies "graduating in 2027" and the Dublin location.
+  % The predicted First-Class is stated because PTSB screens on it and an omitted
+  % grade can look like a gap. Add a relevant module/thesis line only if it
+  % maps to analytics, data engineering, statistics or AI governance.
+  \resumeProjectHeading
+    {Matej Bel University $|$ \textit{B.Sc. Economics \& Statistics} $|$ Banska Bystrica, Slovakia}
+    {September 2021 -- May 2024}
+  % PTSB: Economics & Statistics is a genuine differentiator for a bank,
+  % especially for the Risk Data Analytics & Modelling stream. Consider
+  % surfacing econometrics/statistics/risk coursework here. State the
+  % award/grade if it meets the 2:1 threshold.
+\resumeSubHeadingListEnd
+
+% ---------------------------------------------------------------------
+% PTSB values - evidence to use in the CV and application form
+% (do not just list the words; attach each to something you did):
+%   Customer Focus   -> analytics/audit tools that made non-technical
+%                       users' decisions faster and clearer.
+%   United           -> led three engineers; translated between founders
+%                       and technical team; worked in established teams.
+%   Straightforward  -> clear evaluation, reproducible benchmarks,
+%                       explainable recommendations; plain-language
+%                       reporting to business owners.
+%   Courageous       -> owned AI features end to end; joined early-stage
+%                       products; challenged/redesigned how work was done.
+%   Open             -> evaluation-driven iteration, monitoring,
+%                       learning from failure; inclusive collaboration.
+%
+% Final checks before editing:
+%   - Pick one stream (recommend Data & Analytics, CDO) and mirror its
+%     exact language in the summary and first bullets.
+%   - Every PTSB keyword you add must be defensible in interview.
+%   - Keep the CV to one page.
+%   - Deadline is 18/10/2026; the application form, not the CV, is the
+%     right place for the full "why PTSB / why this programme" story.
+% ---------------------------------------------------------------------
+\end{document}

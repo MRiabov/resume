@@ -13,6 +13,14 @@ watch:
 clean:
 	cd $(LATEX_DIR) && latexmk -c $(LATEX_MAIN)
 
+# Build a tailored CV under its display name, e.g.
+#   make cv DIR=roles/ai-llm-focused
+#   make cv ALL=1
+.PHONY: cv
+cv:
+	@if [ "$(ALL)" = "1" ]; then python3 scripts/build_cv.py --all; \
+	else python3 scripts/build_cv.py $(DIR); fi
+
 .PHONY: projects
 projects:
 	python3 scripts/generate_list_of_projects.py
