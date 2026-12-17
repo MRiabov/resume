@@ -1,7 +1,7 @@
 # US companies in Ireland that hire ML or backend engineers
 
-Built for two CVs: `AI_Engineer/tailored/roles/ml-focused/` and
-`AI_Engineer/tailored/roles/ai-llm-focused/`. Date: November 2026.
+Built for two CVs: `AI_Engineer/tailored/ml-focused/` and
+`AI_Engineer/tailored/backend/`. Date: November 2026.
 
 Companion data: `targets/us-companies-ireland.csv` (one row per company).
 
