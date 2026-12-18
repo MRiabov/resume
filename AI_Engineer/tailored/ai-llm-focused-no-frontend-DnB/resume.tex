@@ -11,6 +11,7 @@
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \usepackage{graphicx}
+\usepackage{fontawesome5}
 \ifdefined\pdfglyphtounicode
   \input{glyphtounicode}
 \fi
@@ -51,6 +52,7 @@
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.1em,itemsep=0pt,topsep=3pt,label={\textbullet}]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\caseLink}[1]{\hspace{0.25em}\href{#1}{\raisebox{0.45ex}{\scriptsize\textcolor{RoyalBlue}{\faIcon{external-link-alt}}}}}
 
 \newcommand{\portfolioImage}[2]{%
   \begingroup
@@ -92,7 +94,7 @@ audits faster. Experienced in Python, LLM evaluation and orchestration, machine 
     \textbf{AI/ML:} LLM agents (context engineering, evaluation, efficiency), document retrieval, OCR and grounded RAG, LangChain, LangGraph, data extraction and analysis using LLM, classical ML \\
     \textbf{Evaluation \& Observability:} offline evaluation datasets, production monitoring (Langfuse), cost and latency optimization \\
     \textbf{Data \& Infrastructure:} PostgreSQL, ClickHouse (similar to Snowflake DB), FastAPI, durable workflow orchestration (similar to Apache Airflow), event-driven workflows, microservices, CI/CD, Git, excellent MS Office skills \\
-    \textbf{Cloud \& DevOps:} AWS, Docker, Kubernetes, Serverless. \\
+    \textbf{Cloud \& DevOps:} AWS (Bedrock, Textract, CloudFront, EC2, S3, RDS, CDK), Docker, Kubernetes, Serverless. \\
     \textbf{Coding agents:} Strong but thoughtful use of coding agents (used since 2023).
   }
 \end{itemize}\vspace{-8pt}
@@ -103,10 +105,10 @@ audits faster. Experienced in Python, LLM evaluation and orchestration, machine 
 \resumeProjectHeading
   {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- Ongoing}
 \resumeItemListStart
-  \resumeItem{Built and deployed Amazon advertising optimization systems that generated \$90K in sales at high advertising efficiency in five months.}
-  \resumeItem{Deployed analytics systems helping business owners identify profit opportunities and reduce waste across advertising, pricing, and inventory.}
-  \resumeItem{Developed a market analysis system assisting in discovery and execution of commercially viable products to launch.}
-  \resumeItem{Assisted other ML engineers to optimize pipelines for cost effectiveness and reliability.}
+  \resumeItem{Built and deployed Amazon advertising optimization systems that generated \$90K in sales at high advertising efficiency in five months.\caseLink{https://maxriabov.com/llm\#advertising-optimisation}}
+  \resumeItem{Deployed analytics systems helping business owners identify profit opportunities and reduce waste across advertising, pricing, and inventory.\caseLink{https://maxriabov.com/llm\#profit-increasing-recommendation-system}}
+  \resumeItem{Developed a market analysis system assisting in discovery and execution of commercially viable products to launch.\caseLink{https://maxriabov.com/llm\#product-launch-research}}
+  \resumeItem{Assisted other ML engineers to optimize pipelines for cost effectiveness and reliability.\caseLink{https://maxriabov.com/ml\#forecasting}}
   \resumeItem{Owned strategically important AI (LLM and ML) features end to end, from requirements and data pipelines through offline experimentation, evaluation,
   deployment and monitoring.}
 \resumeItemListEnd
@@ -114,8 +116,8 @@ audits faster. Experienced in Python, LLM evaluation and orchestration, machine 
   \resumeProjectHeading
     {AI Engineer $|$ \textit{Run Audit}}{January 2026 -- April 2026}
   \resumeItemListStart
-    \resumeItem{Built a tool for assisting security auditors speed up document and policy review in organizations, enabling higher auditor efficiency.}
-    \resumeItem{Managed deployment on AWS.}
+    \resumeItem{Built a tool for assisting security auditors speed up document and policy review in organizations, enabling higher auditor efficiency.\caseLink{https://maxriabov.com/product\#product-development-at-run-audit}}
+    \resumeItem{Managed AWS deployment using CDK and CI/CD across CloudFront, S3, EC2, RDS, Bedrock and Textract.}
   \resumeItemListEnd
 
   \resumeProjectHeading

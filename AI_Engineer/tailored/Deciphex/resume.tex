@@ -60,6 +60,7 @@
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \usepackage{graphicx}
+\usepackage{fontawesome5}
 \ifdefined\pdfglyphtounicode
   \input{glyphtounicode}
 \fi
@@ -100,6 +101,7 @@
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.15em,itemsep=0pt,topsep=3pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\caseLink}[1]{\hspace{0.25em}\href{#1}{\raisebox{0.45ex}{\scriptsize\textcolor{RoyalBlue}{\faIcon{external-link-alt}}}}}
 
 \begin{document}
 
@@ -145,7 +147,7 @@ the CAD-QA dataset and evaluation pipeline. M.Sc. Artificial Intelligence (expec
     \textbf{ML \& evaluation:} model evaluation, error and failure analysis, benchmarking, computer
     vision and segmentation, LLMs, PyTorch, scikit-learn \\
     \textbf{Engineering \& regulated data:} Python, SQL, Java, TypeScript; Git, testing, CI/CD, Docker,
-    Kubernetes, AWS; evidence traceability, audit-grade documentation, ISO 27001, NIST CSF, SOC 2,
+    Kubernetes, AWS (Bedrock, Textract, CloudFront, EC2, S3, RDS, CDK); evidence traceability, audit-grade documentation, ISO 27001, NIST CSF, SOC 2,
     GDPR, DORA
   }
 \end{itemize}\vspace{-8pt}
@@ -156,33 +158,34 @@ the CAD-QA dataset and evaluation pipeline. M.Sc. Artificial Intelligence (expec
         {Tech \& Product Lead $|$ \textit{Run Audit}}{October 2026 -- Ongoing}
     \resumeItemListStart
         \resumeItem{Own product and delivery for a three-engineer team building an AI audit
-        platform for security audit firms.}
+        platform for security audit firms.\caseLink{https://maxriabov.com/product\#product-development-at-run-audit}}
         \resumeItem{The platform reviews security documentation against ISO 27001, NIST CSF,
         SOC 2, GDPR and DORA and shows auditors where evidence is missing or non-compliant,
         with every finding linked to the source document.}
         \resumeItem{Work directly with non-technical founders to turn customer requirements into
         shipped product, and set the evidence standards that make audit findings defensible.}
+        \resumeItem{Managed AWS deployment using CDK and CI/CD across CloudFront, S3, EC2, RDS, Bedrock and Textract.}
     \resumeItemListEnd
 
   \resumeProjectHeading
     {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- October 2026}
   \resumeItemListStart
     \resumeItem{Built and deployed Amazon advertising optimisation systems; missing-target
-    recommendations generated about \$90K in sales at high advertising efficiency in five months.}
+    recommendations generated about \$90K in sales at high advertising efficiency in five months.\caseLink{https://maxriabov.com/llm\#advertising-optimisation}}
     \resumeItem{Built the analytics behind weekly profit recommendations that showed Amazon
-    sellers where to cut wasted ad spend and adjust pricing and inventory.}
+    sellers where to cut wasted ad spend and adjust pricing and inventory.\caseLink{https://maxriabov.com/llm\#profit-increasing-recommendation-system}}
     \resumeItem{Built and evaluated ML and LLM systems that find advertising opportunities, score
     search-term relevance and forecast demand, validating them against historical outcomes
     before release.}
     \resumeItem{Built an research system helping identify highly profitable products that assisted internal teams
-    on recommending products to launch for a business.}
+    on recommending products to launch for a business.\caseLink{https://maxriabov.com/llm\#product-launch-research}}
   \resumeItemListEnd
 
   \resumeProjectHeading
     {AI Engineer $|$ \textit{Run Audit}}{January 2026 -- April 2026}
   \resumeItemListStart
     \resumeItem{Built an LLM system that reviews security policies and documents against
-    ISO 27001 and NIST CSF, helping auditors complete reviews about three times faster.}
+    ISO 27001 and NIST CSF, helping auditors complete reviews about three times faster.\caseLink{https://maxriabov.com/product\#product-development-at-run-audit}}
     \resumeItem{Built the evaluation dataset and quality checks used to measure how accurately
     the system finds compliance gaps, so model changes could be compared objectively.}
     \resumeItem{Brought PDF, Excel and Markdown evidence into one reviewable format, with every
@@ -198,7 +201,7 @@ the CAD-QA dataset and evaluation pipeline. M.Sc. Artificial Intelligence (expec
   \resumeItemListStart
     \resumeItem{Created and released a dataset for evaluating language models on CAD and spatial
     reasoning, including the data generation, validation and scoring needed for reproducible
-    comparisons.}
+    comparisons.\caseLink{https://maxriabov.com/research\#longcad-qa}}
     % Deciphex: CAD-QA is a released dataset, not a peer-reviewed paper,
     % and it is not current SOTA. "Released" is the accurate verb; do not
     % imply first-author publication. It is still direct evidence for

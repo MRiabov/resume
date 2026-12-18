@@ -29,6 +29,7 @@
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \usepackage{graphicx}
+\usepackage{fontawesome5}
 \ifdefined\pdfglyphtounicode
   \input{glyphtounicode}
 \fi
@@ -69,6 +70,7 @@
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.1em,itemsep=0pt,topsep=3pt,label={\textbullet}]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\caseLink}[1]{\hspace{0.25em}\href{#1}{\raisebox{0.45ex}{\scriptsize\textcolor{RoyalBlue}{\faIcon{external-link-alt}}}}}
 
 \newcommand{\portfolioImage}[2]{%
   \begingroup
@@ -108,7 +110,7 @@ Experienced in Python, ML/AI architecture and deployment, and big-data analysis.
   \small\item{
     \textbf{ML \& evaluation:} classical machine learning, forecasting systems, optimization systems \\
     \textbf{Data curation:} Data cleaning (classical and AI), ETL/ELT \\
-    \textbf{Deployment and monitoring:} AWS, Durable orchestration (similar to Apache Airflow), production monitoring \\
+    \textbf{Deployment and monitoring:} AWS (Bedrock, Textract, CloudFront, EC2, S3, RDS, CDK), Durable orchestration (similar to Apache Airflow), production monitoring \\
     \textbf{Languages:} Python, SQL, TypeScript; Docker, Kubernetes \\
     \textbf{Delivery \& Collaboration:} Stakeholder communication, requirements gathering, technical
     leadership, product management \\
@@ -122,10 +124,10 @@ Experienced in Python, ML/AI architecture and deployment, and big-data analysis.
   \resumeProjectHeading
     {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- Ongoing}
   \resumeItemListStart
-    \resumeItem{Built and deployed Amazon advertising optimization systems that generated \$90K in sales at high advertising efficiency in five months.}
-    \resumeItem{Deployed analytics systems helping business owners identify profit opportunities and reduce waste across advertising, pricing, and inventory.}
-    \resumeItem{Developed a market analysis system combining to identify and assist in execution of commercially viable products to launch.}
-    \resumeItem{Assisted other ML engineers to optimize pipelines for cost effectiveness and reliability.}
+    \resumeItem{Built and deployed Amazon advertising optimization systems that generated \$90K in sales at high advertising efficiency in five months.\caseLink{https://maxriabov.com/llm\#advertising-optimisation}}
+    \resumeItem{Deployed analytics systems helping business owners identify profit opportunities and reduce waste across advertising, pricing, and inventory.\caseLink{https://maxriabov.com/llm\#profit-increasing-recommendation-system}}
+    \resumeItem{Developed a market analysis system combining to identify and assist in execution of commercially viable products to launch.\caseLink{https://maxriabov.com/llm\#product-launch-research}}
+    \resumeItem{Assisted other ML engineers to optimize pipelines for cost effectiveness and reliability.\caseLink{https://maxriabov.com/ml\#forecasting}}
     \resumeItem{Owned AI features end to end, from requirements and data pipelines through offline experimentation, evaluation,
     deployment and monitoring.}
   \resumeItemListEnd
@@ -133,9 +135,9 @@ Experienced in Python, ML/AI architecture and deployment, and big-data analysis.
   \resumeProjectHeading
     {AI Engineer $|$ \textit{Run Audit}}{January 2026 -- April 2026}
   \resumeItemListStart
-    \resumeItem{Built a tool for assisting security auditors speed up document and policy review in organizations, enabling higher auditor efficiency.}
+    \resumeItem{Built a tool for assisting security auditors speed up document and policy review in organizations, enabling higher auditor efficiency.\caseLink{https://maxriabov.com/product\#product-development-at-run-audit}}
     \resumeItem{Defined product design across numerous features; translating non-technical co-founders' requirements into designs and shipped product; overseen a team that delivered them.}
-    \resumeItem{Managed deployment on AWS.}
+    \resumeItem{Managed AWS deployment using CDK and CI/CD across CloudFront, S3, EC2, RDS, Bedrock and Textract.}
     \resumeItem{Redesigned the application bringing appeal to users and potential investors (see https://demo.runaudit.ai).}
   \resumeItemListEnd
 

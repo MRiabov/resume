@@ -11,6 +11,7 @@
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \usepackage{graphicx}
+\usepackage{fontawesome5}
 \ifdefined\pdfglyphtounicode
   \input{glyphtounicode}
 \fi
@@ -51,6 +52,7 @@
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.1em,itemsep=0pt,topsep=3pt,label={\textbullet}]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\caseLink}[1]{\hspace{0.25em}\href{#1}{\raisebox{0.45ex}{\scriptsize\textcolor{RoyalBlue}{\faIcon{external-link-alt}}}}}
 
 % Frontier-model research role. Outcome first, method second; production work
 % stays secondary. Claims bounded by list-of-projects.md: CAD-QA is a released
@@ -85,7 +87,7 @@ that generated \$90K in sales in five months.}
     {CAD-QA $|$ \textit{A benchmark for CAD reasoning}}{2026}
   \resumeItemListStart
     \resumeItem{Released a dataset for 3D reasoning over CAD programs that measures how model accuracy
-    falls as the number of reasoning steps grows.}
+    falls as the number of reasoning steps grows.\caseLink{https://maxriabov.com/research\#longcad-qa}}
     \resumeItem{Released and open-sourced the generator behind it, which also produces training data
     for geometrical reasoning and CAD tasks.}
   \resumeItemListEnd
@@ -95,7 +97,7 @@ that generated \$90K in sales in five months.}
   \resumeItemListStart
     \resumeItem{Built a benchmark that generates engineering problems to evaluate and train models
     on: one agent designs a physics task, another solves it, and simulation checks the result. Models
-    solved about 20\% of constrained planning tasks in early 2026.}
+    solved about 20\% of constrained planning tasks in early 2026.\caseLink{https://maxriabov.com/research\#engineerbench}}
   \resumeItemListEnd
 
   \resumeProjectHeading
@@ -125,7 +127,7 @@ that generated \$90K in sales in five months.}
     {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- October 2026}
   \resumeItemListStart
     \resumeItem{Built and deployed advertising optimisation systems that generated about \$90K in sales
-    at high advertising efficiency in five months.}
+    at high advertising efficiency in five months.\caseLink{https://maxriabov.com/llm\#advertising-optimisation}}
     \resumeItem{Showed branded ads were mostly taking credit for sales the listing would have won
     anyway, and changed what the optimizer recommended.}
   \resumeItemListEnd
@@ -134,9 +136,10 @@ that generated \$90K in sales in five months.}
     {AI Engineer, then Tech \& Product Lead $|$ \textit{Run Audit}}{January 2026 -- Present}
   \resumeItemListStart
     \resumeItem{Built a document review pipeline that makes corporate security auditing audits about three times
-    faster, and the evaluation dataset that measures whether it finds the right gaps.}
+    faster, and the evaluation dataset that measures whether it finds the right gaps.\caseLink{https://maxriabov.com/product\#product-development-at-run-audit}}
     \resumeItem{Built eval datasets and proven the pipeline finds the right issues.}
     \resumeItem{Deployed a large number of features into production.}
+    \resumeItem{Managed AWS deployment using CDK and CI/CD across CloudFront, S3, EC2, RDS, Bedrock and Textract.}
   \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -147,7 +150,7 @@ that generated \$90K in sales in five months.}
     \textbf{Evaluation:} benchmark design, dataset construction, evaluation methodology, reward
     design, adversarial testing, failure analysis \\
     \textbf{Training:} SFT, rejection sampling, GRPO, synthetic data; Python, PyTorch, vLLM \\
-    \textbf{Engineering:} SQL, ClickHouse (similar to Snowflake DB), PostgreSQL, FastAPI, Docker, AWS \\
+    \textbf{Engineering:} SQL, ClickHouse (similar to Snowflake DB), PostgreSQL, FastAPI, Docker, AWS (Bedrock, Textract, CloudFront, EC2, S3, RDS, CDK) \\
     \textbf{Coding agents:} Strong but thoughtful use of coding agents (used since 2023).
   }
 \end{itemize}\vspace{-8pt}

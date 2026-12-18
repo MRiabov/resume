@@ -34,6 +34,7 @@
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \usepackage{graphicx}
+\usepackage{fontawesome5}
 % Portfolio screenshots live in AI_Engineer/images; resolve from this directory
 % and from AI_Engineer/ (the Makefile's build cwd).
 \graphicspath{{../../images/}{images/}}
@@ -77,6 +78,7 @@
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.15em,itemsep=0pt,topsep=3pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\caseLink}[1]{\hspace{0.25em}\href{#1}{\raisebox{0.45ex}{\scriptsize\textcolor{RoyalBlue}{\faIcon{external-link-alt}}}}}
 
 \newcommand{\portfolioImage}[2]{%
   \begingroup
@@ -137,7 +139,7 @@ learning, and analytics pipelines processing hundreds of gigabytes of data.
     \textbf{AI/ML:} Data analytics, Machine learning, LLM agents, model evaluation, prompt optimization, tool calling, structured outputs \\
     \textbf{Data \& Infrastructure:} ClickHouse (similar to Snowflake DB), PostgreSQL, Pandas/Polars, FastAPI, durable workflow orchestration (similar to Apache Airflow), microservices, distributed systems, observability, CI/CD \\
     \textbf{Delivery \& Collaboration:} Stakeholder communication, requirements gathering, technical leadership, product management. \\
-    \textbf{Cloud \& DevOps:} AWS, Docker, Kubernetes. \\
+    \textbf{Cloud \& DevOps:} AWS (Bedrock, Textract, CloudFront, EC2, S3, RDS, CDK), Docker, Kubernetes. \\
     \textbf{Coding agents:} Strong but thoughtful use of coding agents (used since 2023).
 
     % Accenture: skills mirror the cleaned PTSB list, plus React, AWS and
@@ -158,9 +160,10 @@ learning, and analytics pipelines processing hundreds of gigabytes of data.
     % reporting) and the client value (auditors complete reviews faster,
     % with evidence-backed findings).
     \resumeItemListStart
-        \resumeItem{Building a full suite for security auditing profession to conduct audit faster.}
+        \resumeItem{Building a full suite for security auditing profession to conduct audit faster.\caseLink{https://maxriabov.com/product\#product-development-at-run-audit}}
         \resumeItem{Defining product design across numerous features; translating non-technical co-founders' requirements into designs and shipped product.}
         \resumeItem{Overseeing and managing work of three AI/backend engineers.}
+        \resumeItem{Managed AWS deployment using CDK and CI/CD across CloudFront, S3, EC2, RDS, Bedrock and Textract.}
     \resumeItemListEnd
 
   \resumeProjectHeading
@@ -174,9 +177,9 @@ learning, and analytics pipelines processing hundreds of gigabytes of data.
   % monitoring, deployment. Keep the $90K-in-five-months number as impact.
   \resumeItemListStart
     \resumeItem{Built and deployed Amazon advertising optimization systems that generated \$90K in
-    sales at high advertising efficiency in five months.}
-    \resumeItem{Developed an agentic market research system combining market analysis, compliance evaluation, and financial modelling to identify commercially viable products to launch.}
-    \resumeItem{Deployed analytics agents helping business owners identify profit opportunities and reduce waste across advertising, pricing, and inventory.}
+    sales at high advertising efficiency in five months.\caseLink{https://maxriabov.com/llm\#advertising-optimisation}}
+    \resumeItem{Developed an agentic market research system combining market analysis, compliance evaluation, and financial modelling to identify commercially viable products to launch.\caseLink{https://maxriabov.com/llm\#product-launch-research}}
+    \resumeItem{Deployed analytics agents helping business owners identify profit opportunities and reduce waste across advertising, pricing, and inventory.\caseLink{https://maxriabov.com/llm\#profit-increasing-recommendation-system}}
     \resumeItem{Designed cost-efficient analytics pipelines processing hundreds of gigabytes of
     ClickHouse and PostgreSQL data.}
     \resumeItem{Owned AI features end to end, from requirements and data pipelines through experimentation, evaluation,
@@ -192,7 +195,7 @@ learning, and analytics pipelines processing hundreds of gigabytes of data.
   % as the domain context. This role proves you can take an ambiguous
   % problem, build a tool, and get it used.
   \resumeItemListStart
-    \resumeItem{Built a LLM pipeline and a tool for assisting security auditors speed up document and policy review in organizations, enabling higher auditor efficiency.}
+    \resumeItem{Built a LLM pipeline and a tool for assisting security auditors speed up document and policy review in organizations, enabling higher auditor efficiency.\caseLink{https://maxriabov.com/product\#product-development-at-run-audit}}
     \resumeItem{Redesigned the application bringing appeal to users and potential investors (see https://runaudit.dev).}
   \resumeItemListEnd
 

@@ -11,6 +11,7 @@
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \usepackage{graphicx}
+\usepackage{fontawesome5}
 \ifdefined\pdfglyphtounicode
   \input{glyphtounicode}
 \fi
@@ -51,6 +52,7 @@
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.1em,itemsep=0pt,topsep=3pt,label={\textbullet}]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\caseLink}[1]{\hspace{0.25em}\href{#1}{\raisebox{0.45ex}{\scriptsize\textcolor{RoyalBlue}{\faIcon{external-link-alt}}}}}
 
 % Forward-deployed LLM role at a consultancy. Client delivery and time-to-production
 % lead; the LLM engineering is the proof. Almost every line is reused verbatim from
@@ -89,7 +91,7 @@ audits faster. Experienced in Python, LLM evaluation and orchestration, machine 
     \textbf{AI/ML:} LLM agents (context engineering, evaluation, efficiency), deep research, tool calling, document retrieval, OCR and grounded RAG, LangChain, LangGraph, data extraction and analysis using LLM, classical ML \\
     \textbf{Evaluation \& Observability:} evaluation datasets, production monitoring (Langfuse), cost and latency optimization, CI/CD \\
     \textbf{Data \& Infrastructure:} PostgreSQL, ClickHouse (similar to Snowflake DB), FastAPI, durable workflow orchestration (similar to Apache Airflow), event-driven workflows, microservices, typed APIs \\
-    \textbf{Cloud \& DevOps:} AWS, Docker, Kubernetes, Serverless. \\
+    \textbf{Cloud \& DevOps:} AWS (Bedrock, Textract, CloudFront, EC2, S3, RDS, CDK), Docker, Kubernetes, Serverless. \\
     \textbf{Languages:} Python, TypeScript (React), SQL, Java \\
     \textbf{Coding agents:} Strong but thoughtful use of coding agents (used since 2023).
   }
@@ -101,10 +103,10 @@ audits faster. Experienced in Python, LLM evaluation and orchestration, machine 
     \resumeProjectHeading
         {AI Engineer \& Product designer $|$ \textit{Run Audit}}{October 2026 -- Ongoing}
     \resumeItemListStart
-        \resumeItem{Defining product design across numerous features; translating non-technical co-founders' requirements into designs and shipped product; overseeing and managing work of three AI/backend engineers who delivered them.}
+        \resumeItem{Defining product design across numerous features; translating non-technical co-founders' requirements into designs and shipped product; overseeing and managing work of three AI/backend engineers who delivered them.\caseLink{https://maxriabov.com/product\#product-development-at-run-audit}}
         \resumeItem{Deployed a number of AI features to serve auditing profession.}
         \resumeItem{Owned LLMOps: EU-hosted LLM gateway, evaluation jobs and Langfuse tracing.}
-        \resumeItem{Managed deployment on AWS.}
+        \resumeItem{Managed AWS deployment using CDK and CI/CD across CloudFront, S3, EC2, RDS, Bedrock and Textract.}
 
     \resumeItemListEnd
 
@@ -117,10 +119,10 @@ audits faster. Experienced in Python, LLM evaluation and orchestration, machine 
   \resumeProjectHeading
     {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- October 2026}
   \resumeItemListStart
-    \resumeItem{Built and deployed Amazon advertising optimization systems that generated \$90K in sales at high advertising efficiency in five months.}
-    \resumeItem{Developed a market research system combining market analysis, compliance evaluation, and financial modelling to identify and assist in execution of commercially viable products to launch.}
-    \resumeItem{Deployed analytics systems helping business owners identify profit opportunities and reduce waste across advertising, pricing, and inventory.}
-    \resumeItem{Assisted other ML engineers to optimize pipelines for cost effectiveness and reliability.}
+    \resumeItem{Built and deployed Amazon advertising optimization systems that generated \$90K in sales at high advertising efficiency in five months.\caseLink{https://maxriabov.com/llm\#advertising-optimisation}}
+    \resumeItem{Developed a market research system combining market analysis, compliance evaluation, and financial modelling to identify and assist in execution of commercially viable products to launch.\caseLink{https://maxriabov.com/llm\#product-launch-research}}
+    \resumeItem{Deployed analytics systems helping business owners identify profit opportunities and reduce waste across advertising, pricing, and inventory.\caseLink{https://maxriabov.com/llm\#profit-increasing-recommendation-system}}
+    \resumeItem{Assisted other ML engineers to optimize pipelines for cost effectiveness and reliability.\caseLink{https://maxriabov.com/ml\#forecasting}}
     \resumeItem{Owned LLMOps and observability which aided other engineers in debugging LLM workflows.}
     \resumeItem{Owned strategically important AI (LLM and ML) features end to end, from requirements and data pipelines through offline experimentation, evaluation,
     deployment and monitoring.}
@@ -129,7 +131,7 @@ audits faster. Experienced in Python, LLM evaluation and orchestration, machine 
   \resumeProjectHeading
     {AI Engineer $|$ \textit{Run Audit}}{January 2026 -- April 2026}
   \resumeItemListStart
-    \resumeItem{Built a LLM pipeline and a tool for assisting security auditors speed up document and policy review in organizations, enabling higher auditor efficiency.}
+    \resumeItem{Built a LLM pipeline and a tool for assisting security auditors speed up document and policy review in organizations, enabling higher auditor efficiency.\caseLink{https://maxriabov.com/product\#product-development-at-run-audit}}
     \resumeItem{Redesigned the application bringing appeal to users and potential investors (see https://app.runaudit.ai).}
   \resumeItemListEnd
 
