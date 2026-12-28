@@ -1,0 +1,22 @@
+{
+  "file_scan_exclusions": [
+    "...",
+    "**/*.aux",
+    "**/*.bbl",
+    "**/*.bcf",
+    "**/*.blg",
+    "**/*.dvi",
+    "**/*.fdb_latexmk",
+    "**/*.fls",
+    "**/*.log",
+    "**/*.nav",
+    "**/*.out",
+    "**/*.run.xml",
+    "**/*.snm",
+    "**/*.synctex.gz",
+    "**/*.toc",
+    "**/*.vrb",
+    "**/*.xdv",
+    "**/resume.pdf"
+  ]
+}
