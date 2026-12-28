@@ -75,33 +75,29 @@
 
 \section{Summary}
 {\small
-AI engineer who builds benchmarks for frontier models and studies where they break. Released CAD-QA,
-which tests whether a model actually understands a 3D model, and built EngineerBench, which generates
-and grades its own engineering problems. Now running a pre-registered study of tool-call reliability. At Nyle AI, built advertising systems
-that generated \$90K in sales in five months.}
+AI engineer who builds benchmarks and training data for frontier models. Released CAD-QA,
+a dataset to test whether a model actually understands a 3D model, built EngineerBench, which generates
+and problems to solve by an engineering model. Fine-tuned domain-specific language models. At Nyle AI, built advertising systems
+that generated \$90K in sales in five months. Seeking a research-based position or a PhD sponsorship.}
 
 \section{Research}
 \resumeSubHeadingListStart
-
   \resumeProjectHeading
     {CAD-QA $|$ \textit{A benchmark for CAD reasoning}}{2026}
   \resumeItemListStart
-    \resumeItem{Released a dataset for 3D reasoning over CAD programs that measures how model accuracy
-    falls as the number of reasoning steps grows.\caseLink{https://maxriabov.com/research\#longcad-qa}}
-    \resumeItem{Released and open-sourced the generator behind it, which also produces training data
-    for geometrical reasoning and CAD tasks.}
+    \resumeItem{Released a dataset that conducts extensive evaluation on geometrical reasoning model accuracy and proven limitations of 5 state-of-the-art models.
+    .\caseLink{https://maxriabov.com/research\#longcad-qa}}
+    \resumeItem{Fine-tuned a small language model to be competitive with frontier models on accuracy.}
   \resumeItemListEnd
 
   \resumeProjectHeading
     {EngineerBench $|$ \textit{A dataset for engineering evaluation}}{January -- April 2026}
   \resumeItemListStart
-    \resumeItem{Built a benchmark that generates engineering problems to evaluate and train models
-    on: one agent designs a physics task, another solves it, and simulation checks the result. Models
-    solved about 20\% of constrained planning tasks in early 2026.\caseLink{https://maxriabov.com/research\#engineerbench}}
+    \resumeItem{Built a benchmark that evaluates capabilities of language models to solve a set of engineering problems. Shown limitations of state of state of the art models, which solved tasks in only 20\% of cases.}
   \resumeItemListEnd
 
   \resumeProjectHeading
-    {Does splitting tool calls increase agent reliability? $|$ \textit{study}}{November 2026 -- Present}
+    {Does splitting tool calls increase agent reliability? $|$ \textit{study}}{November 2026}
   \resumeItemListStart
     \resumeItem{Tested the hypothesis that splitting large tool calls into smaller ones improves
     frontier-model success rates.}
@@ -112,10 +108,10 @@ that generated \$90K in sales in five months.}
   \resumeItemListEnd
 
   \resumeProjectHeading
-    {Robot Cleaner $|$ \textit{evaluation protocol}}{June 2026 -- Present}
+    {Robot Window Cleaner $|$ \textit{evaluation protocol}}{June 2026 -- Present}
   \resumeItemListStart
-    \resumeItem{Wrote the simulation environment for a robotics project and evaluated classical,
-    non-LLM policies on it.}
+    \resumeItem{Designed and wrote a unmanned ground vehicle simulation environment for a robot suitable for window cleaning.}
+     \resumeItem{Evaluated classical, non-LLM robotics policies on it.}
   \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -124,31 +120,38 @@ that generated \$90K in sales in five months.}
 \resumeSubHeadingListStart
 
 \resumeProjectHeading
-  {AI Engineer \& Product Lead $|$ \textit{Run Audit (Contract)}}{October 2026 -- November 2026}
+  {AI/LLM Engineer $|$ \textit{Run Audit (Contract)}}{October 2026 -- November 2026}
 \resumeItemListStart
-  \resumeItem{Defined product design across numerous features; translated non-technical co-founders' requirements into designs and shipped product.\caseLink{https://maxriabov.com/product\#product-development-at-run-audit}}
-  \resumeItem{Oversaw and managed work of three AI/backend engineers (experienced and interns).}
   \resumeItem{Owned LLMOps: ZDR LLM gateways, evaluation jobs, durable LLM orchestration.}
+  \resumeItem{Oversaw and managed work of three AI/backend engineers (experienced and interns).}
   \resumeItem{Managed AWS deployment and CI/CD across CloudFront, S3, EC2, RDS, Bedrock and Textract.}
 \resumeItemListEnd
 
-    \resumeProjectHeading
-    {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- October 2026}
-  \resumeItemListStart
-    \resumeItem{Built and deployed advertising optimisation systems that generated about \$90K in sales
-    at high advertising efficiency in five months.\caseLink{https://maxriabov.com/llm\#advertising-optimisation}}
-    \resumeItem{Showed branded ads were mostly taking credit for sales the listing would have won
-    anyway, and changed what the optimizer recommended.}
-  \resumeItemListEnd
+\resumeProjectHeading
+  {AI/ML Engineer $|$ \textit{Nyle AI}}{April 2026 -- Ongoing}
+\resumeItemListStart
+  \resumeItem{Built and deployed Amazon advertising optimization systems that generated \$90K in sales at high advertising efficiency in five months.\caseLink{https://maxriabov.com/llm\#advertising-optimisation}}
+  \resumeItem{Developed a market research system combining market analysis, compliance evaluation, and financial modelling to identify and assist in advertising and execution of commercially viable products to launch.\caseLink{https://maxriabov.com/llm\#product-launch-research}}
+  \resumeItem{Deployed analytics systems helping business owners identify profit opportunities and reduce waste across advertising, pricing, and inventory.\caseLink{https://maxriabov.com/llm\#profit-increasing-recommendation-system}}
+  \resumeItem{Assisted other ML engineers to optimize forecasting pipelines for cost effectiveness and reliability.\caseLink{https://maxriabov.com/ml\#forecasting}}
+  \resumeItem{Owned AI features end to end, from requirements and data pipelines through offline experimentation, evaluation,
+  deployment and monitoring.}
+\resumeItemListEnd
 
-  \resumeProjectHeading
-    {AI Engineer $|$ \textit{Run Audit}}{January 2026 -- April 2026}
-  \resumeItemListStart
-    \resumeItem{Built a document review pipeline that makes corporate security auditing audits about three times faster, and the evaluation dataset that measures whether it finds the right gaps.\caseLink{https://maxriabov.com/product\#product-development-at-run-audit}}
-    \resumeItem{Built eval datasets and proven the pipeline finds the right issues.}
-    \resumeItem{Deployed a large number of features into production.}
-  \resumeItemListEnd
+\resumeProjectHeading
+  {AI Engineer \& Product designer $|$ \textit{Run Audit}}{January 2026 -- April 2026}
+\resumeItemListStart
+  \resumeItem{Built a tool for assisting security auditors speed up document and policy review in organizations, enabling higher auditor efficiency.\caseLink{https://maxriabov.com/product\#product-development-at-run-audit}}
+  \resumeItem{Redesigned the application bringing appeal to users and potential investors (see https://demo.runaudit.ai).}
+\resumeItemListEnd
 
+\resumeProjectHeading
+  {Software Engineer Intern $|$ \textit{Pantheon Tech}}{November 2022 -- February 2023}
+\resumeItemListStart
+  \resumeItem{Co-developed a distributed platform for monitoring and managing on-premises data-centre infrastructure.}
+  \resumeItem{Built a high-throughput Java and PostgreSQL pipeline within a microservice architecture
+  to improve server reliability and operational visibility.}
+\resumeItemListEnd
 \resumeSubHeadingListEnd
 
 \section{Skills}
