@@ -2,7 +2,7 @@
 
 **Researched:** 28 December 2026; direct-position sweep updated 30 December 2026. **Scope:** Republic of Ireland, 2027 entry. Northern Ireland is excluded because it is a separate UK fee/visa/funding system.  
 **Companion data:** [`PhD/supervisors.csv`](supervisors.csv) (one row per person, with the same contacts and links).  
-**Trackers:** [`PhD/positions-tracker.csv`](positions-tracker.csv) for advertised/direct PhD positions, and [`PhD/applications-tracker.csv`](applications-tracker.csv) for scholarship calls where you submit your own proposal (EMPOWER, GoI, Hume, Changemakers).
+**Trackers:** [`PhD/positions-tracker.csv`](positions-tracker.csv) for advertised PhD positions only, and [`PhD/applications-tracker.csv`](applications-tracker.csv) for scholarship applications and speculative supervisor contacts (EMPOWER, GoI, Hume, Changemakers, direct enquiries).
 
 The aim is a shortlist of supervisors who can supervise **AI/LLM research**, ranked by fit to Maksym's actual evidence and by whether there is a live 2027 funding route.
 
@@ -156,7 +156,7 @@ Do **20–30 minutes per supervisor**: 10 minutes reading one current project/pa
 - **Negative / no capacity**: ask for one referral to a colleague, then move on.
 - **Cap**: no more than 45–60 minutes on any supervisor before a positive reply. Aim to contact the six core targets within the first 10 days, not to finish the whole list.
 
-Use **`PhD/positions-tracker.csv`** for advertised positions (TCD ARIA, Galway OLLMHÓR, UL Wave, UCD NetsLab, TCD COINLab, UCD ViroSense, Galway Robotics, UCD ASEADOS; rows labelled "speculative contact" are backup emails with no advertised call) and **`PhD/applications-tracker.csv`** for scholarship applications where you propose your own topic (Galway GoI, TCD/UCD/DCU Empower, UL Changemakers, Maynooth Hume). Update `status`, `contacted_on`, `follow_up_on`, `reply` and `next_action` as you go. A row is "done" when it is contacted and either has a follow-up date or a clear no; for applications, also record the chosen supervisor and submission outcome.
+Use **`PhD/positions-tracker.csv`** for advertised positions (TCD ARIA, Galway OLLMHÓR, UL Wave, UCD NetsLab, TCD COINLab, UCD ViroSense, Galway Robotics, UCD ASEADOS) and **`PhD/applications-tracker.csv`** for scholarship applications (Galway GoI, TCD/UCD/DCU Empower, UL Changemakers, Maynooth Hume) and speculative direct contacts with no advertised call (UCC/MTU). Update `status`, `contacted_on`, `follow_up_on`, `reply` and `next_action` as you go. A row is "done" when it is contacted and either has a follow-up date or a clear no; for applications, also record the chosen supervisor and submission outcome.
 
 ## Recommended sequence
 
