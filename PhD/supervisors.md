@@ -1,6 +1,6 @@
 # Ireland AI/LLM PhD supervisors
 
-**Researched:** 28 December 2026. **Scope:** Republic of Ireland, 2027 entry. Northern Ireland is excluded because it is a separate UK fee/visa/funding system.  
+**Researched:** 28 December 2026; direct-position sweep updated 30 December 2026. **Scope:** Republic of Ireland, 2027 entry. Northern Ireland is excluded because it is a separate UK fee/visa/funding system.  
 **Companion data:** [`PhD/supervisors.csv`](supervisors.csv) (one row per person, with the same contacts and links).  
 **Trackers:** [`PhD/positions-tracker.csv`](positions-tracker.csv) for advertised/direct PhD positions, and [`PhD/applications-tracker.csv`](applications-tracker.csv) for scholarship calls where you submit your own proposal (EMPOWER, GoI, Hume, Changemakers).
 
@@ -54,6 +54,21 @@ Ordered by fit and actionability. "Listed" means the supervisor appears on a cur
 
 If document/legal/audit AI is more appealing than pure benchmark work, swap Anya Belz or Abhishek Kaushik for **David Lillis** (UCD). At TCD, **John Kelleher** is the natural second choice behind Yvette Graham; both share the 29 Jan EMPOWER deadline.
 
+## Direct positions added in 30 December sweep
+
+These are specific advertised/directly funded PhD projects, not scholarship calls where you submit your own proposal. They are also in [`PhD/positions-tracker.csv`](positions-tracker.csv) with target contact dates, funding and sources. Check the fit caveats before spending time on an application.
+
+| Position | Supervisor / unit | Fit and caveat | Contact and deadline |
+|---|---|---|---|
+| **Wave Project PhD** — neurosymbolic low-code/no-code platform | Prof **Tiziana Margaria**, CS & IS / Wave Project, UL | Neurosymbolic AI plus rigorous analysis/verification and domain-specific application evaluation; a direct software-platform/evaluation angle, not a pure LLM benchmark. Requires strong software-engineering background. | Apply via <https://forms.gle/gAfHPCJYKyh2sizWA> as one PDF; informal enquiries `Tiziana.Margaria@ul.ie` / `wave-flow@ul.ie`. **15 Jan 2027, 23:59**; start 1 Mar 2027; 4 years, €25k + fees + travel/equipment. |
+| **Four funded PhDs in Agentic AI, Cybersecurity and 6G Networks** | Prof **Madhusanka Liyanage**, School of Computer Science / NetsLab, UCD | Distributed agentic AI for 6G: robust decentralised learning, privacy-preserving collaborative learning, SNNs, and zero-touch orchestration/validation of AI agents. Closest to agentic orchestration/evaluation, but 6G/security domain and strong publication competition. | Email CV, transcripts and brief research interest to `madhusanka@ucd.ie`; **rolling, apply ASAP**. 4 years, full fees + €25k stipend, research visits/conferences/laptop. |
+| **COINLab PROTECT PhD** — distributed learning and machine unlearning | Dr **Viet Quoc Pham**, SCSS / COINLab, TCD | Federated/distributed learning and machine unlearning, including privacy-preserving unlearning; adjacent to federated LLM unlearning and trustworthy AI rather than core LLM evaluation. | Email one PDF (CV + 2 referees, 1-page proposal, transcripts, English cert, motivation letter) with subject `COINLab - RII PROTECT Application` to `viet.pham@tcd.ie`; **rolling until filled**. 4 years, €25k tax-free + fees + health insurance. |
+| **ViroSense PhD in AI algorithms** | Assoc Prof **Jufan Zhang** with Dr **Linyi Yang** and Dr **Lan Wei**, Mechanical & Materials Engineering / MNMT-Dublin, UCD | AI algorithms for nanopore blockade/anomaly detection, human-AI interaction and electro-optical signal integration. Requires PyTorch + LLMs and familiarity with Codex/Claude Code; health/biosensing hardware domain. Candidate has the LLM/coding angle but not the bio/nanopore domain. | Email CV, transcripts, brief research statement and referees to `Jufan.zhang@ucd.ie`, subject `PhD Application - ViroSense - [Your Name]`. **31 Jan 2027** (companion nanopore-engineering role closes 29 Jan); start 1 Mar 2027; 4 years, €25k tax-free + full fees. |
+| **Embodied AI and Multi-Agent Robotics PhD** | Dr **Panpan Zhou**, School of Engineering, University of Galway | Embodied AI, networked multi-agent systems, robotics, game theory/control/optimization. Multi-agent/agentic angle only; no LLM or evaluation focus. | Email one PDF (CV, transcript, IELTS if available, projects/publications, brief proposal, two referees) to `panpan.zhou@universityofgalway.ie`; **no stated deadline**, start Sep 2027 or earlier. Fully funded, exact terms not detailed. |
+| **ASEADOS PhD scholarships** — AI Security / AI Investigation / Cybersecurity | Assoc Prof **Nhien-An Le-Khac**, School of Computer Science / ASEADOS, UCD | AI security, AI investigation, cybersecurity for AI, GenAI provenance, forensics and IoT; relevant to evidence traceability, but **requires first-author ICORE A*/A or SCI Q1/Q2 papers**. Treat as backup unless a publication is in hand. | Email `an.lekhac@ucd.ie` to confirm open slots and publication requirement; rolling call posted Sep 2026, start Jan or Sep 2027. 4 years, €22k tax-free + registration fee + travel + computer. |
+
+Checked and not added as positions: UCC cryptography/privacy for AI (Dr Paolo Palmieri) closed 8 Dec 2026; UL BDS clinical-trial LLM closed 30 Jul 2026; TCD human-centred interpretability closed 2025 and TCD GenAI TRDA closed Jul 2026; UCD ICS scholarships were 2024 calls; UCD Quantum AI closed Jun 2026; TU Dublin listings are self-funded; UCD/UCD–TU Dublin Innovate for Ireland projects are energy/economics; UCD Bayesian preference networks is statistics, not AI/LLM. Galway GoI, TCD/UCD/DCU Empower, UL Changemakers and Maynooth Hume remain in [`PhD/applications-tracker.csv`](applications-tracker.csv).
+
 ## Second wave and specialist fits
 
 These are real AI/LLM options, but either have no current central funding route, are more domain-specific, or are a better co-supervisor than first supervisor.
@@ -93,7 +108,7 @@ Do not assume the existing tailored CV makes him an LLM supervisor.
 
 ## Funding calendar for 2027 entry
 
-Verified from university pages on 28 December 2026. Most calls require a supervisor to endorse or submit; contact well before the deadline.
+Verified from university pages on 28 December 2026; project-funded deadlines were rechecked on 30 December 2026 (see the direct-positions section above). Most calls require a supervisor to endorse or submit; contact well before the deadline.
 
 | University / call | Deadline | Funding and notes |
 |---|---|---|
@@ -110,7 +125,7 @@ Research Ireland's Empower programme replaced the old nationally administered Ir
 
 ## Efficient workflow
 
-Do not write 39 tailored applications. Run a three-pass funnel and only expand after a supervisor replies positively.
+Do not write a tailored application for every supervisor. Run a three-pass funnel and only expand after a supervisor replies positively.
 
 ### Pass 1 — build three reusable modules (once, about 2–3 hours)
 
@@ -139,9 +154,9 @@ Do **20–30 minutes per supervisor**: 10 minutes reading one current project/pa
 - **"Maybe / check after X"**: log the date, reply briefly, and set a reminder; do not keep emailing.
 - **No reply**: one short follow-up after 5 working days; if still silent, move on.
 - **Negative / no capacity**: ask for one referral to a colleague, then move on.
-- **Cap**: no more than 45–60 minutes on any supervisor before a positive reply. Aim to contact the six core targets within the first 10 days, not to finish all 39.
+- **Cap**: no more than 45–60 minutes on any supervisor before a positive reply. Aim to contact the six core targets within the first 10 days, not to finish the whole list.
 
-Use **`PhD/positions-tracker.csv`** for advertised/direct positions (TCD ARIA, Galway OLLMHÓR, UCC/MTU direct contacts) and **`PhD/applications-tracker.csv`** for scholarship applications where you propose your own topic (Galway GoI, TCD/UCD/DCU Empower, UL Changemakers, Maynooth Hume). Update `status`, `contacted_on`, `follow_up_on`, `reply` and `next_action` as you go. A row is "done" when it is contacted and either has a follow-up date or a clear no; for applications, also record the chosen supervisor and submission outcome.
+Use **`PhD/positions-tracker.csv`** for advertised/direct positions (TCD ARIA, Galway OLLMHÓR, UL Wave, UCD NetsLab, TCD COINLab, UCD ViroSense, Galway Robotics, UCD ASEADOS, UCC/MTU direct contacts) and **`PhD/applications-tracker.csv`** for scholarship applications where you propose your own topic (Galway GoI, TCD/UCD/DCU Empower, UL Changemakers, Maynooth Hume). Update `status`, `contacted_on`, `follow_up_on`, `reply` and `next_action` as you go. A row is "done" when it is contacted and either has a follow-up date or a clear no; for applications, also record the chosen supervisor and submission outcome.
 
 ## Recommended sequence
 
@@ -150,6 +165,7 @@ Use **`PhD/positions-tracker.csv`** for advertised/direct positions (TCD ARIA, G
 1. Email **Gregory O'Hare** (TCD ARIA) with CV, short letter, and a two-paragraph proposal angle on graph-grounded LLM reasoning with provenance/temporal validity over engineering/regulatory documents. Confirm the rolling call is still open.
 2. Email **John McCrae** (Galway OLLMHÓR) for the tokenisation or neurosymbolic synthetic-data PhD; deadline 22 Jan 2027. Mention LongCAD-QA/EngineerBench as evidence you can build and evaluate datasets, and connect to LLM evaluation for under-resourced languages.
 3. Email **Yvette Graham** (TCD EMPOWER) with a specific evaluation/efficiency proposal; deadline 29 Jan 2027.
+4. Apply to **UL Wave** (Prof Tiziana Margaria) by 15 Jan and email **Madhusanka Liyanage** (UCD NetsLab) and **Viet Quoc Pham** (TCD COINLab PROTECT); the latter two are rolling but open now.
 
 **By 8 January**
 
@@ -159,6 +175,7 @@ Use **`PhD/positions-tracker.csv`** for advertised/direct positions (TCD ARIA, G
 
 5. Email **Mark Scanlon** and/or **David Lillis** at UCD (3 Feb deadline) and **Anya Belz** at DCU (4 Feb; check DCU priority fit). At most one or two per school, and tell each supervisor if you are speaking to someone else in the same school.
 6. Email **Abdul Razzaq** and/or **James Patten** at UL (19 Feb) and **Abhishek Kaushik** / **Kevin Casey** / **Mansoor Ahmed** at Maynooth (23 Feb). Maynooth only allows one application, so choose the single best supervisor there.
+7. If the biosensing/AI-algorithms angle appeals, email **Jufan Zhang** about the UCD ViroSense AI algorithms PhD before 31 Jan; keep UCD ASEADOS only as a backup unless you have a first-author top-venue paper.
 
 **Backup / rolling**
 
@@ -191,3 +208,4 @@ Use **`PhD/positions-tracker.csv`** for advertised/direct positions (TCD ARIA, G
 - MTU profiles and projects: <https://www.adaptcentre.ie/experts/haithem-afli>, <https://www.adaptcentre.ie/experts/mohammed-hasanuzzaman>, <https://www.rdor.eu/about>, <https://pet.mtu.ie/cemalettin-ozturk>
 - TU Dublin and SETU: <https://www.tudublin.ie/explore/faculties-and-schools/computing-digital-data/school-of-computer-science/people/academic-staff/robert-ross.php>, <https://www.tudublin.ie/explore/faculties-and-schools/computing-digital-data/school-of-computer-science/people/academic-staff/sarah-jane-delany.php>, <https://www.tudublin.ie/research-innovation/research/discover-our-research/research-centres/centre-of-explainable-artificial-intelligence/people/academic-staff/dr-m-atif-qureshi.php>, <https://www.setu.ie/Craft/assets/ctas/Agentic-Retrieval-Augmented-Generation-for-Terminology-Translation.pdf>
 - Funding landscape summary checked 24 Dec 2026: <https://www.discoverphds.com/advice/funding/irish-research-council-scholarships>
+- Direct-position sweep (30 Dec 2026): <https://euraxess.ec.europa.eu/jobs/489907>, <https://www.linkedin.com/posts/bartsiniarski_if-youre-looking-for-a-phd-opportunity-in-activity-7533520984793088000-svd2>, <https://www.scss.tcd.ie/viet.pham/PDF/Recruitment/COINLab_RII_PROTECT_PhDStudents_Recruitment.pdf>, <https://www.findaphd.com/phds/project/phd-student-in-ai-algorithms?p204622>, <https://euraxess.ec.europa.eu/jobs/490435>, <https://positionhire.com/projects/6ab13eeee1ab6d71df5fc145>, <https://aseados.ucd-cs.ie/vacancies>, <https://pure.ul.ie/en/persons/tiziana-margaria>, <https://people.ucd.ie/madhusanka>, <https://www.scss.tcd.ie/viet.pham>, <https://people.ucd.ie/jufan.zhang/about>, <https://research.universityofgalway.ie/en/persons/panpan-zhou>, <https://people.ucd.ie/an.lekhac>
