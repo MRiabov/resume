@@ -156,7 +156,7 @@ Do **20–30 minutes per supervisor**: 10 minutes reading one current project/pa
 - **Negative / no capacity**: ask for one referral to a colleague, then move on.
 - **Cap**: no more than 45–60 minutes on any supervisor before a positive reply. Aim to contact the six core targets within the first 10 days, not to finish the whole list.
 
-Use **`PhD/positions-tracker.csv`** for advertised/direct positions (TCD ARIA, Galway OLLMHÓR, UL Wave, UCD NetsLab, TCD COINLab, UCD ViroSense, Galway Robotics, UCD ASEADOS, UCC/MTU direct contacts) and **`PhD/applications-tracker.csv`** for scholarship applications where you propose your own topic (Galway GoI, TCD/UCD/DCU Empower, UL Changemakers, Maynooth Hume). Update `status`, `contacted_on`, `follow_up_on`, `reply` and `next_action` as you go. A row is "done" when it is contacted and either has a follow-up date or a clear no; for applications, also record the chosen supervisor and submission outcome.
+Use **`PhD/positions-tracker.csv`** for advertised positions (TCD ARIA, Galway OLLMHÓR, UL Wave, UCD NetsLab, TCD COINLab, UCD ViroSense, Galway Robotics, UCD ASEADOS; rows labelled "speculative contact" are backup emails with no advertised call) and **`PhD/applications-tracker.csv`** for scholarship applications where you propose your own topic (Galway GoI, TCD/UCD/DCU Empower, UL Changemakers, Maynooth Hume). Update `status`, `contacted_on`, `follow_up_on`, `reply` and `next_action` as you go. A row is "done" when it is contacted and either has a follow-up date or a clear no; for applications, also record the chosen supervisor and submission outcome.
 
 ## Recommended sequence
 
