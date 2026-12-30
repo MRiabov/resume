@@ -2,7 +2,7 @@
 
 **Researched:** 28 December 2026. **Scope:** Republic of Ireland, 2027 entry. Northern Ireland is excluded because it is a separate UK fee/visa/funding system.  
 **Companion data:** [`PhD/supervisors.csv`](supervisors.csv) (one row per person, with the same contacts and links).  
-**Outreach tracker:** [`PhD/outreach-tracker.csv`](outreach-tracker.csv) (first-wave contacts in deadline order, with status columns to fill in).
+**Trackers:** [`PhD/positions-tracker.csv`](positions-tracker.csv) for advertised/direct PhD positions, and [`PhD/applications-tracker.csv`](applications-tracker.csv) for scholarship calls where you submit your own proposal (EMPOWER, GoI, Hume, Changemakers).
 
 The aim is a shortlist of supervisors who can supervise **AI/LLM research**, ranked by fit to Maksym's actual evidence and by whether there is a live 2027 funding route.
 
@@ -141,7 +141,7 @@ Do **20–30 minutes per supervisor**: 10 minutes reading one current project/pa
 - **Negative / no capacity**: ask for one referral to a colleague, then move on.
 - **Cap**: no more than 45–60 minutes on any supervisor before a positive reply. Aim to contact the six core targets within the first 10 days, not to finish all 39.
 
-Use **`PhD/outreach-tracker.csv`** for the first-wave rows: update `status`, `contacted_on`, `follow_up_on`, `reply` and `next_action` as you go. A row is "done" when it is contacted and either has a follow-up date or a clear no.
+Use **`PhD/positions-tracker.csv`** for advertised/direct positions (TCD ARIA, Galway OLLMHÓR, UCC/MTU direct contacts) and **`PhD/applications-tracker.csv`** for scholarship applications where you propose your own topic (Galway GoI, TCD/UCD/DCU Empower, UL Changemakers, Maynooth Hume). Update `status`, `contacted_on`, `follow_up_on`, `reply` and `next_action` as you go. A row is "done" when it is contacted and either has a follow-up date or a clear no; for applications, also record the chosen supervisor and submission outcome.
 
 ## Recommended sequence
 
