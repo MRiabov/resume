@@ -9,6 +9,9 @@ It summarises the work behind the Nyle AI and RunAudit roles and indexes every
 pull request, so you do not need to query GitHub. Regenerate the PR index with
 `python3 scripts/generate_list_of_projects.py` (requires the authenticated `gh` CLI).
 
+For any PhD shortlisting, supervisor outreach, or application work, read
+`PhD/knowledge-base.md` for Maksym's current preferences.
+
 ## Resume bullets: STAR
 
 Write every experience and project bullet with the STAR method: Situation or
