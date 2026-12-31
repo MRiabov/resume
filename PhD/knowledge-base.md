@@ -31,9 +31,18 @@ the primary shortlist for this preference. Put weight on global opportunities
 with real groups in these areas; keep an Irish option only where the group or
 project genuinely fits.
 
+### 2. Location, stability and long-term status
+
+- **Location is not a constraint** as long as the position is stable and
+  funded. The current Irish Stamp 4 does not count towards Irish citizenship,
+  so there is no extra reason to stay in Ireland for residency.
+- **Optional plus:** a funded PhD that counts towards a passport or long-term
+  residency in the host country, or at least leaves strong employment prospects
+  there. Treat this as a tie-breaker, not a hard requirement.
+
 ## Open points to confirm
 
 - Relative priority among Robotics, Embodied AI and LLM if forced to choose.
-- Geography, relocation and visa constraints.
 - Funding/stipend floor and acceptable start dates.
+- Relative weight of citizenship/residency pathways versus research fit.
 - Any further preferences or deal-breakers.
