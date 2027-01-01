@@ -14,3 +14,7 @@ __pycache__/
 # Linked worktrees are working copies, not repo content.
 .worktrees/
 *.docx
+
+# Office/OnlyOffice/LibreOffice lock and temporary files.
+.~lock.*#
+~$*
