@@ -1,0 +1,4 @@
+# Use pdflatex for the resumes. The system-wide /etc/LatexMk defaults to
+# lualatex, but fontawesome5 needs luatexbase.sty under LuaLaTeX (not
+# installed) and these resumes use pdfTeX-specific glyph commands.
+$pdf_mode = 1;
